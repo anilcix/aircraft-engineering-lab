@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:41:48.142Z",
+  "updatedAt": "2026-11-29T13:52:02.129Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -580,6 +580,14 @@
           "relevanceScore": 10
         },
         {
+          "title": "Analysis: Low-Key Paris Air Show In The Wake Of Shock Crash",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ05UM1BMNV9QVERnZ1pFSEhjUXllTEZlN29xMnN0OHVMdldWTGI4bW9ramVpTUVKUGRXQVRLbXFxYVlHbjNnbnZ4cGt3YzhXbHk0b0dpMlJQN0FZQWV1dWdPOEVPMGFkR3hORzhpa1NEbXo3VVY5ZXVBSURTa0Y3MzByVUtWQ1hoREYxaGgxVnRHOTNHT0t3RkdfT0g5YVNrbDdOeF9FRQ?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2025-07-17T07:00:00.000Z",
+          "summary": "Analysis: Low-Key Paris Air Show In The Wake Of Shock Crash &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
+        },
+        {
           "title": "Accident HAL Tejas LCA Mk 1 LA-5026, Friday 21 November 2025",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCOWRmRTdzYmdpdVVZZGtfMHpEOWhyX0pMdC1mQWRYR3h2YW5sVnFrMjZtSmlpaTg3OEh1UEVtVUZrMVhxdjhkVVcxTWJ0S3JJd3VlTGhR?oc=5",
           "source": "Aviation Safety Network",
@@ -706,16 +714,8 @@
       ]
     },
     "AAIB-AI171-2025": {
-      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Flight AI171 Air India 2025 || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025",
+      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:flightglobal.com Air India Boeing 787-8 2025 India Flight AI171 || site:flightglobal.com \"Boeing 787-8\" \"year-old\" Ahmedabad || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Flight AI171 Air India 2025 || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025",
       "articles": [
-        {
-          "title": "Air India 787-8 crashes after taking off from Ahmedabad",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWllQaFdQY1hZU0w1alVpcGVubDRKQTNuUGdVejdNVktvaFk2TkkzMDM0T2pMWW44aHhjbnItZC02ckU2VWdLd1YtbUE2ZVE5dWN6bjJqOFNYemh2Zm4xSVdQdXRKOEI4N0ZULUJkMGdxUTlRUWRZX2sweVZQUlBqOTl4bi0tUEVFV3dVcTBKaV9zeWRyY3lid2x6UjB2WXdaTG5hVmxlanZkdw?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Air India 787-8 crashes after taking off from Ahmedabad &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 10
-        },
         {
           "title": "Air India Boeing 787-8 Crashes After Takeoff",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
@@ -733,11 +733,11 @@
           "relevanceScore": 10
         },
         {
-          "title": "Air India Begins Rebuilding International Schedule, Adds Ahmedabad–Heathrow",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcENjNzVCeWNEOFlFd2xuSG9IQkM4UG4zTm9nWXF1QWdvbHZ4MTJNTFBVTXFfcGEzOGJZNVFRSHBtQ2IyQjktekM3WkYtWlQyNUltQzdqNUFnT2hnSjM2TXp3R0cwSzA4Ty1vZFJSM3V0M2pvcVpuZlU2U3BqZzF5UE1OU1ZlcmE5aGpKZ1dIRmt4bWFuRXBVX0lyMVJuRFYyRGRwS1NyckUxRUx1NGU5WV80cUNKb05hTHQ3dEVB?oc=5",
+          "title": "Air India 787 Crash Being Investigated As ‘Criminal Act,’ Says Safety Expert",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdncwTVAzd0J1S0N3d3VKWXVTWWJicUdtazF2SG1CaW10U2xEUVdyZVBmcGZ0NDhLM2tsaU5hdWNlNnh5TUxqcDl1ZUR0eUxBaThuOEN3N2c0anFSR0ZZcUtXUS00MjJwcy1sVnpfbU1NaXNWa0dRWHNXOFkzdkI2U0dZMDd2WWtqc0piYzBuZTM0NjZPZVdXM0lGcUJ0QmxfZU5EQWZWSHBneFdBVWtfalVTQ2VDOXNGeC1YSnVFRHlhZw?oc=5",
           "source": "Aviation Week",
-          "publishedAt": "2025-07-16T07:00:00.000Z",
-          "summary": "Air India Begins Rebuilding International Schedule, Adds Ahmedabad–Heathrow &nbsp;&nbsp; Aviation Week",
+          "publishedAt": "2025-07-23T07:00:00.000Z",
+          "summary": "Air India 787 Crash Being Investigated As ‘Criminal Act,’ Says Safety Expert &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 7
         },
         {
@@ -776,7 +776,7 @@
           "title": "Air India crash to challenge 'world class airline' ambitions",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDA1WU55TDJvdk5sZjFnQzI1WGFaX0trclRkeTdyWmFZeWxBQmpZUDJKN2IwZGlKV3ZLWVRQd2E2MlA2WDhMcXNaSVVST0VSWlkwNXg1cUowR1dTNlpJX2lNVGx1UmI4Mk53SDhEa1pqbURlcDc3YXNYWWQ5ZTBobUVuR3VWLVdEd2dBZkREamlvbzU4UjlwUzFvSXI0ZTRka3JOSmRIVWtFUzJfRGFQbkFn?oc=5",
           "source": "Reuters",
-          "publishedAt": "2025-06-13T07:00:00.000Z",
+          "publishedAt": "2025-06-12T07:00:00.000Z",
           "summary": "Air India crash to challenge 'world class airline' ambitions &nbsp;&nbsp; Reuters",
           "relevanceScore": 8
         },
@@ -791,16 +791,8 @@
       ]
     },
     "WIKIDATA-Q134880537": {
-      "query": "site:flightglobal.com Air India Flight 171 Air India 2025 || site:aviationweek.com Air India Flight 171 Air India 2025 || site:avherald.com Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India 2025 India Flight 171 || site:reuters.com Air India Flight 171 Air India 2025",
+      "query": "site:flightglobal.com Air India Flight 171 Air India 2025 || site:flightglobal.com Air India 2025 India Flight 171 || site:aviationweek.com Air India Flight 171 Air India 2025 || site:avherald.com Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India 2025 India Flight 171 || site:reuters.com Air India Flight 171 Air India 2025",
       "articles": [
-        {
-          "title": "Air India 787-8 crashes after taking off from Ahmedabad",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWllQaFdQY1hZU0w1alVpcGVubDRKQTNuUGdVejdNVktvaFk2TkkzMDM0T2pMWW44aHhjbnItZC02ckU2VWdLd1YtbUE2ZVE5dWN6bjJqOFNYemh2Zm4xSVdQdXRKOEI4N0ZULUJkMGdxUTlRUWRZX2sweVZQUlBqOTl4bi0tUEVFV3dVcTBKaV9zeWRyY3lid2x6UjB2WXdaTG5hVmxlanZkdw?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Air India 787-8 crashes after taking off from Ahmedabad &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 9
-        },
         {
           "title": "Air India Boeing 787-8 Crashes After Takeoff",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
@@ -968,7 +960,7 @@
       ]
     },
     "WIKIDATA-Q133067560": {
-      "query": "site:flightglobal.com 2025 FA-50 fighter jet crash 2025 || site:flightglobal.com Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:flightglobal.com \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:aviationweek.com 2025 FA-50 fighter jet crash 2025 || site:avherald.com 2025 FA-50 fighter jet crash 2025 || site:avherald.com Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:avherald.com \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:aviation-safety.net 2025 FA-50 fighter jet crash 2025 || site:aviation-safety.net Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:aviation-safety.net \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:reuters.com 2025 FA-50 fighter jet crash 2025 || site:reuters.com Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:reuters.com \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range",
+      "query": "site:flightglobal.com 2025 FA-50 fighter jet crash 2025 || site:flightglobal.com Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:flightglobal.com \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:aviationweek.com 2025 FA-50 fighter jet crash 2025 || site:avherald.com 2025 FA-50 fighter jet crash 2025 || site:avherald.com Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:avherald.com \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:aviation-safety.net 2025 FA-50 fighter jet crash 2025 || site:aviation-safety.net Korea Aerospace Industries FA-50 Fighting Eagle 2025 fighter jet crash || site:aviation-safety.net \"Korea Aerospace Industries FA-50 Fighting Eagle\" \"year-old\" Kalatungan Mountain Range || site:reuters.com 2025 FA-50 fighter jet crash 2025",
       "articles": [
         {
           "title": "Philippines Grounds FA-50 Fleet After Fatal Crash",
@@ -977,6 +969,22 @@
           "publishedAt": "2025-03-05T08:00:00.000Z",
           "summary": "Philippines Grounds FA-50 Fleet After Fatal Crash &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 5
+        },
+        {
+          "title": "Trump's vision for a twin-engine F-55 fighter jet faces reality check",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVEczemp4SnJ3VHZWVWM5MGhpMEZUYXlURzl3YTBBMWN5OTNRZXFYUW43QTFnUHdDbG9pc0J1Rnd6NzFlYV9xWnZ1MmRwb3NxRzhhc2h3NkpoRkJKVkhXbHk4dl82aWpOeUdvblVKZmRFdkp2OGVYN2lHWlNCNmVGZUZJUXNPYkRUVWUwaDE0ZmZKSnVCenVuSjdxUDhNOVhqWkxLU1hTSF9wLXM?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-06-09T07:00:00.000Z",
+          "summary": "Trump's vision for a twin-engine F-55 fighter jet faces reality check &nbsp;&nbsp; Reuters",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Over 3,000 Boeing fighter jet workers go on strike after rejecting contract offer",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2ZaejNuVVMtbWNyYzJYSmtDR29OQVJRLXlYN21wSUtyVURkamlvczkwV3lYdWE4SVhKTUFzazhVMnBkZVNXZ09ZQVBNbTJHWTVRUTJpWkFPNWw4a3Z0LXUyQ0VOb1FGVXRMaUFSWWMzbnl0ODlTRXhPMmFObkxHN3lSSV9qZ0FzVUVLZkFDMGppNERDNXcxWUZ1aW5xNWhUN2VOOFlkMFVXbVlDaUplSU1oZ3RTRGZxTWx5TzM2NS04UWdkN1NJSWhOcGEyeGFJMFE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-08-04T07:00:00.000Z",
+          "summary": "Over 3,000 Boeing fighter jet workers go on strike after rejecting contract offer &nbsp;&nbsp; Reuters",
+          "relevanceScore": 4
         }
       ]
     },
@@ -1175,14 +1183,6 @@
           "relevanceScore": 4
         },
         {
-          "title": "South Korea jet crash puts fast-growing Jeju Air's safety under scrutiny",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMVdpc1JDaHRvQUlzY1hJTmpxRXpfdi1WM1I3czFZOW1ZcUNCa1JvQ2VCQ3NnWDc5WkhjVm9CaGp6MGx4cXJQZk5OYktvZDVTR2Eyb3Nia0s1UjhxcjA1cllVRXhJV2EybVg5WWZTUWgzYk80VjRDdDdJS0Z6TWtYRjc4cjlkV29HQ1l5anVIR2ZIbGhNVEVxZXIxQVFRSHgtUkQwRmVFc215TDNTOEFaQ0RZU0k4TktkNEZPcERKTmhPaFdH?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-01-09T08:00:00.000Z",
-          "summary": "South Korea jet crash puts fast-growing Jeju Air's safety under scrutiny &nbsp;&nbsp; Reuters",
-          "relevanceScore": 10
-        },
-        {
           "title": "Video shows deadly Jeju Air flight crash in South Korea",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtM1JDb2F5ZFZkcVlfUlpYbm5kcHdLeHIzRkxHaE9yUDJ6cGVZMFZoWGFTZUFlS0tYc05DQ2hwX3hjc1JkSlNMUUpIcnFIcHVJNzdrMV9taTYxUFN6cms1N1dadlZyT3M?oc=5",
           "source": "Reuters",
@@ -1197,6 +1197,14 @@
           "publishedAt": "2024-12-29T08:00:00.000Z",
           "summary": "Jeju Air crash deadliest on South Korean soil &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
+        },
+        {
+          "title": "Families demand answers a year after South Korea's Jeju Air crash",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGk0d1NpNDhWeDFaMUFDbDQ5bnlIREExdXhWT0tVdmNRUFh5Q2p0RXZxd2JvaTRwUHRCUGZDcEYtSEljVUZQLWY4eTRaZUowUWhPMlFzTkJ6MlJPOUd4WnRJeGNMXzN5SWNOX0daSjdrNHc3NU84bjNZYTFaR2h4ekVnc2tMMkdLSXpLQWI4T19GSmRGR29uRkJjd0hjXzIxTDJVQ19uZ1JrNXB0OV9LQURETllmc0hK?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-12-29T08:00:00.000Z",
+          "summary": "Families demand answers a year after South Korea's Jeju Air crash &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
         }
       ]
     },
@@ -1323,22 +1331,6 @@
           "source": "Reuters",
           "publishedAt": "2025-01-30T08:00:00.000Z",
           "summary": "Dubai International Airport handles record 92 million passengers in 2024 &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
-        },
-        {
-          "title": "Uganda signs deal with UAE to build third international airport",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlJ3SEFKRmlkRjNMbFV6UWtMenltVGRxeF95QkZtenZQcXZWZFYyalJBb0tLb29ZT3c5a3hZeFhwU0VfbDE3NkNwT3RIQzhTQ0l0djBwS1Nkam5ka0tKc2pFcTd6REhTZmpNeEJkWXMyTGl6MEVXNXBnVFpQVnhKa3hUVHoxTjN0Nk85eW5kQUg4cktGa1gtdkZObWx0T1pUVjgwM2F5YmhfWExrd1E?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-06-21T07:00:00.000Z",
-          "summary": "Uganda signs deal with UAE to build third international airport &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
-        },
-        {
-          "title": "Man shot dead at Brazil's Sao Paulo international airport",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTJkNUQ2TF9uYmk1bTZXbTFjcFlSMEhKMGhSckhxdVhYaTljeDFzekxhdWdtTkh6OThrd2s4Rnh1MnpGRTgwUDd5ZzBoaktobVByc1RRSHlJdENla0lsQ1ZzbjRzM1RlUldQM2Z6SlNGbEp6WW1uejluSmJZdVlZQzk2VkZ2RWNlRGhOLTFIVkF2UklKZWVELUlpUm1FZmU0RjZXUHozVQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-11-08T08:00:00.000Z",
-          "summary": "Man shot dead at Brazil's Sao Paulo international airport &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
         }
       ]
@@ -1514,27 +1506,27 @@
           "relevanceScore": 4
         },
         {
+          "title": "Inside deadly Singapore Airlines flight SQ321 - May 21, 2024",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSF92SUs1Y29VVUkyLVJsYWIwLUtOLVAxRGRmMm5HRjI4eXBRSG80ZmVyZGVEMS02RXRwT29WMWxQbkxwU1hJZkNfNGZCRFRzRXFmVm1zNDd0dVd4QVpFS0dHd2VUYlFXQW8yb2VWMzBEU2J3bE9jTmdqZkxHMjl4NzJ2VXI5OWtLMlZ4MWNBcHB6MHZU?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-05-21T07:00:00.000Z",
+          "summary": "May 21, 2024 &nbsp;&nbsp; Reuters",
+          "relevanceScore": 7
+        },
+        {
+          "title": "Singapore Airlines flight hits severe turbulence, one passenger dead",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVjFTTDhJSUxvcTFRU1d4SlkwRElxUHhrbWVRSWZCa0ZSNy1lcFFhQ1JnQWxwaThSbVY5RTB6aWFBOTF0R2lCZ3V4dVRjaFNoSjN4bFNPdHRmR2oxbzByWVIxUVlULW4zejh5aEdvUlV2bUJEclAxb1E2NHdMd0JDQkwwSzZqLWRJMFdEdDZMa0Z6c1l5aEZLci1KWXJYaHA1NUpLdWt4WWZkSGkwMC0wT09KcHdzT0J4VFBJTnJXZHRyWGJyTDVzSzA1NU1MMlE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-05-21T07:00:00.000Z",
+          "summary": "Singapore Airlines flight hits severe turbulence, one passenger dead &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        },
+        {
           "title": "Singapore Airlines drops meal service when seatbelt sign on after deadly turbulence",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdWhKYkNEZ0kxZ1ExUUgyLWJYZlZtNkN5VWJUVk5Ib2d6YTU4a2VMZnJua2xwSTZWdzJhNjBscWdGUnZid2IteklZY1Q1NnRjdmNOeDJQMWpQend0SUVDMG5rQU5zLVM4RWVDOUhWSnJUVG9scmpJMEwyQVFmNVk5X3ItaDJfbUF0bi1mcVZqVVR0SGsyaU14VGk0ZWpNMlB3WDVzcmF1TzhVZG1BdzdwLWtPYUJ1TDNZY3h2NVRXVWdlMUoxREdpSmhRUHJMdjJ3czRFOUZSU2J4czQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-05-24T07:00:00.000Z",
           "summary": "Singapore Airlines drops meal service when seatbelt sign on after deadly turbulence &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
-          "title": "Thai hospital says 43 people from Singapore Airlines flight still under treatment",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGhhV0NPWGZWRkpXRnMxYmotMFlWV3o0MFJyN0pUU0s0QjhlOFRDNnBCTzFFdFBTMm9fYnVrTi0tcUlwMjFwY3FfcUdZc25RNFVTbFlzZE40RjgzNWlZYTQzazV2c0tTUHpFR1hlX0ZOODNVSG56ZTIzV1NuYTFOeHBzQVpDUkY2X1E1QVlwQ1BPcHVveWpzUnJpZkhLUTlmcHRKSGhzV1lvVVpzSGJndDY1aUtzcUsxRC1HZE1QT1RqUldmeVkzWXVSQQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-05-25T07:00:00.000Z",
-          "summary": "Thai hospital says 43 people from Singapore Airlines flight still under treatment &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
-          "title": "Singapore Airlines shares slip 1.3% after turbulent flight",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkNhcE15Yk5GRk1zamJQaERLNjFTOS1rOEE0TWtNeTAwZktJTmx0UVlhbVZ1NS1BQWtwcUpWOVhtbUhzcXN0NmN1MXljMUdYM1JWdUhfQTlkM2VHT3NmbDJTSjViUWNCOURkWWpXeHNCYll3bFFTM0F3REhqOGlRNlVzSEFZVmFkb1E2UGt2VlF1RDdRNTA2dVRmUE40Z3drWW9jSEQ0N2g?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-05-22T07:00:00.000Z",
-          "summary": "Singapore Airlines shares slip 1.3% after turbulent flight &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
         }
       ]
@@ -1874,14 +1866,6 @@
         {
           "title": "Crash: Sriwijaya B735 at Jakarta on Jan 9th 2021, lost height and impacted Java Sea",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80YTRmSFhiV2NJc0VRZ3d5XzVYZTVma2tja2J2TERGZ2dVeHAtMjV3WDNkcElaUDllWEc5RkRsV3JHeWdWd1VfbHg5WWFNeEdG?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2021-01-09T08:00:00.000Z",
-          "summary": "Crash: Sriwijaya B735 at Jakarta on Jan 9th 2021, lost height and impacted Java Sea &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 8
-        },
-        {
-          "title": "Crash: Sriwijaya B735 at Jakarta on Jan 9th 2021, lost height and impacted Java Sea",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BSEpWc25xeno5dlduVFVwMDFXeWtYNVo1UDZ0Ylg1T0p6QjNlSUlpYUF0REc3a3ZDTjNDZmF0ZWtQYnVJb2NKRmZCWkNuQ19BazJnbmplY2hZTjhSQzZz?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2021-01-09T08:00:00.000Z",
           "summary": "Crash: Sriwijaya B735 at Jakarta on Jan 9th 2021, lost height and impacted Java Sea &nbsp;&nbsp; The Aviation Herald",
@@ -2417,7 +2401,7 @@
         },
         {
           "title": "Accident: Emirates B773 at Dubai on Aug 3rd 2016, long landing, go around without thrust results in runway impact, aircraft on fire, TOGA switches inhibited",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4UXBZbWhJTlc1bmI2OGRzRnFOWFpKSDNVU2ctS2ZaTC1LX29IdGN3WFROLVFuYlUyUXVtUGdYZUZtSGRJZ1FGbnE0MG1VTkJr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wSmNDN0RrZXlQdUZoZjg3Y3FmZ2ttMnJyNmg2SzBiV3BFZUoya3JYS1NveFNvd3lVbFZnbTl3OHVWYTJCUVBfQ1U5RDRqdUtkNTFydGJOUQ?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2016-08-03T07:00:00.000Z",
           "summary": "Accident: Emirates B773 at Dubai on Aug 3rd 2016, long landing, go around without thrust results in runway impact, aircraft on fire, TOGA switches inhibited &nbsp;&nbsp; The Aviation Herald",
@@ -2425,7 +2409,7 @@
         },
         {
           "title": "Accident: Emirates B773 at Dubai on Aug 3rd 2016, long landing, go around without thrust results in runway impact, aircraft on fire, TOGA switches inhibited",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wSmNDN0RrZXlQdUZoZjg3Y3FmZ2ttMnJyNmg2SzBiV3BFZUoya3JYS1NveFNvd3lVbFZnbTl3OHVWYTJCUVBfQ1U5RDRqdUtkNTFydGJOUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80aU11WFRHWkU2LVVISlNKMDZ5MGVIMVg5X25sd3hZZDVZSWx3QUVFak8wQWF2bnBUWkRuTHl6T2hoRGM3eGNyQVF5bnQ2Yno2Y3NyLWtFM1c?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2016-08-03T07:00:00.000Z",
           "summary": "Accident: Emirates B773 at Dubai on Aug 3rd 2016, long landing, go around without thrust results in runway impact, aircraft on fire, TOGA switches inhibited &nbsp;&nbsp; The Aviation Herald",
@@ -2487,6 +2471,14 @@
         {
           "title": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vY1h1WHFiMHZBdkIzdmJNWGdQVnF1N3RTM0NaYWRsVVU4YktnbWZfUDhpVEtfcmwybHRfUFlIeGpMWkpYRV84VzFLR19ON2N2clJYdkVGaw?oc=5",
+          "source": "The Aviation Herald",
+          "publishedAt": "2015-03-24T07:00:00.000Z",
+          "summary": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain &nbsp;&nbsp; The Aviation Herald",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwUTRDNGJTOWQ0SkdOQU5CNlVlV2Y3MEdrUG9xNFprOVNweFV2dnpWVEpHV2U0b0NwRXdxbjU0V1UxS0ZtRm1icmFPZWZfeWRtUzg0eFhxT0VoMHI0S0pF?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2015-03-24T07:00:00.000Z",
           "summary": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain &nbsp;&nbsp; The Aviation Herald",
@@ -2600,7 +2592,7 @@
         },
         {
           "title": "San Francisco plane crash",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSm1BcnJmdlktZkdfaEt5UUh1c2N1Y1pmdXBOZHI3aGp4SEF0V2dkdk03Qk1rY05URWlUc21jdHQ5UnQ2ODBQM3JkdTc1V1ZSX1lVeVhzX3NubVFVVWJXSDNKNXZOb3VnR29nYzMtbEJkSXBYZVh1T2N4RV9RZFJfaTB3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXpTd1VSUG05dDdmd2FaM0p0TVZ3a2NfN19YWXpTdEVqWVR2cTZQc2pNR1FrdzB0ai1qVXJYUjR6dEo0emd1dE5hM2JZUXhzRkpTQVlVWEJnRkRDLWI5Q1VtTDVHc0JtblRhcDk3eXN0bm1lVExtSGtBRGw3MWhZOUNn?oc=5",
           "source": "Reuters",
           "publishedAt": "2013-07-08T07:00:00.000Z",
           "summary": "San Francisco plane crash &nbsp;&nbsp; Reuters",
@@ -2788,7 +2780,7 @@
         },
         {
           "title": "Plane crashes in Amsterdam",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNFBfZU93b0xwQ2dBR0QyNGRzWmk2dDBEZ3EtWHVqYXJPeVNqcmdfYTZ0cEo5cjZsWElMS3N0aFMtU2IxbXg3Um5yMThlNFU0b242eHpXTzRsNkhyLTl4cmRla1Z0WmcxVlFoS1JwTGRHeU8xYk9jSWpuaGp3VWNfZmdB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUs4d0VoUGo5X0t2WTkwbFJ2LV9XYlRDUFAwWURYbi1vNHQzd3NWdDIwZzBnUl9TdDhhZmRjcm12bkg3LVc0MF9kdllCWTE4a185Skd1bHZvY2hrS1d5eWZaRS1MX1dpSmxWYXlZZmdBTVg5SUtFRFliUzVNeDZTcnl3?oc=5",
           "source": "Reuters",
           "publishedAt": "2009-02-25T08:00:00.000Z",
           "summary": "Plane crashes in Amsterdam &nbsp;&nbsp; Reuters",
