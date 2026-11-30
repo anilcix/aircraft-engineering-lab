@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:30:13.157180Z",
+  "updatedAt": "2026-11-30T14:21:31.263190Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3096 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -4657,7 +4657,7 @@
       "longitude": -80.146388888,
       "coordinateSource": "Wikidata event coordinate",
       "fatalities": 0,
-      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/FedEx_Express_Flight_910_(2016)",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/FedEx_Express_Flight_910",
       "probableCause": ""
     },
     {
@@ -30313,7 +30313,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Korpijärvi, South Korea",
+      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -45597,7 +45597,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q16702261",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Kemerovsky District",
+      "location": "Barzas",
       "fatalities": 27,
       "probableCause": ""
     },
