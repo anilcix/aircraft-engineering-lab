@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T14:21:31.263190Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3096 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2026-12-01T21:55:49.728458Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3097 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "WIKIDATA-Q142197994",
+      "date": "2026-11-17",
+      "title": "2026 Russian Air Force Antonov An-12 crash",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q142197994",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "operator": "Russian Air Force",
+      "location": "Yagunovo, Russia",
+      "latitude": 55.246944444,
+      "longitude": 86.010277777,
+      "coordinateSource": "Wikidata event-location coordinate",
+      "fatalities": 19,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2026_Russian_Air_Force_Antonov_An-12_crash",
+      "probableCause": ""
+    },
     {
       "id": "US-NTSB-ERA27MA026",
       "date": "2026-11-01",
@@ -872,8 +891,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "New York Helicopter Charter Inc",
-      "aircraft": "N216MH",
-      "family": "N216MH",
+      "aircraft": "Q133872442",
+      "family": "Q133872442",
       "location": "Holland Tunnel, United States",
       "latitude": 40.729131757,
       "longitude": -74.026937108,
@@ -4012,7 +4031,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Khmeimim",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35367,7 +35386,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q16704624",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Luhansk",
+      "location": "Ukrainian Soviet Socialist Republic",
       "latitude": 48.56666667,
       "longitude": 39.34805556,
       "coordinateSource": "Wikidata event coordinate",
@@ -35559,7 +35578,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Eastern Air Lines",
-      "location": "North Carolina, United States",
+      "location": "Raleigh–Durham International Airport, United States",
       "latitude": 35.877777777,
       "longitude": -78.7875,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -42283,6 +42302,7 @@
       "operator": "Aeroflot",
       "location": "Ust-Ordynsky",
       "fatalities": 3,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aeroflot_Flight_05",
       "probableCause": ""
     },
     {
@@ -51976,9 +51996,9 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3096,
-    "totalVisible": 3137,
-    "withCoordinates": 1624
+    "discovery": 3097,
+    "totalVisible": 3138,
+    "withCoordinates": 1625
   },
-  "mapNote": "1624 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1625 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
