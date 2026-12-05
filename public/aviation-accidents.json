@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T04:46:09.159645Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3097 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2026-12-05T12:35:03.556643Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3100 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -1432,7 +1432,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q126365376",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "KLM",
+      "operator": "KLM Cityhopper",
       "location": "Amsterdam Schiphol Airport",
       "latitude": 52.3081,
       "longitude": 4.764169444,
@@ -18230,6 +18230,20 @@
       "probableCause": ""
     },
     {
+      "id": "WIKIDATA-Q139619055",
+      "date": "1997-01-01",
+      "title": "1997 Renan Antonov An-72 disappearance",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q139619055",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "fatalities": 11,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1997_Renan_Antonov_An-72_disappearance",
+      "probableCause": ""
+    },
+    {
       "id": "WIKIDATA-Q4591568",
       "date": "1996-12-24",
       "title": "1996 New Hampshire Learjet crash",
@@ -20831,7 +20845,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q111948125",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Dallas, United States",
+      "location": "Dallas/Fort Worth International Airport, United States",
       "latitude": 32.779166666,
       "longitude": -96.808888888,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -21206,7 +21220,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Pakistan International Airlines",
-      "location": "Lower Himalayan Range, Nepal",
+      "location": "Kathmandu, Nepal",
       "latitude": 27.53277778,
       "longitude": 85.28472222,
       "coordinateSource": "Wikidata event coordinate",
@@ -21396,6 +21410,23 @@
       "latitude": 46.88333333,
       "longitude": 29.65,
       "coordinateSource": "Wikidata event-location coordinate",
+      "probableCause": ""
+    },
+    {
+      "id": "WIKIDATA-Q65246493",
+      "date": "1992-06-22",
+      "title": "VASP Flight 780",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q65246493",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "operator": "VASP",
+      "latitude": -7.584527777,
+      "longitude": -72.916430555,
+      "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/VASP_Cargo_Flight_780",
       "probableCause": ""
     },
     {
@@ -31004,6 +31035,22 @@
       "probableCause": ""
     },
     {
+      "id": "WIKIDATA-Q11737227",
+      "date": "1977-05-13",
+      "title": "LOT Polish Airlines Flight 6883",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q11737227",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "latitude": 33.7667,
+      "longitude": 35.5167,
+      "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/LOT_Polish_Airlines_Flight_6883",
+      "probableCause": ""
+    },
+    {
       "id": "WIKIDATA-Q4577674",
       "date": "1977-05-10",
       "title": "1977 Israeli Air Force Sikorsky CH-53 Sea Stallion crash",
@@ -35578,7 +35625,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Eastern Air Lines",
-      "location": "North Carolina, United States",
+      "location": "Raleigh–Durham International Airport, United States",
       "latitude": 35.877777777,
       "longitude": -78.7875,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -43839,7 +43886,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q20986948",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Norwalk, United States",
+      "location": "California, United States",
       "fatalities": 48,
       "probableCause": ""
     },
@@ -51996,9 +52043,9 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3097,
-    "totalVisible": 3138,
-    "withCoordinates": 1625
+    "discovery": 3100,
+    "totalVisible": 3141,
+    "withCoordinates": 1627
   },
-  "mapNote": "1625 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1627 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
