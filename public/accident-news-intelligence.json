@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:50:10.742Z",
+  "updatedAt": "2026-12-06T14:00:58.459Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -25,7 +25,16 @@
   "cases": {
     "WIKIDATA-Q142197994": {
       "query": "site:flightglobal.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:flightglobal.com Russian Air Force 2026 Antonov An-12 crash || site:aviationweek.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviationweek.com Russian Air Force 2026 Antonov An-12 crash || site:avherald.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:avherald.com Russian Air Force 2026 Antonov An-12 crash || site:aviation-safety.net 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviation-safety.net Russian Air Force 2026 Antonov An-12 crash || site:reuters.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:reuters.com Russian Air Force 2026 Antonov An-12 crash",
-      "articles": []
+      "articles": [
+        {
+          "title": "US Air Force responds to suspected drone activity over UK airbase",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkFnODI2ZmFiRTJzS3N4eXI5TzJqbXpFV3lUM29neFFnSFJJOVlQcDNZR3B3MmczQWlTNDA4ZE13bXpQcm9yQXdROXIzWjBCRnZHNzhwQkxldWtuREJ2Q1BvOFEzcTZRN2tpQkxwb3dCLUtvdzZiUEsxbGNvXzVmWTUzMTVvdHl5cjZBX2Y1VTJzZlFjUnZrMjFrVWZXTWltM1hoSkxDMThmdDdEckQ1NVJMbTE0dXFQYXJMM3NEVQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "summary": "US Air Force responds to suspected drone activity over UK airbase &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        }
+      ]
     },
     "US-NTSB-ERA27MA026": {
       "query": "site:flightglobal.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:flightglobal.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:flightglobal.com \"Learjet 60\" \"year-old\" Greenacres || site:aviationweek.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviationweek.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviationweek.com \"Learjet 60\" \"year-old\" Greenacres || site:avherald.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:avherald.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:avherald.com \"Learjet 60\" \"year-old\" Greenacres || site:aviation-safety.net 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviation-safety.net Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviation-safety.net \"Learjet 60\" \"year-old\" Greenacres || site:reuters.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:reuters.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:reuters.com \"Learjet 60\" \"year-old\" Greenacres",
@@ -225,7 +234,7 @@
         },
         {
           "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZ2ZSX0tjT3JYQVRkc0MyZ1BGWjNHZ3FtQnZqMmE0Yk96WjhWYm5zS0MzNUxvbFRVLVk1aDdDSUlxZkhwY3pBalhfV25JSWVUVVRQRg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
           "source": "Aviation Safety Network",
           "publishedAt": "2026-05-24T07:00:00.000Z",
           "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
@@ -718,8 +727,16 @@
       ]
     },
     "AAIB-AI171-2025": {
-      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:flightglobal.com Air India Boeing 787-8 2025 India Flight AI171 || site:flightglobal.com \"Boeing 787-8\" \"year-old\" Ahmedabad || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:aviationweek.com Air India Boeing 787-8 2025 India Flight AI171 || site:avherald.com Air India Flight AI171 Air India 2025 || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025",
+      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:flightglobal.com Air India Boeing 787-8 2025 India Flight AI171 || site:flightglobal.com \"Boeing 787-8\" \"year-old\" Ahmedabad || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Flight AI171 Air India 2025 || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025",
       "articles": [
+        {
+          "title": "Air India 787 Inspections Provide No Clues For AI 171 Accident Investigation",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pUWmZORFdIb0k3dUxKWkZyb0ZfXzc4Wk5LVXBRSUFHNnZnUmF4ZXExczlkaGJrQ3NyaXVSMkl3U1BlM3dLNFZJZmNvSnBkN1VuNUVaZ3E3MWVjOHFFeTBtenpydEQ4VF9hM3BzUTdGOEN1RFpXbUxPMVZLYUc4VFdJb0c4VGpST0dVRVpYYkhiME1wRDhvUUh1TkJUNUJ6elBYVldIVnpiVFVRdEZCTVI3VHp5NGlxbkpz?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2025-06-17T07:00:00.000Z",
+          "summary": "Air India 787 Inspections Provide No Clues For AI 171 Accident Investigation &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 9
+        },
         {
           "title": "Air India Boeing 787-8 Crashes After Takeoff",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
@@ -727,14 +744,6 @@
           "publishedAt": "2025-06-12T07:00:00.000Z",
           "summary": "Air India Boeing 787-8 Crashes After Takeoff &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 14
-        },
-        {
-          "title": "Air India 787 Crash Being Investigated As ‘Criminal Act,’ Says Safety Expert",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdncwTVAzd0J1S0N3d3VKWXVTWWJicUdtazF2SG1CaW10U2xEUVdyZVBmcGZ0NDhLM2tsaU5hdWNlNnh5TUxqcDl1ZUR0eUxBaThuOEN3N2c0anFSR0ZZcUtXUS00MjJwcy1sVnpfbU1NaXNWa0dRWHNXOFkzdkI2U0dZMDd2WWtqc0piYzBuZTM0NjZPZVdXM0lGcUJ0QmxfZU5EQWZWSHBneFdBVWtfalVTQ2VDOXNGeC1YSnVFRHlhZw?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-07-23T07:00:00.000Z",
-          "summary": "Air India 787 Crash Being Investigated As ‘Criminal Act,’ Says Safety Expert &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 7
         },
         {
           "title": "Air India Begins Rebuilding International Schedule, Adds Ahmedabad–Heathrow",
@@ -883,20 +892,20 @@
       "query": "site:flightglobal.com 2025 Hudson River helicopter crash New York Helicopter Charter Inc 2025 || site:flightglobal.com New York Helicopter Charter Inc Q133872442 2025 River helicopter crash || site:flightglobal.com \"Q133872442\" \"year-old\" Holland Tunnel || site:aviationweek.com 2025 Hudson River helicopter crash New York Helicopter Charter Inc 2025 || site:aviationweek.com New York Helicopter Charter Inc Q133872442 2025 River helicopter crash || site:aviationweek.com \"Q133872442\" \"year-old\" Holland Tunnel || site:avherald.com 2025 Hudson River helicopter crash New York Helicopter Charter Inc 2025 || site:avherald.com New York Helicopter Charter Inc Q133872442 2025 River helicopter crash || site:avherald.com \"Q133872442\" \"year-old\" Holland Tunnel || site:aviation-safety.net 2025 Hudson River helicopter crash New York Helicopter Charter Inc 2025 || site:aviation-safety.net New York Helicopter Charter Inc Q133872442 2025 River helicopter crash || site:aviation-safety.net \"Q133872442\" \"year-old\" Holland Tunnel || site:reuters.com 2025 Hudson River helicopter crash New York Helicopter Charter Inc 2025",
       "articles": [
         {
-          "title": "Tourist helicopter crashes into New York's Hudson River, killing all six aboard",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXRaVHlzR3plTlVGMlZpeGdMTkQ2S0d5NUU2SDVCV0ExRmZsc1pPTnN3SGZpOTB6TElueUNQUVl2Z2xUbHVBblZmUThwbWNYSWppVkw5MUxNU2NEN01uY3BhVDJoUlRmN0djOUw4NVg0eHZDclE4WkxNallTOWVaQVNTVzI5X3hMeEFzbWdjX1hOWUM2eTl1aHJmbC0?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-04-11T07:00:00.000Z",
-          "summary": "Tourist helicopter crashes into New York's Hudson River, killing all six aboard &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
           "title": "History of helicopter crashes in New York City",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUFhSUM3cE16aWNEeWotd25Ddkg1ZEdfR2dMdHlmcFNRdUpkdzRyV2dLdE5ucXhsWE9PZnAyaWJQNjlvMDl3bHlndDNQYUx1Vmt0aXlWSnp1Z2VDNmt2cUdDRm5xTDh4dzJVY0hLS3I1SWRiQ0tTZDJuOV95bk5ud2dSWlo3YS1kYUt3UEln?oc=5",
           "source": "Reuters",
           "publishedAt": "2025-04-10T07:00:00.000Z",
           "summary": "History of helicopter crashes in New York City &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
+        },
+        {
+          "title": "Tourist helicopter crashes into New York's Hudson River, killing all six aboard",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXRaVHlzR3plTlVGMlZpeGdMTkQ2S0d5NUU2SDVCV0ExRmZsc1pPTnN3SGZpOTB6TElueUNQUVl2Z2xUbHVBblZmUThwbWNYSWppVkw5MUxNU2NEN01uY3BhVDJoUlRmN0djOUw4NVg0eHZDclE4WkxNallTOWVaQVNTVzI5X3hMeEFzbWdjX1hOWUM2eTl1aHJmbC0?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-04-11T07:00:00.000Z",
+          "summary": "Tourist helicopter crashes into New York's Hudson River, killing all six aboard &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
         },
         {
           "title": "NTSB probes fatal New York helicopter crash that killed six",
@@ -1161,14 +1170,6 @@
           "publishedAt": "2024-12-29T08:00:00.000Z",
           "summary": "Jeju Air Boeing 737-800 Crashes At South Korean Airport &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 17
-        },
-        {
-          "title": "Key Data Missing From Jeju Air FDR, CVR",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEhZZzN2ZmNKMHpWQXA1Sld2S2dCX0I1dXlwUUt6VzlMQjg4dTVkQUkyMUZBZ1NCTUhLbG4ybnBuUG4xcFpOOUtuZ3VSVU40YmNNRHZBTTJ2SzNuZW5FYzhVMEZKR2xtdE5YTHNGdFV5X0NISjdIRU53QUpkUXBsYmJXbHY0ZXJmc2FVNGJKM1llUzBPNlhnRDVn?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-01-11T08:00:00.000Z",
-          "summary": "Key Data Missing From Jeju Air FDR, CVR &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 6
         },
         {
           "title": "Crash: Jeju B738 at Muan on Dec 29th 2024, gear up landing and overrun",
@@ -1534,12 +1535,12 @@
           "relevanceScore": 6
         },
         {
-          "title": "Inside deadly Singapore Airlines flight SQ321",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWR0S2QwRFJLUEJHbWo2SDNjUnd2LUdwTm9uTlEzYThQN3QwWEZJVE5LWXJDekNua0NRODVMQ1VDVEhTNy1aNVB4TUx5Y044ZmpFN1RSU01ycGhfaEo1a01mSF92TjZyQUN3Um5YU2s3Q0xlZjh5Y2t6U1kyaVpodzItYWlEdy1SQkN2TXpUN0VYbE4xbkZmVjNFQjhLZEQ2VFpUTS16MGJkSm5BLW9CN1ItdFpIWi1t?oc=5",
+          "title": "Singapore Airlines shares slip 1.3% after turbulent flight",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkNhcE15Yk5GRk1zamJQaERLNjFTOS1rOEE0TWtNeTAwZktJTmx0UVlhbVZ1NS1BQWtwcUpWOVhtbUhzcXN0NmN1MXljMUdYM1JWdUhfQTlkM2VHT3NmbDJTSjViUWNCOURkWWpXeHNCYll3bFFTM0F3REhqOGlRNlVzSEFZVmFkb1E2UGt2VlF1RDdRNTA2dVRmUE40Z3drWW9jSEQ0N2g?oc=5",
           "source": "Reuters",
-          "publishedAt": "2024-05-21T07:00:00.000Z",
-          "summary": "Inside deadly Singapore Airlines flight SQ321 &nbsp;&nbsp; Reuters",
-          "relevanceScore": 7
+          "publishedAt": "2024-05-22T07:00:00.000Z",
+          "summary": "Singapore Airlines shares slip 1.3% after turbulent flight &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
@@ -1555,20 +1556,20 @@
           "relevanceScore": 4
         },
         {
-          "title": "Experts point at Boeing as investigation into Alaska 737 Max incident gets underway",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1VreW1hTEIxcXRneUlLX0ZFYUdSaF9vZnA3elhSeHBDUmFCbmgxQl94d3d3Vm1JWWdaOGN2dzBmdGFWWWg5LXlFd0JvMWdTMnh3V3h4MUFGYjdIcVdHcDNWOTI3MEotbnE4TjNQejB2TXpGekUzTFBFUnkzdEdSTjJqTEU5cW5hOTZKV21fMTVaR1JtZVVwcFpadkZyVVpWTDVDYVJLRE1lWk4tRTl1SnQ1RlQwOVpEUTNmSldaOV9USDc3cEJtcDhLZFA?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2024-01-07T08:00:00.000Z",
-          "summary": "Experts point at Boeing as investigation into Alaska 737 Max incident gets underway &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 6
-        },
-        {
           "title": "Guide roller fittings on Alaska Max 9 door plug are fractured: NTSB",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekQ5TEYwM2tfX1NPdFJobEdPQW5SX2d2Y0tqMHRoVXozTUlMRWp4V1pielE1TjQxUGhPeDhyYmllNy1TbF9CV1JqRld1NFlfaTR6d0xpbk8ySm5MNE9ncEp5Y1Y5cVUxdlRXOVlWbnlkUE0tTnZrUEVPNndVcFlIaV94Y01VTVdBdDRzZV9NVGZtb2VDUFhpSElGTGlCb3BRMHItcVY0VXV2YWFBdzVhMFhRVHgyUQ?oc=5",
           "source": "FlightGlobal",
           "publishedAt": "2024-01-09T08:00:00.000Z",
           "summary": "Guide roller fittings on Alaska Max 9 door plug are fractured: NTSB &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 4
+        },
+        {
+          "title": "United Airlines cancels 270 flights due to Boeing 737 Max 9 grounding",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlZqS2tja1pTaWNMOUdWalpFLUg4VXZNTGxKc2Nsdzc3emFJNHBHN0tUei03a0NsejkyWWFJM1ZZLThOTDFhSE9DR2RVa29EUDNzb1RMZ3doUkQtTFZhWks3eHNmQUpyZjVBem1lSnZ2emlOX1I0M0pCV0hoeG1jeHR6aWI2bG9La1VacUtzbWV1eEo5ZG1iS2NvWHZxbVdkeTlOSWpmdUhEMlJGemxjYUY5S1Z0RlRlNFE?oc=5",
+          "source": "FlightGlobal",
+          "publishedAt": "2024-01-07T08:00:00.000Z",
+          "summary": "United Airlines cancels 270 flights due to Boeing 737 Max 9 grounding &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 6
         },
         {
           "title": "Accident: Alaska B39M at Portland on Jan 5th 2024, emergency exit plug and panel separated in flight",
@@ -1672,19 +1673,19 @@
           "relevanceScore": 9
         },
         {
-          "title": "Key moments of Tokyo runway collision",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-01-05T08:00:00.000Z",
-          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
           "title": "Crews begin clearing plane wreckage from Japan runway collision",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzM2SThNVHZoSGZpY2RzaUItVG0xQm5SVVR0amVRcE5LZllhSlZ4Q2VYMGpjN0c3dnhuYWN4NWtMZjkzM09hVDBQNERkNjNpSW9TSDVtOGdWSnY0Tnl5eUtKNG9KbFV2SG1nNWZVaXE1RmlXeFdVSzVaby03bUIzUnl6QWlPYzlwRENISFhJeFE5RmtUR0hNa1l3OXM0S01rZDVONkFFSnZWSDhuZnBmSVJyY3J3VUE?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-01-05T08:00:00.000Z",
           "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
+        },
+        {
+          "title": "Key moments of Tokyo runway collision",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-05T08:00:00.000Z",
+          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
         }
       ]
@@ -1738,14 +1739,6 @@
           "source": "Reuters",
           "publishedAt": "2023-01-19T08:00:00.000Z",
           "summary": "No hope of any survivors in Nepal's deadliest crash in 30 years, officials say &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
-        },
-        {
-          "title": "Nepal finds all but one missing person following deadly plane crash",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVLcEZqcU91eU1hMVdzTEt6Q1dVYkxlelNzbmE0eHEyQjZCNGZMbzNRcW5XN0Q5LVRJVzlNTm02cTY3SEZFWHhsQU5IQVhtMTFXRnY3bFZnYlF6d2drYXFreVlBOWt0eGlFNXhjS1lsckY5bXJVY2ZDSlRld2JrWGVibkRWanpzbm1oaEc0b054Q2ZtNGRmbEUxZmRLamQ2UXNBMnFIRkd0M1hQUktBUVFFUm4zZWZsclhlNFZR?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2023-01-17T08:00:00.000Z",
-          "summary": "Nepal finds all but one missing person following deadly plane crash &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
         }
       ]
@@ -1998,20 +1991,20 @@
           "relevanceScore": 4
         },
         {
-          "title": "Pakistan International Airlines Airbus A320 Crashes In Karachi",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTBITUY1SlB6VE5FMVlMWXJ3VW1WYy10cmVBV3pPOHJZOFN3MmQyaHdCQUo4c0dXbHpjM2pWSjFLZXdwRm1uRVVwdmJ2UHBfd1dOMWpQQVpwcGVwZnFXV1FEN3drT0JQNW01Zmxwdkx2TVNjdE9KajRVQ3NmVFZOTllNTDB6a0wzRGFqVS02eHhtR1NCM2xnSENDMExrbkdmVFpfbjlZUTRmdEF6NHNoUm9YZEcxaVdLa0E?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2020-05-22T07:00:00.000Z",
-          "summary": "Pakistan International Airlines Airbus A320 Crashes In Karachi &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 12
-        },
-        {
           "title": "EASA Lifts Pakistan International Airlines Flight Ban",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnBYWl9qM1ZLLTRIMTAxOV9BSDVGVnZrd3JlS01NY3pETENyX09tMEJiZzBRY3loNldKaTNkT2lYclNoejNmOWxfTGFoWXRPOFlXbWsxRU9uMG94SFlhZmxWdGctMjRfWTN0czdrak8zTjRvc25aYjIzR3ZNOWI2MW9PV05uZldDWmcxaWNlNmdDbTZaU3ZHMmo0amVvdUMwLTl2eTl1bC1YalpHUS1tZ3lvcHQ?oc=5",
           "source": "Aviation Week",
           "publishedAt": "2024-11-29T08:00:00.000Z",
           "summary": "EASA Lifts Pakistan International Airlines Flight Ban &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 4
+        },
+        {
+          "title": "Pakistan International Airlines Airbus A320 Crashes In Karachi",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTBITUY1SlB6VE5FMVlMWXJ3VW1WYy10cmVBV3pPOHJZOFN3MmQyaHdCQUo4c0dXbHpjM2pWSjFLZXdwRm1uRVVwdmJ2UHBfd1dOMWpQQVpwcGVwZnFXV1FEN3drT0JQNW01Zmxwdkx2TVNjdE9KajRVQ3NmVFZOTllNTDB6a0wzRGFqVS02eHhtR1NCM2xnSENDMExrbkdmVFpfbjlZUTRmdEF6NHNoUm9YZEcxaVdLa0E?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2020-05-22T07:00:00.000Z",
+          "summary": "Pakistan International Airlines Airbus A320 Crashes In Karachi &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 12
         },
         {
           "title": "Preliminary Report Questions Crew Actions In Pakistan A320 Accident",
@@ -2046,19 +2039,19 @@
           "relevanceScore": 9
         },
         {
-          "title": "Crashed Pakistan plane hit runway three times on first approach - minister",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGw0dHVuaXNfUHFwa3dwaUZSei1FbktaMHZGN3Q0cVVQYklwQ1duZUNVTjl3Y1Z3Zk54Z2lpMi1SdmRSUzlKNm1RVWZvVGV6Y3BfU3NmcGJ3RUgxSnNJbG9RTWpUVUwtTWRZcVZKODd1dDhkbk5VQjRNdjhXVWl5NzRIZFQ3WXhoUnNucUJ0WTQ1NjZRYXdaWnpLeFktZG9HbTI2RkM4QndLb004alNKNW9WTVI2X0VZVld3UENvdm5uMjA?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2020-05-28T07:00:00.000Z",
-          "summary": "minister &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
-        },
-        {
           "title": "PIA spokesman says blackbox recovered from Karachi plane crash site",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbEpndmhhTnhocUdva1BiSzU3R3cyRzNZVDAwd3NtTG00eFJ2VmVUVXgyX0VEdF9RYWNuNGZCb3VaYjJrZmlqbmFUZFM2TTdGd0piZ1dtTXU0cGxteEtQcF9YeGxYVnczcFhCSGxrcjZFd0RsS0NQU1ROM0Fwdjg5ZHk0VklGMVJNNEI1Zm5aZTV5dzlUaERYRkRFNEhDMmZscldrZTF4c1RsTkdIRHRsWDMtTURUVDVadzZPUA?oc=5",
           "source": "Reuters",
           "publishedAt": "2020-05-23T07:00:00.000Z",
           "summary": "PIA spokesman says blackbox recovered from Karachi plane crash site &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
+        },
+        {
+          "title": "Crashed Pakistan plane hit runway three times on first approach - minister",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGw0dHVuaXNfUHFwa3dwaUZSei1FbktaMHZGN3Q0cVVQYklwQ1duZUNVTjl3Y1Z3Zk54Z2lpMi1SdmRSUzlKNm1RVWZvVGV6Y3BfU3NmcGJ3RUgxSnNJbG9RTWpUVUwtTWRZcVZKODd1dDhkbk5VQjRNdjhXVWl5NzRIZFQ3WXhoUnNucUJ0WTQ1NjZRYXdaWnpLeFktZG9HbTI2RkM4QndLb004alNKNW9WTVI2X0VZVld3UENvdm5uMjA?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2020-05-28T07:00:00.000Z",
+          "summary": "minister &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
         }
       ]
@@ -2081,14 +2074,6 @@
           "publishedAt": "2020-01-08T08:00:00.000Z",
           "summary": "Ukraine International Airlines Boeing 737-800 Crashes Near Tehran &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 17
-        },
-        {
-          "title": "Flight PS752 Was Trying To Return To Airport When It Crashed, Iran Says",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRW1ZNU5TcDFkLXBYeEZiUmxNOHdLM0Y5N1RxTm5kcmVlZjlySDBjOXIzTl8wNjV4bDBRU19Ec3F5MGdLcDhWWTVibWZILV9qRWZXdVJ1TXJ3NTNfWTQtVC1MVzQ5ZnRVN3BtcmFKMDUtU2JYcWswTUN5WkpFWHdDOXloMXdYYlRzN3VmaWxKUmVTVzF4QWFfMktfdEJSc255SURhVEZ3?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2020-01-09T08:00:00.000Z",
-          "summary": "Flight PS752 Was Trying To Return To Airport When It Crashed, Iran Says &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 5
         },
         {
           "title": "Crash: UIA B738 at Tehran on Jan 8th 2020, lost height after departure, aircraft shot down by Iran's armed forces",
@@ -2314,14 +2299,6 @@
           "relevanceScore": 7
         },
         {
-          "title": "Crash: Lion B38M near Jakarta on Oct 29th 2018, aircraft lost height and crashed into Java Sea, wrong AoA data",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvOElXLUlSLThlM0lGZGJpWndIcGVYb2FsM2ZDbU5IRUk3Z2RaOVo1TDhaWDZTVXhsaHpSUGREUWFlWTdmZ3ZHTzRZOHJqX0VTVmxQUkhibE9yRkFLMVRB?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2018-10-29T07:00:00.000Z",
-          "summary": "Crash: Lion B38M near Jakarta on Oct 29th 2018, aircraft lost height and crashed into Java Sea, wrong AoA data &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 7
-        },
-        {
           "title": "Loss of control Accident Boeing 737 MAX 8 PK-LQP, Monday 29 October 2018",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmbnFUeklwajhjUFpOVmZGU09xWkVKUWtyTHdzZGdTNDhHc0RiYkxESWxkZGFRb2l1T1dzSkVhRkQwR0hWLUNEMDRGYTg3NEJZQ1E?oc=5",
           "source": "Aviation Safety Network",
@@ -2389,6 +2366,14 @@
           "publishedAt": "2018-04-27T07:00:00.000Z",
           "summary": "Passenger sues Southwest Airlines over fatal engine explosion &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
+        },
+        {
+          "title": "Southwest Airlines Confirms Accident Involving Flight 1380",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3d1SURHamRqczBNS1dYVGhKT0hsdWl2VlU3cG9ydUVOT0dsQUh5dTVFM1hUR0hZWVpNQmF4OTlFT0QwNFdIOERRckpMLVhmM1g4RmVQLUppMXNadWxON2ZnNTFyckFQSDBNZ3dBZWtMdGlTUjh6SHVZRTF1dzE1M1NxbkMwaTB3cFpJcjJUUkpkTUNPeTUwSjJsS1lMb2JUWFVtRE1iZEY?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2018-04-17T07:00:00.000Z",
+          "summary": "Southwest Airlines Confirms Accident Involving Flight 1380 &nbsp;&nbsp; Reuters",
+          "relevanceScore": 7
         }
       ]
     },
@@ -2682,7 +2667,7 @@
       ]
     },
     "GCAA-UPS6-2010": {
-      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:reuters.com \"Boeing 747-400F\" \"year-old\" Near Dubai",
+      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010",
       "articles": [
         {
           "title": "Crash: UPS B744 at Dubai on Sep 3rd 2010, cargo fire",
@@ -2699,6 +2684,14 @@
           "publishedAt": "2010-09-03T07:00:00.000Z",
           "summary": "Accident Boeing 747-44AF (SCD) N571UP, Friday 3 September 2010 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 4
+        },
+        {
+          "title": "UPS cargo plane crashes in Dubai, two killed",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXdjTkVPWjU4c3RvQ1FKSjJHbHRsVERKY2RzZHRGbmVmS3lxTWtqYTA1aUlLZzRtbVlNTk9xbjBOQ1ZNendsbUxnalJvZy1zN1N6b2Y1cFJxTHZfXzMybEllR3doWUkwOVZvN3JWcXNVbXBneWY4eUJNTkJaMGdScEI0ZDFQVE93R0ZzNGN6Y2RyMkFCai1NaHRmaWU?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2010-09-03T07:00:00.000Z",
+          "summary": "UPS cargo plane crashes in Dubai, two killed &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
@@ -2755,7 +2748,7 @@
         },
         {
           "title": "Search for Air France flight remnants",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORE5fTU9XOG1zMWp0bDdlSld3VlhoZV9DVTMtYzZBWkxkZW4wcGZMTE5uRl9yUXVYQ0pFczJRU19aanhSbndDZzA0ZkFlaEg4eVY3b0JfY29XOEFyNkIwRFhJaHc4WVpKZHRDR0ZxRHIyWmJEaFlaNnV1bVJBZEkxMmk4dDhfMnpIc3p0TTJRX0R1QQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmY5T1BGaFdaUUpLY1RZRXhTaUxWSXhYZWJFUFFDQ0owOHA2VzhwelFDVjdUX0RYeVI3UjB3WFp3bGpvWVpLYVMxenB6ZHFkNmwxMWpGbzIwXzFjTnVYanhLU0Q5S0ZNTWVDOUo1a0JxOFNURzZDMVJGeHJpams4ZTF1cmF4TU5XVmlYMzNGdWtiZw?oc=5",
           "source": "Reuters",
           "publishedAt": "2009-06-15T07:00:00.000Z",
           "summary": "Search for Air France flight remnants &nbsp;&nbsp; Reuters",
@@ -2816,7 +2809,7 @@
         },
         {
           "title": "Plane crashes in Amsterdam",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUs4d0VoUGo5X0t2WTkwbFJ2LV9XYlRDUFAwWURYbi1vNHQzd3NWdDIwZzBnUl9TdDhhZmRjcm12bkg3LVc0MF9kdllCWTE4a185Skd1bHZvY2hrS1d5eWZaRS1MX1dpSmxWYXlZZmdBTVg5SUtFRFliUzVNeDZTcnl3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNFBfZU93b0xwQ2dBR0QyNGRzWmk2dDBEZ3EtWHVqYXJPeVNqcmdfYTZ0cEo5cjZsWElMS3N0aFMtU2IxbXg3Um5yMThlNFU0b242eHpXTzRsNkhyLTl4cmRla1Z0WmcxVlFoS1JwTGRHeU8xYk9jSWpuaGp3VWNfZmdB?oc=5",
           "source": "Reuters",
           "publishedAt": "2009-02-25T08:00:00.000Z",
           "summary": "Plane crashes in Amsterdam &nbsp;&nbsp; Reuters",
