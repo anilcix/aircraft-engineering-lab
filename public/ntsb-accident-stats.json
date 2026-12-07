@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-11-30T17:08:35.598506Z",
+  "generatedAt": "2026-12-07T17:15:52.501201Z",
   "coverageNote": "Official NTSB downloadable aviation dataset, 1982-present. Type and operator counts are NTSB-scope accident records, not a global accident census.",
   "causeMethodNote": "Cause/contributing-factor categories are AEL multi-label groupings derived primarily from NTSB Findings text, with narrative fallback when no finding category matches. They are not an official NTSB single-cause taxonomy; one event may appear in multiple categories.",
-  "totalAccidents": 29075,
-  "recognizedAccidentEvents": 801,
-  "totalAircraftRecords": 842,
+  "totalAccidents": 29165,
+  "recognizedAccidentEvents": 807,
+  "totalAircraftRecords": 849,
   "causeCategories": [
     {
       "category": "Other / uncategorized",
-      "count": 304,
-      "percentOfEvents": 38.0
+      "count": 309,
+      "percentOfEvents": 38.3
     },
     {
       "category": "Weather / environment",
-      "count": 251,
-      "percentOfEvents": 31.3
+      "count": 252,
+      "percentOfEvents": 31.2
     },
     {
       "category": "Pilot / flight crew",
       "count": 198,
-      "percentOfEvents": 24.7
+      "percentOfEvents": 24.5
     },
     {
       "category": "ATC / airport / ground infrastructure",
       "count": 123,
-      "percentOfEvents": 15.4
+      "percentOfEvents": 15.2
     },
     {
       "category": "Maintenance / inspection",
-      "count": 79,
+      "count": 80,
       "percentOfEvents": 9.9
     },
     {
       "category": "Engine / powerplant",
       "count": 60,
-      "percentOfEvents": 7.5
+      "percentOfEvents": 7.4
     },
     {
       "category": "Structural / material",
-      "count": 57,
-      "percentOfEvents": 7.1
+      "count": 58,
+      "percentOfEvents": 7.2
     },
     {
       "category": "Aircraft systems / component",
-      "count": 49,
-      "percentOfEvents": 6.1
+      "count": 50,
+      "percentOfEvents": 6.2
     },
     {
       "category": "Fuel / fire / explosion",
@@ -55,7 +55,7 @@
   "operatorStats": [
     {
       "operator": "SOUTHWEST AIRLINES CO",
-      "accidents": 47,
+      "accidents": 48,
       "fatalAccidents": 1,
       "fatalities": 1,
       "families": [
@@ -63,7 +63,7 @@
         "Boeing 737 MAX",
         "Boeing 737 NG"
       ],
-      "avgAccidentAircraftAgeYears": 13.2
+      "avgAccidentAircraftAgeYears": 12.9
     },
     {
       "operator": "DELTA AIR LINES INC",
@@ -398,6 +398,16 @@
       "avgAccidentAircraftAgeYears": 19.0
     },
     {
+      "operator": "Singapore Airlines",
+      "accidents": 3,
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "families": [
+        "Boeing 777",
+        "Boeing 787"
+      ]
+    },
+    {
       "operator": "ALASKA AIRLINES INC",
       "accidents": 3,
       "fatalAccidents": 0,
@@ -559,15 +569,6 @@
       "families": [
         "ATR 42",
         "Boeing 737 Family"
-      ]
-    },
-    {
-      "operator": "Singapore Airlines",
-      "accidents": 2,
-      "fatalAccidents": 1,
-      "fatalities": 1,
-      "families": [
-        "Boeing 777"
       ]
     },
     {
@@ -922,29 +923,29 @@
       "family": "Boeing 737 Family",
       "make": "BOEING",
       "model": "737",
-      "accidents": 299,
+      "accidents": 300,
       "fatalAccidents": 22,
       "fatalities": 1667,
       "causeCategories": [
         {
           "category": "Other / uncategorized",
-          "count": 155,
-          "percentOfEvents": 51.8
+          "count": 156,
+          "percentOfEvents": 52.0
         },
         {
           "category": "Weather / environment",
           "count": 70,
-          "percentOfEvents": 23.4
+          "percentOfEvents": 23.3
         },
         {
           "category": "ATC / airport / ground infrastructure",
           "count": 54,
-          "percentOfEvents": 18.1
+          "percentOfEvents": 18.0
         },
         {
           "category": "Pilot / flight crew",
           "count": 54,
-          "percentOfEvents": 18.1
+          "percentOfEvents": 18.0
         },
         {
           "category": "Maintenance / inspection",
@@ -954,7 +955,7 @@
         {
           "category": "Structural / material",
           "count": 19,
-          "percentOfEvents": 6.4
+          "percentOfEvents": 6.3
         },
         {
           "category": "Engine / powerplant",
@@ -1125,49 +1126,49 @@
       "family": "Airbus A320 Family",
       "make": "AIRBUS",
       "model": "A320",
-      "accidents": 105,
+      "accidents": 107,
       "fatalAccidents": 8,
       "fatalities": 868,
       "causeCategories": [
         {
           "category": "Weather / environment",
           "count": 46,
-          "percentOfEvents": 43.8
+          "percentOfEvents": 43.0
         },
         {
           "category": "Pilot / flight crew",
           "count": 33,
-          "percentOfEvents": 31.4
+          "percentOfEvents": 30.8
         },
         {
           "category": "Other / uncategorized",
-          "count": 19,
-          "percentOfEvents": 18.1
+          "count": 21,
+          "percentOfEvents": 19.6
         },
         {
           "category": "Engine / powerplant",
           "count": 11,
-          "percentOfEvents": 10.5
+          "percentOfEvents": 10.3
         },
         {
           "category": "ATC / airport / ground infrastructure",
           "count": 10,
-          "percentOfEvents": 9.5
+          "percentOfEvents": 9.3
         },
         {
           "category": "Structural / material",
           "count": 4,
-          "percentOfEvents": 3.8
+          "percentOfEvents": 3.7
         },
         {
           "category": "Aircraft systems / component",
           "count": 3,
-          "percentOfEvents": 2.9
+          "percentOfEvents": 2.8
         },
         {
           "category": "Maintenance / inspection",
           "count": 3,
-          "percentOfEvents": 2.9
+          "percentOfEvents": 2.8
         }
       ],
       "operatorStats": [
@@ -1324,54 +1325,54 @@
       "family": "Boeing 767",
       "make": "BOEING",
       "model": "767",
-      "accidents": 65,
+      "accidents": 67,
       "fatalAccidents": 1,
       "fatalities": 3,
       "causeCategories": [
         {
           "category": "Weather / environment",
           "count": 26,
-          "percentOfEvents": 40.0
+          "percentOfEvents": 38.8
+        },
+        {
+          "category": "Other / uncategorized",
+          "count": 21,
+          "percentOfEvents": 31.3
         },
         {
           "category": "Pilot / flight crew",
           "count": 20,
-          "percentOfEvents": 30.8
-        },
-        {
-          "category": "Other / uncategorized",
-          "count": 19,
-          "percentOfEvents": 29.2
+          "percentOfEvents": 29.9
         },
         {
           "category": "ATC / airport / ground infrastructure",
           "count": 9,
-          "percentOfEvents": 13.8
+          "percentOfEvents": 13.4
         },
         {
           "category": "Maintenance / inspection",
           "count": 8,
-          "percentOfEvents": 12.3
+          "percentOfEvents": 11.9
         },
         {
           "category": "Aircraft systems / component",
           "count": 6,
-          "percentOfEvents": 9.2
+          "percentOfEvents": 9.0
         },
         {
           "category": "Structural / material",
           "count": 6,
-          "percentOfEvents": 9.2
+          "percentOfEvents": 9.0
         },
         {
           "category": "Engine / powerplant",
           "count": 4,
-          "percentOfEvents": 6.2
+          "percentOfEvents": 6.0
         },
         {
           "category": "Fuel / fire / explosion",
           "count": 4,
-          "percentOfEvents": 6.2
+          "percentOfEvents": 6.0
         }
       ],
       "operatorStats": [
@@ -1520,7 +1521,7 @@
         "UNITED PARCEL SERVICE CO",
         "United Airlines"
       ],
-      "avgAgeYears": 23.4,
+      "avgAgeYears": 23.2,
       "minAgeYears": 3.0,
       "maxAgeYears": 36.0
     },
@@ -2287,44 +2288,44 @@
       "family": "Boeing 787",
       "make": "BOEING",
       "model": "787",
-      "accidents": 30,
+      "accidents": 31,
       "fatalAccidents": 0,
       "fatalities": 0,
       "causeCategories": [
         {
           "category": "Other / uncategorized",
-          "count": 18,
-          "percentOfEvents": 60.0
+          "count": 19,
+          "percentOfEvents": 61.3
         },
         {
           "category": "Weather / environment",
           "count": 9,
-          "percentOfEvents": 30.0
+          "percentOfEvents": 29.0
         },
         {
           "category": "Pilot / flight crew",
           "count": 7,
-          "percentOfEvents": 23.3
+          "percentOfEvents": 22.6
         },
         {
           "category": "Maintenance / inspection",
           "count": 4,
-          "percentOfEvents": 13.3
+          "percentOfEvents": 12.9
         },
         {
           "category": "ATC / airport / ground infrastructure",
           "count": 3,
-          "percentOfEvents": 10.0
+          "percentOfEvents": 9.7
         },
         {
           "category": "Aircraft systems / component",
           "count": 1,
-          "percentOfEvents": 3.3
+          "percentOfEvents": 3.2
         },
         {
           "category": "Structural / material",
           "count": 1,
-          "percentOfEvents": 3.3
+          "percentOfEvents": 3.2
         }
       ],
       "operatorStats": [
@@ -2439,6 +2440,12 @@
         },
         {
           "operator": "Scoot Airlines",
+          "accidents": 1,
+          "fatalAccidents": 0,
+          "fatalities": 0
+        },
+        {
+          "operator": "Singapore Airlines",
           "accidents": 1,
           "fatalAccidents": 0,
           "fatalities": 0
@@ -3072,45 +3079,50 @@
       "family": "Boeing 737 MAX",
       "make": "BOEING",
       "model": "737-8",
-      "accidents": 10,
+      "accidents": 11,
       "fatalAccidents": 0,
       "fatalities": 0,
       "causeCategories": [
         {
           "category": "Pilot / flight crew",
           "count": 5,
-          "percentOfEvents": 50.0
+          "percentOfEvents": 45.5
         },
         {
           "category": "Weather / environment",
-          "count": 4,
-          "percentOfEvents": 40.0
+          "count": 5,
+          "percentOfEvents": 45.5
         },
         {
           "category": "Aircraft systems / component",
-          "count": 3,
-          "percentOfEvents": 30.0
+          "count": 4,
+          "percentOfEvents": 36.4
         },
         {
           "category": "Structural / material",
-          "count": 2,
-          "percentOfEvents": 20.0
+          "count": 3,
+          "percentOfEvents": 27.3
+        },
+        {
+          "category": "Maintenance / inspection",
+          "count": 1,
+          "percentOfEvents": 9.1
         }
       ],
       "operatorStats": [
+        {
+          "operator": "SOUTHWEST AIRLINES CO",
+          "accidents": 3,
+          "fatalAccidents": 0,
+          "fatalities": 0,
+          "avgAccidentAircraftAgeYears": 3.0
+        },
         {
           "operator": "UNITED AIRLINES INC",
           "accidents": 3,
           "fatalAccidents": 0,
           "fatalities": 0,
           "avgAccidentAircraftAgeYears": 0.7
-        },
-        {
-          "operator": "SOUTHWEST AIRLINES CO",
-          "accidents": 2,
-          "fatalAccidents": 0,
-          "fatalities": 0,
-          "avgAccidentAircraftAgeYears": 3.5
         },
         {
           "operator": "United Airlines",
@@ -3142,8 +3154,8 @@
         }
       ],
       "sampleOperators": [
-        "UNITED AIRLINES INC",
         "SOUTHWEST AIRLINES CO",
+        "UNITED AIRLINES INC",
         "United Airlines",
         "ALASKA AIRLINES INC",
         "American Airlines Inc",
