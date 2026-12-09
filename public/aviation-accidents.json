@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T14:08:37.661007Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3100 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2026-12-09T17:17:47.046887Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3101 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -1625,7 +1625,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -5935,6 +5935,22 @@
       "probableCause": ""
     },
     {
+      "id": "WIKIDATA-Q141745256",
+      "date": "2014-10-20",
+      "title": "Unijet Flight 074P",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q141745256",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "latitude": 55.5961,
+      "longitude": 37.2675,
+      "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Unijet_Flight_074P",
+      "probableCause": ""
+    },
+    {
       "id": "WIKIDATA-Q18328407",
       "date": "2014-10-20",
       "title": "2014 Vnukovo Dassault Falcon 50 crash",
@@ -5944,6 +5960,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q18328407",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "location": "Vnukovo International Airport",
       "latitude": 55.5961,
       "longitude": 37.2675,
       "coordinateSource": "Wikidata event coordinate",
@@ -14155,7 +14172,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q6952032",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Quatro de Fevereiro Airport, Angola",
+      "location": "Quatro de Fevereiro Airport, Q916",
       "latitude": -8.85833,
       "longitude": 13.2311,
       "coordinateSource": "Wikidata event coordinate",
@@ -15829,7 +15846,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q28223278",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Angola",
+      "location": "Q916",
       "latitude": -8.893888888,
       "longitude": 13.215277777,
       "coordinateSource": "Wikidata event coordinate",
@@ -24435,7 +24452,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q18408498",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Angola",
+      "location": "Q916",
       "latitude": -12.35,
       "longitude": 17.35,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -25819,6 +25836,7 @@
       "latitude": 54.71361111,
       "longitude": 52.86333333,
       "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aeroflot_Flight_F-77",
       "probableCause": ""
     },
     {
@@ -25923,7 +25941,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Soviet Air Forces",
-      "location": "Angola",
+      "location": "Q916",
       "latitude": -14.711403,
       "longitude": 18.125237,
       "coordinateSource": "Wikidata event coordinate",
@@ -30363,7 +30381,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
+      "location": "Korpijärvi, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -31467,7 +31485,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Aeroflot",
-      "location": "Panfilovo",
+      "location": "Almaty International Airport",
       "latitude": 43.37638889,
       "longitude": 77.10277778,
       "coordinateSource": "Wikidata event coordinate",
@@ -35415,7 +35433,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "runway",
+      "location": "Addis Ababa Bole International Airport",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -38746,7 +38764,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Flying Tiger Line",
-      "location": "Da Nang International Airport",
+      "location": "Da Nang",
       "fatalities": 111,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1966_Flying_Tiger_Line_Canadair_CL-44_crash",
       "probableCause": ""
@@ -52043,9 +52061,9 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3100,
-    "totalVisible": 3141,
-    "withCoordinates": 1627
+    "discovery": 3101,
+    "totalVisible": 3142,
+    "withCoordinates": 1628
   },
-  "mapNote": "1627 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1628 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
