@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:01:08.631Z",
+  "updatedAt": "2026-12-09T18:31:41.564Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -25,16 +25,7 @@
   "cases": {
     "WIKIDATA-Q142197994": {
       "query": "site:flightglobal.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:flightglobal.com Russian Air Force 2026 Antonov An-12 crash || site:aviationweek.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviationweek.com Russian Air Force 2026 Antonov An-12 crash || site:avherald.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:avherald.com Russian Air Force 2026 Antonov An-12 crash || site:aviation-safety.net 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviation-safety.net Russian Air Force 2026 Antonov An-12 crash || site:reuters.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:reuters.com Russian Air Force 2026 Antonov An-12 crash",
-      "articles": [
-        {
-          "title": "US Air Force responds to suspected drone activity over UK airbase",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkFnODI2ZmFiRTJzS3N4eXI5TzJqbXpFV3lUM29neFFnSFJJOVlQcDNZR3B3MmczQWlTNDA4ZE13bXpQcm9yQXdROXIzWjBCRnZHNzhwQkxldWtuREJ2Q1BvOFEzcTZRN2tpQkxwb3dCLUtvdzZiUEsxbGNvXzVmWTUzMTVvdHl5cjZBX2Y1VTJzZlFjUnZrMjFrVWZXTWltM1hoSkxDMThmdDdEckQ1NVJMbTE0dXFQYXJMM3NEVQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "summary": "US Air Force responds to suspected drone activity over UK airbase &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        }
-      ]
+      "articles": []
     },
     "US-NTSB-ERA27MA026": {
       "query": "site:flightglobal.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:flightglobal.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:flightglobal.com \"Learjet 60\" \"year-old\" Greenacres || site:aviationweek.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviationweek.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviationweek.com \"Learjet 60\" \"year-old\" Greenacres || site:avherald.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:avherald.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:avherald.com \"Learjet 60\" \"year-old\" Greenacres || site:aviation-safety.net 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviation-safety.net Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviation-safety.net \"Learjet 60\" \"year-old\" Greenacres || site:reuters.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:reuters.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:reuters.com \"Learjet 60\" \"year-old\" Greenacres",
@@ -225,19 +216,19 @@
       "query": "site:flightglobal.com 2026 Aerodiana Cessna 208 crash 2026 || site:flightglobal.com 2026 Cessna 208 crash || site:aviationweek.com 2026 Aerodiana Cessna 208 crash 2026 || site:aviationweek.com 2026 Cessna 208 crash || site:avherald.com 2026 Aerodiana Cessna 208 crash 2026 || site:avherald.com 2026 Cessna 208 crash || site:aviation-safety.net 2026 Aerodiana Cessna 208 crash 2026 || site:aviation-safety.net 2026 Cessna 208 crash || site:reuters.com 2026 Aerodiana Cessna 208 crash 2026",
       "articles": [
         {
-          "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
-          "source": "Aviation Safety Network",
-          "publishedAt": "2026-05-24T07:00:00.000Z",
-          "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
-          "relevanceScore": 4
-        },
-        {
           "title": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sa01VdkFEWm1lb0xCaUp0aGxOZGw1LVhwTDZCdEUxcWtQWjB0MkE3TmNNNUtxemVaWnJ6a0ZETWt5MzJoV09NOW1CaC1XY2hDZWlYRHJB?oc=5",
           "source": "Aviation Safety Network",
           "publishedAt": "2026-06-21T07:00:00.000Z",
           "summary": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026 &nbsp;&nbsp; Aviation Safety Network",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
+          "source": "Aviation Safety Network",
+          "publishedAt": "2026-05-24T07:00:00.000Z",
+          "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 4
         },
         {
@@ -831,19 +822,19 @@
           "relevanceScore": 4
         },
         {
-          "title": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81YVd5R1dJTklsUWd3NWRPbE5OSUZhMzlweGhmTUtSb296bFEtTGg1MTF2a0F0MXF2enA3a1JiaUxYSTV2YVRNeHo3Q2hWenRu?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 6
-        },
-        {
           "title": "Crash: India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUjUwdndJWTFJVzQtSGdreFRLT2ZaMXB3bUpnTFI2eXUxWko1YXZiQ0p6M1Mta0xIeFg3Q1U4RExNUXF6OWZOMVlQMEowdXFB?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2025-06-12T07:00:00.000Z",
           "summary": "Crash: India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported &nbsp;&nbsp; The Aviation Herald",
+          "relevanceScore": 6
+        },
+        {
+          "title": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81YVd5R1dJTklsUWd3NWRPbE5OSUZhMzlweGhmTUtSb296bFEtTGg1MTF2a0F0MXF2enA3a1JiaUxYSTV2YVRNeHo3Q2hWenRu?oc=5",
+          "source": "The Aviation Herald",
+          "publishedAt": "2025-06-12T07:00:00.000Z",
+          "summary": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported &nbsp;&nbsp; The Aviation Herald",
           "relevanceScore": 6
         },
         {
@@ -968,14 +959,6 @@
           "relevanceScore": 5
         },
         {
-          "title": "US Navy's new fighter jet threatened by funding dispute, sources say",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDB0c195dVdZamN5WVZKRVBuTW1xZEd3ZkgxblhVTVJRRTNSNHhXSkl0UUswRjJVbnA5d01ZbVhFbVpyRUZLZG02UkZaWno5SFd5R2xrOEdSQjdfNVVhWFdfbUlKWTZUcnRrZ3BkZlVBQmxuS2h6aUFnV3NYX0RncmZnaWhRbHhpN3ZKc1lhY2Y4cVN1WE5Bb29YQzczMlFGNVJtRW1YdWstcjU5Zl9mRA?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-05-14T07:00:00.000Z",
-          "summary": "US Navy's new fighter jet threatened by funding dispute, sources say &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
-        },
-        {
           "title": "Trump picks Boeing over Lockheed for fighter jet contract",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeU42azFvSFFtamwzRFBvOWhQSlFiWGc2Z1gyNGFDRFp5X2czLWdtZURPU2RZRExKdEx2SmNLd25YeFNLUDE3aTB4djRCQ0QzWTlwd2ZVZDV5X243VFlJSEJQeGs0NGRPWDg0MDJLeU5SWUNRTEtKd21mLTV5MkttTHhVQ2UwS3B0ZExmYVl0TjNuOFBVVUlzVnhrYUJ0ZDExOFd2S1ZEY05OVmo3dHFGLWNFR0ltWEtXUTZCX19ZUjJidnJqYlZBZGtqSkk3SVJTY3c?oc=5",
           "source": "Reuters",
@@ -984,11 +967,11 @@
           "relevanceScore": 4
         },
         {
-          "title": "What fighter jet programs does the US Air Force have?",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMk5aczhDaVktNzFrYVZUdHB1U0ZOMS1mVE43bTNYelVmZ0VyX2NRQXUweEp6WG9kV3REOVAyZWVDY1R2YnB5aGlnczJ3eEZaTm5TdEI0NjRDV2FpSDU0WXVkTG5Sd09Va3h4dmpzbTMySGhKOW5GcG1KUklkWERuVkRmVU1IV1pOU012cUhBLXBEME9CSlp0WE9VYTFGMGpUdjVfMVA0bC0xcGR0bEpqYg?oc=5",
+          "title": "Over 3,000 Boeing fighter jet workers go on strike after rejecting contract offer",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2ZaejNuVVMtbWNyYzJYSmtDR29OQVJRLXlYN21wSUtyVURkamlvczkwV3lYdWE4SVhKTUFzazhVMnBkZVNXZ09ZQVBNbTJHWTVRUTJpWkFPNWw4a3Z0LXUyQ0VOb1FGVXRMaUFSWWMzbnl0ODlTRXhPMmFObkxHN3lSSV9qZ0FzVUVLZkFDMGppNERDNXcxWUZ1aW5xNWhUN2VOOFlkMFVXbVlDaUplSU1oZ3RTRGZxTWx5TzM2NS04UWdkN1NJSWhOcGEyeGFJMFE?oc=5",
           "source": "Reuters",
-          "publishedAt": "2025-03-21T07:00:00.000Z",
-          "summary": "What fighter jet programs does the US Air Force have? &nbsp;&nbsp; Reuters",
+          "publishedAt": "2025-08-04T07:00:00.000Z",
+          "summary": "Over 3,000 Boeing fighter jet workers go on strike after rejecting contract offer &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
         }
       ]
@@ -998,14 +981,14 @@
       "articles": []
     },
     "WIKIDATA-Q132197398": {
-      "query": "site:flightglobal.com 2025 Scottsdale Airport plane crash 2025 || site:aviationweek.com 2025 Scottsdale Airport plane crash 2025 || site:aviationweek.com 2025 Airport plane crash || site:avherald.com 2025 Scottsdale Airport plane crash 2025 || site:avherald.com 2025 Airport plane crash || site:aviation-safety.net 2025 Scottsdale Airport plane crash 2025 || site:aviation-safety.net 2025 Airport plane crash || site:reuters.com 2025 Scottsdale Airport plane crash 2025",
+      "query": "site:flightglobal.com 2025 Scottsdale Airport plane crash 2025 || site:flightglobal.com 2025 Airport plane crash || site:aviationweek.com 2025 Scottsdale Airport plane crash 2025 || site:aviationweek.com 2025 Airport plane crash || site:avherald.com 2025 Scottsdale Airport plane crash 2025 || site:avherald.com 2025 Airport plane crash || site:aviation-safety.net 2025 Scottsdale Airport plane crash 2025 || site:aviation-safety.net 2025 Airport plane crash || site:reuters.com 2025 Scottsdale Airport plane crash 2025",
       "articles": [
         {
-          "title": "One fatality as Learjet collides with parked G200 during Scottsdale runway excursion",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUkN4WmRjWGRacWFuTEJYSUM4cWpyTUdpd3B6NVFLU1lrcTV0enJTMlphZXdZbFVkX2dWemM3b21PWEtzRUVZa2hXRVRSMTVlb0FiN0hhN2FzMndzVmM2blZOZ3VUSTQzcXJ5N0hCTGI2MWJCX1RGaWdSdlZqYm1JOVZ1WUc3NlNVS0dvaVRxdkpnNjQyMmFuUV90NlE0czNPeVpJTFk1S003aFlDcGwyT0NsQmwtQ3RzemZrTWxSTGgzdVFuSXgzR0h1UnBvUQ?oc=5",
+          "title": "United A319 suffers ‘engine issue’ during take-off at Houston",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcy0tTkdIYWZEWm1UcXd2bmRrZ2hpdFpqLXB1aWRMWTJyNU9LZVl0OUsxclRsVVhkeEFWV1RrNTBLLXFSeE9NOFpLOVVtcEZJZjk2ZFB2aEVaeFZsYlN0Q3U4ZWkwRk5SdF9ia3doUHBhNHpwWV9WUEZPN0xES21na2p0ZEMyM1Z3UUpQME90d2xaYmhZcVBZdWtoRHhVeXQ1am1rZnJVRFhSREhV?oc=5",
           "source": "FlightGlobal",
-          "publishedAt": "2025-02-11T08:00:00.000Z",
-          "summary": "One fatality as Learjet collides with parked G200 during Scottsdale runway excursion &nbsp;&nbsp; FlightGlobal",
+          "publishedAt": "2025-02-03T08:00:00.000Z",
+          "summary": "United A319 suffers ‘engine issue’ during take-off at Houston &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 5
         },
         {
@@ -1315,6 +1298,14 @@
           "relevanceScore": 4
         },
         {
+          "title": "Incident: KLM B738 at Oslo on Dec 28th 2024, hydraulic problems, runway excursion",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1McUhKRE1ocWp5OXpWQ09WeGtjNzMtZU94Z3Nuekg5SVE1Nm5Ebk1rZWFGTGFOYVJaMm4zS2djSWNOWmFkWEh0U0MwNnViQWNC?oc=5",
+          "source": "The Aviation Herald",
+          "publishedAt": "2024-12-28T08:00:00.000Z",
+          "summary": "Incident: KLM B738 at Oslo on Dec 28th 2024, hydraulic problems, runway excursion &nbsp;&nbsp; The Aviation Herald",
+          "relevanceScore": 6
+        },
+        {
           "title": "Runway excursion Accident Bombardier BD-100-1A10 Challenger 300 LV-GOK, Wednesday 18 December 2024",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lVEl2VEVVWUJIelNBeHBhOGgxSHlVVXVCRGx0OVg0Q09aZkY0bnUtNmRJNnRPdzJWejdsa3NBSGRfRXp3cnFGck5HSXgtaV9wck9Ga1Z3?oc=5",
           "source": "Aviation Safety Network",
@@ -1333,7 +1324,7 @@
       ]
     },
     "WIKIDATA-Q131468197": {
-      "query": "site:flightglobal.com 2024 Bombardier Challenger 300 plane crash 2024 || site:aviationweek.com 2024 Bombardier Challenger 300 plane crash 2024 || site:avherald.com 2024 Bombardier Challenger 300 plane crash 2024 || site:avherald.com 2024 300 plane crash || site:aviation-safety.net 2024 Bombardier Challenger 300 plane crash 2024 || site:reuters.com 2024 Bombardier Challenger 300 plane crash 2024 || site:reuters.com 2024 300 plane crash",
+      "query": "site:flightglobal.com 2024 Bombardier Challenger 300 plane crash 2024 || site:aviationweek.com 2024 Bombardier Challenger 300 plane crash 2024 || site:aviationweek.com 2024 300 plane crash || site:avherald.com 2024 Bombardier Challenger 300 plane crash 2024 || site:avherald.com 2024 300 plane crash || site:aviation-safety.net 2024 Bombardier Challenger 300 plane crash 2024 || site:reuters.com 2024 Bombardier Challenger 300 plane crash 2024 || site:reuters.com 2024 300 plane crash",
       "articles": [
         {
           "title": "Bombardier Challenger 300 destroyed following runway excursion in Argentina",
@@ -1350,14 +1341,6 @@
           "publishedAt": "2024-12-06T08:00:00.000Z",
           "summary": "Pilot errors caused 2023 Challenger 300 upset that killed one passenger: NTSB &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 6
-        },
-        {
-          "title": "Aircraft Overview: Bombardier Challenger 300 / 350 / 3500",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0l3ZGZCcldOaEoxeU1nYU5FR0NwT2N4UFJBUGItQkUxZkR2Q1JjWnZ4aDIwcWxEQmNYNUNWMFVTLXpGbFRGQ0JPTUVzdXdyTmd0WmdGQ003Nkl1MGxfWnl2Z01ISkxQZGpRUnVzUGJqN21IVGc2TVlTS0FEZm5sdjlfRU80eE9NbnE4T2htT25rcU5ZYnBSckZDZnlqUE95MW5UcDVSSS12dHRLNnhrSVEtQQ?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2024-09-10T11:53:44.000Z",
-          "summary": "Aircraft Overview: Bombardier Challenger 300 / 350 / 3500 &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 5
         },
         {
           "title": "Bird strike Incident Bombardier BD-100 Challenger 300 N1980Z, Friday 20 September 2024",
@@ -1382,14 +1365,6 @@
           "publishedAt": "2024-12-18T08:00:00.000Z",
           "summary": "Runway excursion Accident Bombardier BD-100-1A10 Challenger 300 LV-GOK, Wednesday 18 December 2024 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 7
-        },
-        {
-          "title": "Private plane crashes and leaves two dead in Argentina",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdF9JT0Z2NGVBQjBGSzdYQXN6MVZJcjhhekpJSHF6RDZtY0drelhrd3JwN3BMSmZOQmdlSzVHUi1aRDg0dWdycmUzT1ltQ3ZQWVoxYkNnVXZKaDF0TEhOZmhQTGhfUnBHTHRjNTFWbTY3RW05UDlzTG82YzRWZXJ1dnlRMUFJYl9tNGpKR0dYQlp2aWVlV2lBR1Vid0hlVnZTOS1jMTlYUQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-12-19T08:00:00.000Z",
-          "summary": "Private plane crashes and leaves two dead in Argentina &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
         }
       ]
     },
@@ -1431,7 +1406,7 @@
       ]
     },
     "NP-SAURYA-2024": {
-      "query": "site:flightglobal.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:avherald.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviation-safety.net Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:reuters.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024",
+      "query": "site:flightglobal.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines Bombardier CRJ-200LR 2024 Airlines CRJ-200 Accident || site:aviationweek.com \"CRJ-200LR\" \"year-old\" Kathmandu || site:avherald.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviation-safety.net Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:reuters.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024",
       "articles": [
         {
           "title": "Saurya Airlines CRJ200 fatally crashes during take-off from Kathmandu",
@@ -1440,14 +1415,6 @@
           "publishedAt": "2024-07-24T07:00:00.000Z",
           "summary": "Saurya Airlines CRJ200 fatally crashes during take-off from Kathmandu &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 9
-        },
-        {
-          "title": "Fatal Saurya Airlines CRJ200 Crash Leaves Pilot As Sole Survivor",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXBFSzNBa0h5T09qbXo1ejBoMkQ0NHF5QzlQb3MzQjhUWVRjY2Q3V2dqYm9ObVhkSGxtVF9HekN3WlhuSDNtcTFkSm5xVmU2Q2ZyZmVyRHlhajFfQ3N6U1Q4eEh2ZUllNTdUTGVYTzhXQkpweVUzVzRKVTAwTHM3M2JrNjRmSGdoeTI2M3FadThwQnlVRWpPeHlfOTJ5MmJQUmtaa1B2UzZ1dEdTRVNXc2V6X0RpMFg4dDhMNHpZQQ?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2024-07-24T07:00:00.000Z",
-          "summary": "Fatal Saurya Airlines CRJ200 Crash Leaves Pilot As Sole Survivor &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 6
         },
         {
           "title": "Crash: Saurya CRJ2 near Kathmandu on Jul 24 2024, rolled right and lost height after take off",
@@ -1649,6 +1616,14 @@
           "relevanceScore": 4
         },
         {
+          "title": "Key moments of Tokyo runway collision",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-05T08:00:00.000Z",
+          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
+        },
+        {
           "title": "Japan Airlines counts losses from wrecked Tokyo plane",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjB1T0ktRzhiV0xtbEcwclE3WWx3aDBYemd5d2NVZHQ1cGROQ2lxd09BTHBDRmdpMVFwTmpfaXBUUzZab0RVVkxwV3QwUzI2SXBJcXc3Y0NOLUhHazZHU3hhNU13cXNxUmZuU2lNeXlqNV9kNTMyUmRJRnR1ODlBbDNPQlF3TVQyWGxQSllGWVZtRXp3Z2RSZ3ppemxXVmtuc0xWeVpVbnJINWxROEFTR3h3WHRzdG1D?oc=5",
           "source": "Reuters",
@@ -1662,14 +1637,6 @@
           "source": "Reuters",
           "publishedAt": "2024-01-05T08:00:00.000Z",
           "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
-          "title": "Key moments of Tokyo runway collision",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-01-05T08:00:00.000Z",
-          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
         }
       ]
@@ -2105,20 +2072,20 @@
           "relevanceScore": 9
         },
         {
-          "title": "Interim Report Details Ethiopian Flight 302 Pilots’ Confusion",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcURCUFo0UkdRV1FxZUlZQkRwdVBDWUtRN1VxRVN5TmZQTmhqN1dzNW9uNElvTkRxSDl0bzJQbDl0aUxOdTBYNW9DUnBfQzByRXBhWEZqcGU2dkJwMTlaLVZkQlRlaFZsNm15VWhQd0JkczZEbTNVWkZ1YlQwOTJ3SFl4WHR6RmVXMEd4NmxmLVd2amNKakhhWjBMckZPRUdl?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2019-04-04T07:00:00.000Z",
-          "summary": "Interim Report Details Ethiopian Flight 302 Pilots’ Confusion &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 4
-        },
-        {
           "title": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUhjTXFhUW5HWUc1RmVsSFZDS1M0SWVjYjlkTmNRVXoyaUtQYkthUGxhREF5bzBmam9ERXZiWHIzMUp0SmV3aGx1V2hEM3VIVDdGT3RScHhtYmp0TVJCZWdyMWRDTjBLdXBwT2VYWXZWMjFfOUFzMGhDSFBhdGZyTE9pYmFPem05U3NsLW5jVUplN1dGS2hZMzBRU1BtRFAxbE1nU2tQMnNFS1RhZlhjVTRn?oc=5",
           "source": "Aviation Week",
           "publishedAt": "2019-03-14T07:00:00.000Z",
           "summary": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 7
+        },
+        {
+          "title": "Interim Report Details Ethiopian Flight 302 Pilots’ Confusion",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcURCUFo0UkdRV1FxZUlZQkRwdVBDWUtRN1VxRVN5TmZQTmhqN1dzNW9uNElvTkRxSDl0bzJQbDl0aUxOdTBYNW9DUnBfQzByRXBhWEZqcGU2dkJwMTlaLVZkQlRlaFZsNm15VWhQd0JkczZEbTNVWkZ1YlQwOTJ3SFl4WHR6RmVXMEd4NmxmLVd2amNKakhhWjBMckZPRUdl?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2019-04-04T07:00:00.000Z",
+          "summary": "Interim Report Details Ethiopian Flight 302 Pilots’ Confusion &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
         },
         {
           "title": "Crash: Ethiopian B38M near Bishoftu on Mar 10th 2019, impacted terrain after departure",
@@ -2296,20 +2263,20 @@
           "relevanceScore": 4
         },
         {
-          "title": "Passenger sues Southwest Airlines over fatal engine explosion",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTBiekE5cEFLUHc0Qng1Z2gtd1lqb3VodmpuWmRXeWRtMzlFUGttbzBVZGQzbFIybzRUZm9xU0hmc3hLOF9xQ2R4dDJQS0V2YnByT2oyS01hZHVTTmM1eWxFeWVUVEVLdlFSZ2RpVFgycmFyQTJia1pNMHY5eGpQTjBtbzlKVWlod2J1VlhGakhfSjhjblc4Vzh1VWZUUFBCWlpYMDU3c1p0c2VvUG9sWjRZX1dfQVZB?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2018-04-27T07:00:00.000Z",
-          "summary": "Passenger sues Southwest Airlines over fatal engine explosion &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
           "title": "Southwest Airlines Confirms Accident Involving Flight 1380",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3d1SURHamRqczBNS1dYVGhKT0hsdWl2VlU3cG9ydUVOT0dsQUh5dTVFM1hUR0hZWVpNQmF4OTlFT0QwNFdIOERRckpMLVhmM1g4RmVQLUppMXNadWxON2ZnNTFyckFQSDBNZ3dBZWtMdGlTUjh6SHVZRTF1dzE1M1NxbkMwaTB3cFpJcjJUUkpkTUNPeTUwSjJsS1lMb2JUWFVtRE1iZEY?oc=5",
           "source": "Reuters",
           "publishedAt": "2018-04-17T07:00:00.000Z",
           "summary": "Southwest Airlines Confirms Accident Involving Flight 1380 &nbsp;&nbsp; Reuters",
           "relevanceScore": 7
+        },
+        {
+          "title": "Passenger sues Southwest Airlines over fatal engine explosion",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTBiekE5cEFLUHc0Qng1Z2gtd1lqb3VodmpuWmRXeWRtMzlFUGttbzBVZGQzbFIybzRUZm9xU0hmc3hLOF9xQ2R4dDJQS0V2YnByT2oyS01hZHVTTmM1eWxFeWVUVEVLdlFSZ2RpVFgycmFyQTJia1pNMHY5eGpQTjBtbzlKVWlod2J1VlhGakhfSjhjblc4Vzh1VWZUUFBCWlpYMDU3c1p0c2VvUG9sWjRZX1dfQVZB?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2018-04-27T07:00:00.000Z",
+          "summary": "Passenger sues Southwest Airlines over fatal engine explosion &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
@@ -2443,7 +2410,7 @@
         },
         {
           "title": "Germanwings crash in France",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMV9fbE0xSkc0ZFlqOVJtdW9Tek0zd3Y1Y2c4OU5MWDZqOTdSUnNBM3JJN1hFcVcwMVdLVDA3MS0wbV9pVWZkeDhBVi1NcFdRUHJWdEF1enZpTEc1ZEp3ZmJWbThVU0lpRkJJdm9FUVA4OE1iYlROb0h6RWlUUktmQkhaSDc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVhSczZPb0ViQ3BndjB3NGhIcUhsb3ZFS05UTlkwQzJZSXZSY0ZGZTJMTFEtSU9QYjBTNXFZNHZlbzUwOWpxTTdjNGthQTNsclY2WmlvSGJpWVpsRDBUSjhZZXlraFYtOWtkUjIzVlFpaUZxX2xTQ0xydWo5eVdicmE3ek4?oc=5",
           "source": "Reuters",
           "publishedAt": "2015-03-26T07:00:00.000Z",
           "summary": "Germanwings crash in France &nbsp;&nbsp; Reuters",
@@ -2533,7 +2500,7 @@
         },
         {
           "title": "San Francisco plane crash",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSm1BcnJmdlktZkdfaEt5UUh1c2N1Y1pmdXBOZHI3aGp4SEF0V2dkdk03Qk1rY05URWlUc21jdHQ5UnQ2ODBQM3JkdTc1V1ZSX1lVeVhzX3NubVFVVWJXSDNKNXZOb3VnR29nYzMtbEJkSXBYZVh1T2N4RV9RZFJfaTB3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXpTd1VSUG05dDdmd2FaM0p0TVZ3a2NfN19YWXpTdEVqWVR2cTZQc2pNR1FrdzB0ai1qVXJYUjR6dEo0emd1dE5hM2JZUXhzRkpTQVlVWEJnRkRDLWI5Q1VtTDVHc0JtblRhcDk3eXN0bm1lVExtSGtBRGw3MWhZOUNn?oc=5",
           "source": "Reuters",
           "publishedAt": "2013-07-08T07:00:00.000Z",
           "summary": "San Francisco plane crash &nbsp;&nbsp; Reuters",
@@ -2579,7 +2546,7 @@
       ]
     },
     "GCAA-UPS6-2010": {
-      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010",
+      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:reuters.com \"Boeing 747-400F\" \"year-old\" Near Dubai",
       "articles": [
         {
           "title": "Crash: UPS B744 at Dubai on Sep 3rd 2010, cargo fire",
@@ -2596,14 +2563,6 @@
           "publishedAt": "2010-09-03T07:00:00.000Z",
           "summary": "Accident Boeing 747-44AF (SCD) N571UP, Friday 3 September 2010 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 4
-        },
-        {
-          "title": "UPS cargo plane crashes in Dubai, two killed",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXdjTkVPWjU4c3RvQ1FKSjJHbHRsVERKY2RzZHRGbmVmS3lxTWtqYTA1aUlLZzRtbVlNTk9xbjBOQ1ZNendsbUxnalJvZy1zN1N6b2Y1cFJxTHZfXzMybEllR3doWUkwOVZvN3JWcXNVbXBneWY4eUJNTkJaMGdScEI0ZDFQVE93R0ZzNGN6Y2RyMkFCai1NaHRmaWU?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2010-09-03T07:00:00.000Z",
-          "summary": "UPS cargo plane crashes in Dubai, two killed &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
         }
       ]
     },
@@ -2627,20 +2586,20 @@
           "relevanceScore": 7
         },
         {
-          "title": "Incident: Air France A332 over Atlantic on Nov 30th 2009, Mayday call due to severe turbulence",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80ZXNMWWJ6aDR5SkpnOXhDRnI0YVFZUWNaNUJLS1hIaS1xS21hdU1ueFJRNnB1NjF6QmpkOFZKVkVNUGg3bndvSDlfdDVtOTFG?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-11-30T08:00:00.000Z",
-          "summary": "Incident: Air France A332 over Atlantic on Nov 30th 2009, Mayday call due to severe turbulence &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 4
-        },
-        {
           "title": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HUy1zc2ZDYzNmV202TVVicmxBaU96dFNEMHdzU0k2b3NnYjlVM1VSQVRPaWxNYVFUYW9nWGNMWGV3WGpqWUZOb3VPWVY3enJqLUVickU2VQ?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2009-07-02T07:00:00.000Z",
           "summary": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean &nbsp;&nbsp; The Aviation Herald",
           "relevanceScore": 8
+        },
+        {
+          "title": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pVl9RYkhCSkRKY0l6WVRMZUQ5MjhYaUZNWVM2UW5YdEtCSW10ZW5EaUtFVzZaREV4UGFhT3lSUDNDYVd3eXhzZWxOZDgzQUw0aW9JN3piUlE?oc=5",
+          "source": "The Aviation Herald",
+          "publishedAt": "2009-06-01T07:00:00.000Z",
+          "summary": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean &nbsp;&nbsp; The Aviation Herald",
+          "relevanceScore": 10
         },
         {
           "title": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft impacted ocean",
@@ -2713,7 +2672,7 @@
         },
         {
           "title": "Plane crashes in Amsterdam",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNFBfZU93b0xwQ2dBR0QyNGRzWmk2dDBEZ3EtWHVqYXJPeVNqcmdfYTZ0cEo5cjZsWElMS3N0aFMtU2IxbXg3Um5yMThlNFU0b242eHpXTzRsNkhyLTl4cmRla1Z0WmcxVlFoS1JwTGRHeU8xYk9jSWpuaGp3VWNfZmdB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUs4d0VoUGo5X0t2WTkwbFJ2LV9XYlRDUFAwWURYbi1vNHQzd3NWdDIwZzBnUl9TdDhhZmRjcm12bkg3LVc0MF9kdllCWTE4a185Skd1bHZvY2hrS1d5eWZaRS1MX1dpSmxWYXlZZmdBTVg5SUtFRFliUzVNeDZTcnl3?oc=5",
           "source": "Reuters",
           "publishedAt": "2009-02-25T08:00:00.000Z",
           "summary": "Plane crashes in Amsterdam &nbsp;&nbsp; Reuters",
@@ -2867,7 +2826,7 @@
       ]
     },
     "NTSB-DCA00MA023": {
-      "query": "site:flightglobal.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:flightglobal.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:flightglobal.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:aviationweek.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:aviationweek.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:aviationweek.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:avherald.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:avherald.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:avherald.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:aviation-safety.net Alaska Airlines Flight 261 Alaska Airlines 2000 || site:reuters.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:reuters.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:reuters.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California",
+      "query": "site:flightglobal.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:flightglobal.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:flightglobal.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:aviationweek.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:aviationweek.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:aviationweek.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:avherald.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:avherald.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:avherald.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California || site:aviation-safety.net Alaska Airlines Flight 261 Alaska Airlines 2000 || site:aviation-safety.net Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:reuters.com Alaska Airlines Flight 261 Alaska Airlines 2000 || site:reuters.com Alaska Airlines McDonnell Douglas MD-83 2000 Airlines Flight 261 || site:reuters.com \"McDonnell Douglas MD-83\" \"year-old\" Pacific Ocean near California",
       "articles": [
         {
           "title": "Accident McDonnell Douglas DC-9-83 (MD-83) N963AS, Monday 31 January 2000",
@@ -2897,7 +2856,7 @@
       "articles": []
     },
     "NTSB-UAL811-1989": {
-      "query": "site:flightglobal.com United Airlines Flight 811 United Airlines 1989 || site:flightglobal.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:flightglobal.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:aviationweek.com United Airlines Flight 811 United Airlines 1989 || site:aviationweek.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:aviationweek.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:avherald.com United Airlines Flight 811 United Airlines 1989 || site:avherald.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:avherald.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:aviation-safety.net United Airlines Flight 811 United Airlines 1989 || site:reuters.com United Airlines Flight 811 United Airlines 1989 || site:reuters.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:reuters.com \"Boeing 747-122\" \"year-old\" Near Honolulu",
+      "query": "site:flightglobal.com United Airlines Flight 811 United Airlines 1989 || site:flightglobal.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:flightglobal.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:aviationweek.com United Airlines Flight 811 United Airlines 1989 || site:aviationweek.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:aviationweek.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:avherald.com United Airlines Flight 811 United Airlines 1989 || site:avherald.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:avherald.com \"Boeing 747-122\" \"year-old\" Near Honolulu || site:aviation-safety.net United Airlines Flight 811 United Airlines 1989 || site:aviation-safety.net United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:reuters.com United Airlines Flight 811 United Airlines 1989 || site:reuters.com United Airlines Boeing 747-122 1989 Airlines Flight 811 || site:reuters.com \"Boeing 747-122\" \"year-old\" Near Honolulu",
       "articles": [
         {
           "title": "Accident Boeing 747-122 N4713U, Friday 24 February 1989",
