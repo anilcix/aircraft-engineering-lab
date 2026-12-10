@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:17:47.046887Z",
+  "updatedAt": "2026-12-10T18:52:05.546872Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3101 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -4031,7 +4031,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -20259,7 +20259,10 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Baikal Airlines",
-      "location": "Russia",
+      "location": "Mamony, Russia",
+      "latitude": 52.4278,
+      "longitude": 104.927,
+      "coordinateSource": "Wikidata event-location coordinate",
       "fatalities": 124,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Baikal_Airlines_Flight_130",
       "probableCause": ""
@@ -21093,7 +21096,7 @@
       "operator": "Aerocaribbean",
       "aircraft": "Ilyushin Il-18",
       "family": "Ilyushin Il-18",
-      "location": "Luperon pto pta, Dominican Republic",
+      "location": "Puerto Plata, Dominican Republic",
       "latitude": 19.763888888,
       "longitude": -70.716388888,
       "coordinateSource": "Wikidata event coordinate",
@@ -35433,7 +35436,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Addis Ababa Bole International Airport",
+      "location": "Ethiopian Empire",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -38764,7 +38767,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Flying Tiger Line",
-      "location": "Da Nang",
+      "location": "Da Nang International Airport",
       "fatalities": 111,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1966_Flying_Tiger_Line_Canadair_CL-44_crash",
       "probableCause": ""
@@ -43904,7 +43907,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q20986948",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Norwalk, United States",
+      "location": "California, United States",
       "fatalities": 48,
       "probableCause": ""
     },
@@ -52063,7 +52066,7 @@
     "officialIndexed": 41,
     "discovery": 3101,
     "totalVisible": 3142,
-    "withCoordinates": 1628
+    "withCoordinates": 1629
   },
-  "mapNote": "1628 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1629 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
