@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-11T05:52:56.119Z",
+  "updatedAt": "2026-12-11T23:31:03.559Z",
   "items": [
+    {
+      "title": "Aircraft Motion – Newton’s first law December 11, 2026 Article",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-11T17:03:30.000Z"
+    },
+    {
+      "title": "Aircraft Translations December 11, 2026 Article",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-11T17:03:11.000Z"
+    },
     {
       "title": "AIrframers Boeing’s first Everett-built 737 completes maiden flight The milestone comes after Boeing this year started producing 737s in Everett. 10 December 2026",
       "source": "FlightGlobal",
@@ -522,24 +540,6 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık üretimi, imalat teknolojileri ve tedarik zinciri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-09-28T10:00:00.000Z"
-    },
-    {
-      "title": "NASA’s Swift Powers On Third Instrument, Restarts Automated Slewing",
-      "source": "NASA Aeronautics",
-      "category": "Structures",
-      "url": "https://science.nasa.gov/blogs/swift/2026/09/25/nasas-swift-powers-on-third-instrument-restarts-automated-slewing/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-25T20:01:13.000Z"
-    },
-    {
-      "title": "2026-2027 DWU: High School Engineering Challenge Article",
-      "source": "NASA Aeronautics",
-      "category": "Propulsion",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/2026-2027-dwu-high-school-engineering-challenge/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-25T17:19:42.000Z"
     }
   ]
 }
