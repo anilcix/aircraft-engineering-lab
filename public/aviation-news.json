@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-10T09:37:54.314Z",
+  "updatedAt": "2026-12-11T05:52:56.119Z",
   "items": [
+    {
+      "title": "AIrframers Boeing’s first Everett-built 737 completes maiden flight The milestone comes after Boeing this year started producing 737s in Everett. 10 December 2026",
+      "source": "FlightGlobal",
+      "category": "Structures",
+      "url": "https://www.flightglobal.com/aerospace/2026/12/boeings-first-everett-built-737-completes-maiden-flight/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-10T23:06:18.000Z"
+    },
+    {
+      "title": "Propulsion P&#038;W’s Deurloo still sees later service entry for next-generation single-aisle Commercial engine chief believes industry is seeking &#8216;stability’. 10 December 2026",
+      "source": "FlightGlobal",
+      "category": "Propulsion",
+      "url": "https://www.flightglobal.com/aircraft-programmes/2026/12/pws-deurloo-still-sees-later-service-entry-for-next-generation-single-aisle/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-10T17:47:25.000Z"
+    },
+    {
+      "title": "Leasing Much of ex-Lufthansa CRJ900 fleet heading to US lessor Engine leasing specialist BeauTech to assess potential continuing operation for some airframes. 10 December 2026",
+      "source": "FlightGlobal",
+      "category": "Propulsion",
+      "url": "https://www.flightglobal.com/aerospace/2026/12/much-of-ex-lufthansa-crj900-fleet-heading-to-us-lessor/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-10T11:35:10.000Z"
+    },
     {
       "title": "Business & General Aviation",
       "source": "FlightGlobal",
@@ -8,7 +35,16 @@
       "url": "https://www.flightglobal.com/category/business-general-aviation/",
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-08T19:14:41.000Z"
+      "publishedAt": "2026-12-10T10:04:59.000Z"
+    },
+    {
+      "title": "Business aviation Magnifica emerges as Greenpoint’s first likely Airbus customer Safran-owned completions house signs LoI for cabin completion on start-up’s ACJ220-300s. 10 December 2026",
+      "source": "FlightGlobal",
+      "category": "Sustainability",
+      "url": "https://www.flightglobal.com/business-general-aviation/2026/12/magnifica-emerges-as-greenpoints-first-likely-airbus-customer/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, sürdürülebilir havacılık ve emisyon azaltımı alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-10T03:48:49.000Z"
     },
     {
       "title": "Business aviation SyberJet to offer SJ34 as precursor to SJ36 Williams International FJ44-3AP-powered variant planned to arrive before all-new US coast-to-coast light jet. 8 December 2026",
@@ -504,42 +540,6 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-09-25T17:19:42.000Z"
-    },
-    {
-      "title": "NASA Celebrates Restoration of Guam Station Damaged by Typhoon Mawar",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-celebrates-restoration-of-guam-station-damaged-by-typhoon-mawar/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-16T16:12:01.000Z"
-    },
-    {
-      "title": "NASA’s Life-Saving Technology Where Cell Signals Can’t Go",
-      "source": "NASA Aeronautics",
-      "category": "Industry",
-      "url": "https://www.nasa.gov/technology/tech-transfer-spinoffs/nasas-life-saving-technology-where-cell-signals-cant-go/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-10T20:12:39.000Z"
-    },
-    {
-      "title": "After Latest Swing Past Sun, NASA’s Parker Solar Probe Checks in",
-      "source": "NASA Aeronautics",
-      "category": "Structures",
-      "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/09/10/after-latest-swing-past-sun-nasas-parker-solar-probe-checks-in/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-10T19:53:55.000Z"
-    },
-    {
-      "title": "Amendment 73: D.9 Habitable Worlds Observatory Instrument Concept Assessments: Correction regarding collaborators on category 2 proposals",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-73-d-9-habitable-worlds-observatory-instrument-concept-assessments-correction-regarding-collaborators-on-category-2-proposals/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-09-03T15:23:20.000Z"
     }
   ]
 }
