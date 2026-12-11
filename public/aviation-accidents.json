@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:52:05.546872Z",
+  "updatedAt": "2026-12-11T20:02:29.123636Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3101 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1625,7 +1625,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "3rd Regional Coast Guard Headquarters",
+      "operator": "Japan Airlines",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -4031,7 +4031,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Latakia",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35436,7 +35436,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Ethiopian Empire",
+      "location": "runway",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -38767,7 +38767,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Flying Tiger Line",
-      "location": "Da Nang International Airport",
+      "location": "Da Nang",
       "fatalities": 111,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1966_Flying_Tiger_Line_Canadair_CL-44_crash",
       "probableCause": ""
@@ -43907,7 +43907,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q20986948",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "California, United States",
+      "location": "Norwalk, United States",
       "fatalities": 48,
       "probableCause": ""
     },
