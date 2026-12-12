@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:02:28.427132Z",
+  "updatedAt": "2026-12-12T18:54:27.935758Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -1191,7 +1191,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -3331,7 +3331,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Russian Air Force",
-      "location": "Latakia",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -11754,7 +11754,8 @@
       "latitude": 40.341,
       "longitude": -3.8656,
       "coordinateSource": "Wikidata event coordinate",
-      "fatalities": 0
+      "fatalities": 0,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/M%C3%B3stoles_helicopter_accident"
     },
     {
       "id": "WIKIDATA-Q2497839",
@@ -12834,7 +12835,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q6952032",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Quatro de Fevereiro Airport, Q916",
+      "location": "Quatro de Fevereiro Airport, Angola",
       "latitude": -8.85833,
       "longitude": 13.2311,
       "coordinateSource": "Wikidata event coordinate",
@@ -14404,7 +14405,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q28223278",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Q916",
+      "location": "Angola",
       "latitude": -8.893888888,
       "longitude": 13.215277777,
       "coordinateSource": "Wikidata event coordinate",
@@ -22500,7 +22501,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q18408498",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Q916",
+      "location": "Angola",
       "latitude": -12.35,
       "longitude": 17.35,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -23901,7 +23902,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Soviet Air Forces",
-      "location": "Q916",
+      "location": "Angola",
       "latitude": -14.711403,
       "longitude": 18.125237,
       "coordinateSource": "Wikidata event coordinate",
@@ -28076,7 +28077,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Korpijärvi, South Korea",
+      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -29116,7 +29117,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Almaty International Airport",
+      "location": "Panfilovo",
       "latitude": 43.37638889,
       "longitude": 77.10277778,
       "coordinateSource": "Wikidata event coordinate",
@@ -32835,7 +32836,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "East African Airways",
-      "location": "runway",
+      "location": "Addis Ababa Bole International Airport",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -34838,7 +34839,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q108805116",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Emling"
+      "location": "Bockhorn"
     },
     {
       "id": "WIKIDATA-Q11737218",
@@ -35957,7 +35958,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Flying Tiger Line",
-      "location": "Da Nang",
+      "location": "Da Nang International Airport",
       "fatalities": 111,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1966_Flying_Tiger_Line_Canadair_CL-44_crash"
     },
@@ -37670,6 +37671,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q135324764",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
+      "location": "France",
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1963_Air_Nautic_Vickers_Viking_crash"
     },
     {
@@ -40753,7 +40755,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q20986948",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Norwalk, United States",
+      "location": "California, United States",
       "fatalities": 48
     },
     {
@@ -41549,7 +41551,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Sokhumi"
+      "location": "Black Sea"
     },
     {
       "id": "WIKIDATA-Q7060140",
