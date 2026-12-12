@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-11T23:31:03.559Z",
+  "updatedAt": "2026-12-12T14:48:04.812Z",
   "items": [
-    {
-      "title": "Aircraft Motion – Newton’s first law December 11, 2026 Article",
-      "source": "NASA Aeronautics",
-      "category": "Industry",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-11T17:03:30.000Z"
-    },
-    {
-      "title": "Aircraft Translations December 11, 2026 Article",
-      "source": "NASA Aeronautics",
-      "category": "Industry",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-11T17:03:11.000Z"
-    },
     {
       "title": "AIrframers Boeing’s first Everett-built 737 completes maiden flight The milestone comes after Boeing this year started producing 737s in Everett. 10 December 2026",
       "source": "FlightGlobal",
@@ -540,6 +522,22 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık üretimi, imalat teknolojileri ve tedarik zinciri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-09-28T10:00:00.000Z"
+    },
+    {
+      "title": "Technology Transfer & Spinoffs",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/space-technology-mission-directorate/technology-transfer-spinoffs/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
+    },
+    {
+      "title": "Lunar Surface Technology",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/lunar-surface-technology/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
     }
   ]
 }
