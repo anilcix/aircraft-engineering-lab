@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-13T18:22:44.791164Z",
+  "updatedAt": "2026-12-14T19:58:07.373187Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
   "coordinateNote": "1629 discovery records include an event or event-location coordinate for the 1970-2026 map timeline.",
   "coordinateBatchWarnings": [],
   "items": [
+    {
+      "id": "WIKIDATA-Q142564698",
+      "date": "2026-11-27",
+      "title": "Q142564698",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q142564698",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery",
+      "location": "Peru"
+    },
     {
       "id": "WIKIDATA-Q142197994",
       "date": "2026-11-17",
@@ -323,6 +335,19 @@
       "coordinateSource": "Wikidata event coordinate",
       "fatalities": 22,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2026_Bolivian_Air_Force_Lockheed_C-130_crash"
+    },
+    {
+      "id": "WIKIDATA-Q138464919",
+      "date": "2026-02-22",
+      "title": "2026 Peruvian Air Force Mil Mi-17 crash",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q138464919",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery",
+      "location": "Peru",
+      "fatalities": 15
     },
     {
       "id": "WIKIDATA-Q138344270",
@@ -13877,8 +13902,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Scandinavian Airlines",
-      "aircraft": "McDonnell Douglas MD-87",
-      "family": "McDonnell Douglas MD-87",
+      "aircraft": "Cessna Citation CJ2",
+      "family": "Cessna Citation CJ2",
       "location": "Linate Airport",
       "latitude": 45.448333333,
       "longitude": 9.276666666,
@@ -32836,7 +32861,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "East African Airways",
-      "location": "Addis Ababa Bole International Airport",
+      "location": "Addis Ababa",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T18:22:45.427896Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3102 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2026-12-14T19:58:07.850627Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3104 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -180,6 +180,19 @@
     }
   ],
   "items": [
+    {
+      "id": "WIKIDATA-Q142564698",
+      "date": "2026-11-27",
+      "title": "Q142564698",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q142564698",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "location": "Peru",
+      "probableCause": ""
+    },
     {
       "id": "WIKIDATA-Q142197994",
       "date": "2026-11-17",
@@ -521,6 +534,20 @@
       "coordinateSource": "Wikidata event coordinate",
       "fatalities": 22,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2026_Bolivian_Air_Force_Lockheed_C-130_crash",
+      "probableCause": ""
+    },
+    {
+      "id": "WIKIDATA-Q138464919",
+      "date": "2026-02-22",
+      "title": "2026 Peruvian Air Force Mil Mi-17 crash",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q138464919",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "location": "Peru",
+      "fatalities": 15,
       "probableCause": ""
     },
     {
@@ -15287,8 +15314,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Scandinavian Airlines",
-      "aircraft": "McDonnell Douglas MD-87",
-      "family": "McDonnell Douglas MD-87",
+      "aircraft": "Cessna Citation CJ2",
+      "family": "Cessna Citation CJ2",
       "location": "Linate Airport",
       "latitude": 45.448333333,
       "longitude": 9.276666666,
@@ -35437,7 +35464,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Addis Ababa Bole International Airport",
+      "location": "Addis Ababa",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -52080,8 +52107,8 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3102,
-    "totalVisible": 3143,
+    "discovery": 3104,
+    "totalVisible": 3145,
     "withCoordinates": 1629
   },
   "mapNote": "1629 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
