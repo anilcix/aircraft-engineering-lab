@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:58:07.373187Z",
+  "updatedAt": "2026-12-15T23:45:49.566650Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -6088,7 +6088,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Federal Police of Germany",
-      "location": "Berlin Olympic Stadium, Germany",
+      "location": "Olympiastadion, Germany",
       "latitude": 52.513492,
       "longitude": 13.23614,
       "coordinateSource": "Wikidata event coordinate",
@@ -9942,7 +9942,7 @@
       "operator": "Spanair",
       "aircraft": "McDonnell Douglas MD-82",
       "family": "McDonnell Douglas MD-82",
-      "location": "Madrid-Barajas Airport, Spain",
+      "location": "Madrid–Barajas Airport, Spain",
       "latitude": 40.530318,
       "longitude": -3.569731,
       "coordinateSource": "Wikidata event coordinate",
@@ -24935,7 +24935,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aviaco",
-      "location": "Madrid-Barajas Airport, Spain",
+      "location": "Madrid–Barajas Airport, Spain",
       "latitude": 40.46972222,
       "longitude": -3.56277778,
       "coordinateSource": "Wikidata event coordinate",
@@ -28102,7 +28102,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Korpijärvi, South Korea",
+      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -32861,7 +32861,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "East African Airways",
-      "location": "Addis Ababa",
+      "location": "Addis Ababa Bole International Airport",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -39414,7 +39414,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "World Airways",
-      "location": "Mariana Islands",
+      "location": "Naval Air Station Agana",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830"
     },
@@ -41734,7 +41734,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Jugoslovenski Aerotransport",
-      "location": "Austria"
+      "location": "Austria",
+      "fatalities": 7
     },
     {
       "id": "WIKIDATA-Q11510612",
@@ -46218,6 +46219,19 @@
       "location": "United States",
       "fatalities": 20,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/American_Airlines_Flight_63_(July_1943)"
+    },
+    {
+      "id": "WIKIDATA-Q142581171",
+      "date": "1943-07-25",
+      "title": "Halifax bomber crash at Ten Boer (1943)",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q142581171",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery",
+      "location": "Ten Boer",
+      "fatalities": 6
     },
     {
       "id": "WIKIDATA-Q1434045",
