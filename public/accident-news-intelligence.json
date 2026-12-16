@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:49:58.277Z",
+  "updatedAt": "2026-12-16T15:44:11.536Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -28,8 +28,17 @@
       "articles": []
     },
     "WIKIDATA-Q142197994": {
-      "query": "site:flightglobal.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:flightglobal.com Russian Air Force 2026 Antonov An-12 crash || site:aviationweek.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviationweek.com Russian Air Force 2026 Antonov An-12 crash || site:avherald.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:avherald.com Russian Air Force 2026 Antonov An-12 crash || site:aviation-safety.net 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviation-safety.net Russian Air Force 2026 Antonov An-12 crash || site:reuters.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:reuters.com Russian Air Force 2026 Antonov An-12 crash",
-      "articles": []
+      "query": "site:flightglobal.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:flightglobal.com Russian Air Force 2026 Antonov An-12 crash || site:aviationweek.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviationweek.com Russian Air Force 2026 Antonov An-12 crash || site:avherald.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:avherald.com Russian Air Force 2026 Antonov An-12 crash || site:aviation-safety.net 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026 || site:aviation-safety.net Russian Air Force 2026 Antonov An-12 crash || site:reuters.com 2026 Russian Air Force Antonov An-12 crash Russian Air Force 2026",
+      "articles": [
+        {
+          "title": "US Air Force responds to suspected drone activity over UK airbase",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkFnODI2ZmFiRTJzS3N4eXI5TzJqbXpFV3lUM29neFFnSFJJOVlQcDNZR3B3MmczQWlTNDA4ZE13bXpQcm9yQXdROXIzWjBCRnZHNzhwQkxldWtuREJ2Q1BvOFEzcTZRN2tpQkxwb3dCLUtvdzZiUEsxbGNvXzVmWTUzMTVvdHl5cjZBX2Y1VTJzZlFjUnZrMjFrVWZXTWltM1hoSkxDMThmdDdEckQ1NVJMbTE0dXFQYXJMM3NEVQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "summary": "US Air Force responds to suspected drone activity over UK airbase &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        }
+      ]
     },
     "US-NTSB-ERA27MA026": {
       "query": "site:flightglobal.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:flightglobal.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:flightglobal.com \"Learjet 60\" \"year-old\" Greenacres || site:aviationweek.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviationweek.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviationweek.com \"Learjet 60\" \"year-old\" Greenacres || site:avherald.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:avherald.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:avherald.com \"Learjet 60\" \"year-old\" Greenacres || site:aviation-safety.net 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:aviation-safety.net Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:aviation-safety.net \"Learjet 60\" \"year-old\" Greenacres || site:reuters.com 2026 Palm Beach County Learjet 60 crash Aurora Aviation dba Upper Jet 2026 || site:reuters.com Aurora Aviation dba Upper Jet Learjet 60 2026 Learjet 60 crash || site:reuters.com \"Learjet 60\" \"year-old\" Greenacres",
@@ -65,20 +74,20 @@
       "query": "site:flightglobal.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com Nigerian Air Force 2026 ATR 42 crash || site:aviationweek.com \"ATR 42\" \"year-old\" Ondo State || site:avherald.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:avherald.com Nigerian Air Force 2026 ATR 42 crash || site:avherald.com \"ATR 42\" \"year-old\" Ondo State || site:aviation-safety.net 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:reuters.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026",
       "articles": [
         {
-          "title": "Nigerian air force outlines fleet development plans",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0lRUHlJZHpYYXdTLXZ6aWp2cnV4MnpMQ3NmWTJMNjNMTGJRcHdERDlVYWk2b2xvNEowbWJuSFRaTnB2a3B4NFZJVlpBZFNGZzVYUks3M2drLVN4WUJ4Z2NVOVMwUzRtWVZDZ3gydTJBQ0VaVFVZRGFULWV1cmhPZG5RTzhxTUpJa2tNTzRscFVBcFctckdJd1hDVzdmMjR1Nnc?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2026-10-26T07:00:00.000Z",
-          "summary": "Nigerian air force outlines fleet development plans &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 5
-        },
-        {
           "title": "Nigerian air force investigates fatal loss of ATR 42MP Surveyor",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDhwajZyQ2RWLXpZVHpscjhlbjRuS1o2a01LYUpERjJvZ1laZHJTM2hzNkdEaTZ6SUZVZzd0S0dFNi1EZUpsRlZ6clBqaTdVZV81dmxlUHQ5dzI2NzM4Y3hDTGlVdzFxa1A1R1V3Qi1PVFYzRW9VY2cyQWxwc3hxblRQU1d2TlYzTWExNzBGbVZ6YTdrNHE2N3hRcnZqdTZrcWx5azZqYWZpbFBCd3c?oc=5",
           "source": "FlightGlobal",
           "publishedAt": "2026-10-09T07:00:00.000Z",
           "summary": "Nigerian air force investigates fatal loss of ATR 42MP Surveyor &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 12
+        },
+        {
+          "title": "Nigerian air force outlines fleet development plans",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0lRUHlJZHpYYXdTLXZ6aWp2cnV4MnpMQ3NmWTJMNjNMTGJRcHdERDlVYWk2b2xvNEowbWJuSFRaTnB2a3B4NFZJVlpBZFNGZzVYUks3M2drLVN4WUJ4Z2NVOVMwUzRtWVZDZ3gydTJBQ0VaVFVZRGFULWV1cmhPZG5RTzhxTUpJa2tNTzRscFVBcFctckdJd1hDVzdmMjR1Nnc?oc=5",
+          "source": "FlightGlobal",
+          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "summary": "Nigerian air force outlines fleet development plans &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 5
         },
         {
           "title": "PICTURES: Nigerian ATR 42 maritime patrol enters flight test",
@@ -212,19 +221,19 @@
       "query": "site:flightglobal.com 2026 Aerodiana Cessna 208 crash 2026 || site:flightglobal.com 2026 Cessna 208 crash || site:aviationweek.com 2026 Aerodiana Cessna 208 crash 2026 || site:aviationweek.com 2026 Cessna 208 crash || site:avherald.com 2026 Aerodiana Cessna 208 crash 2026 || site:avherald.com 2026 Cessna 208 crash || site:aviation-safety.net 2026 Aerodiana Cessna 208 crash 2026 || site:aviation-safety.net 2026 Cessna 208 crash || site:reuters.com 2026 Aerodiana Cessna 208 crash 2026",
       "articles": [
         {
-          "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
-          "source": "Aviation Safety Network",
-          "publishedAt": "2026-05-24T07:00:00.000Z",
-          "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
-          "relevanceScore": 4
-        },
-        {
           "title": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sa01VdkFEWm1lb0xCaUp0aGxOZGw1LVhwTDZCdEUxcWtQWjB0MkE3TmNNNUtxemVaWnJ6a0ZETWt5MzJoV09NOW1CaC1XY2hDZWlYRHJB?oc=5",
           "source": "Aviation Safety Network",
           "publishedAt": "2026-06-21T07:00:00.000Z",
           "summary": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026 &nbsp;&nbsp; Aviation Safety Network",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
+          "source": "Aviation Safety Network",
+          "publishedAt": "2026-05-24T07:00:00.000Z",
+          "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 4
         },
         {
@@ -718,7 +727,7 @@
       ]
     },
     "AAIB-AI171-2025": {
-      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Flight AI171 Air India 2025 || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025",
+      "query": "site:flightglobal.com Air India Flight AI171 Air India 2025 || site:aviationweek.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Flight AI171 Air India 2025 || site:avherald.com Air India Boeing 787-8 2025 India Flight AI171 || site:avherald.com \"Boeing 787-8\" \"year-old\" Ahmedabad || site:aviation-safety.net Air India Flight AI171 Air India 2025 || site:reuters.com Air India Flight AI171 Air India 2025 || site:reuters.com Air India Boeing 787-8 2025 India Flight AI171",
       "articles": [
         {
           "title": "Air India 787-8 crashes after taking off from Ahmedabad",
@@ -729,14 +738,6 @@
           "relevanceScore": 10
         },
         {
-          "title": "Air India Boeing 787-8 Crashes After Takeoff",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Air India Boeing 787-8 Crashes After Takeoff &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 14
-        },
-        {
           "title": "Air India 787 Inspections Provide No Clues For AI 171 Accident Investigation",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pUWmZORFdIb0k3dUxKWkZyb0ZfXzc4Wk5LVXBRSUFHNnZnUmF4ZXExczlkaGJrQ3NyaXVSMkl3U1BlM3dLNFZJZmNvSnBkN1VuNUVaZ3E3MWVjOHFFeTBtenpydEQ4VF9hM3BzUTdGOEN1RFpXbUxPMVZLYUc4VFdJb0c4VGpST0dVRVpYYkhiME1wRDhvUUh1TkJUNUJ6elBYVldIVnpiVFVRdEZCTVI3VHp5NGlxbkpz?oc=5",
           "source": "Aviation Week",
@@ -745,28 +746,20 @@
           "relevanceScore": 9
         },
         {
-          "title": "Air India Begins Rebuilding International Schedule, Adds Ahmedabad–Heathrow",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcENjNzVCeWNEOFlFd2xuSG9IQkM4UG4zTm9nWXF1QWdvbHZ4MTJNTFBVTXFfcGEzOGJZNVFRSHBtQ2IyQjktekM3WkYtWlQyNUltQzdqNUFnT2hnSjM2TXp3R0cwSzA4Ty1vZFJSM3V0M2pvcVpuZlU2U3BqZzF5UE1OU1ZlcmE5aGpKZ1dIRmt4bWFuRXBVX0lyMVJuRFYyRGRwS1NyckUxRUx1NGU5WV80cUNKb05hTHQ3dEVB?oc=5",
+          "title": "Air India Boeing 787-8 Crashes After Takeoff",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
           "source": "Aviation Week",
-          "publishedAt": "2025-07-16T07:00:00.000Z",
-          "summary": "Air India Begins Rebuilding International Schedule, Adds Ahmedabad–Heathrow &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 7
+          "publishedAt": "2025-06-12T07:00:00.000Z",
+          "summary": "Air India Boeing 787-8 Crashes After Takeoff &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 14
         },
         {
-          "title": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81YVd5R1dJTklsUWd3NWRPbE5OSUZhMzlweGhmTUtSb296bFEtTGg1MTF2a0F0MXF2enA3a1JiaUxYSTV2YVRNeHo3Q2hWenRu?oc=5",
-          "source": "The Aviation Herald",
+          "title": "Air India Boeing 787 Accident Probe Reveals Few Clues",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTE5UTFGdDl0WHFJUVZsaE5ZYnJTSGl1eTc0aHZVX3ByTzRSbGZ2UTZMQUdlN05rZEFJM2pTdGlKb2czUDFLZWh6ZzhyMkVlS28wVVJLTGstSTVMQk1VOGxqbXVEY3JnTTY0RlBWUDFLZWdsbHBZdml6QjAxdTJaNzVyV1dXRmVOZFpQNnNSZEwzRGd3d1hvUXhTMlpGLXVqaUpOS0pjMVRwVm4xQjg0ZlllQmw?oc=5",
+          "source": "Aviation Week",
           "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Editorial on India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 6
-        },
-        {
-          "title": "Crash: India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUjUwdndJWTFJVzQtSGdreFRLT2ZaMXB3bUpnTFI2eXUxWko1YXZiQ0p6M1Mta0xIeFg3Q1U4RExNUXF6OWZOMVlQMEowdXFB?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Crash: India B788 at Ahmedabad on Jun 12th 2025, lost height shortly after takeoff, no thrust reported &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 6
+          "summary": "Air India Boeing 787 Accident Probe Reveals Few Clues &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 10
         },
         {
           "title": "Accident Boeing 787-8 Dreamliner VT-ANB, Thursday 12 June 2025",
@@ -777,33 +770,33 @@
           "relevanceScore": 8
         },
         {
-          "title": "Air India crash to challenge 'world class airline' ambitions",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDA1WU55TDJvdk5sZjFnQzI1WGFaX0trclRkeTdyWmFZeWxBQmpZUDJKN2IwZGlKV3ZLWVRQd2E2MlA2WDhMcXNaSVVST0VSWlkwNXg1cUowR1dTNlpJX2lNVGx1UmI4Mk53SDhEa1pqbURlcDc3YXNYWWQ5ZTBobUVuR3VWLVdEd2dBZkREamlvbzU4UjlwUzFvSXI0ZTRka3JOSmRIVWtFUzJfRGFQbkFn?oc=5",
+          "title": "Map of where the Air India flight to London crashed",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZDBRNVFLeXhYZEIwWWJIOGRCVkNtVGFKMk9SeEtNWU5IeVVDcF92MlZHa1RtaXZMenlrVVVTaFpleTAwUmxwOFNGLXRwc3NfbFRSZi13VXY2VUcwdXdRMGpDXzJrZ2x5Vy1HdjlR?oc=5",
           "source": "Reuters",
           "publishedAt": "2025-06-12T07:00:00.000Z",
-          "summary": "Air India crash to challenge 'world class airline' ambitions &nbsp;&nbsp; Reuters",
+          "summary": "Map of where the Air India flight to London crashed &nbsp;&nbsp; Reuters",
           "relevanceScore": 8
         },
         {
-          "title": "Fact Check: No mention of faulty pilot seat in Air India crash preliminary report",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTi1rNnVOT1Q2cnN1M3o4TnROYkhpMWY3VUhzZG5YUEdEbmtoZkJjSE5xQUVISGVPXzhFNW13dWFoVVNSd09aZEFEYnZ0YWNIX3BXTUU4OXJqdnNoSXQwYVB3TTdQRFB0TldtcFBYNGEyazJYLUVSNEk0R1VmbDRjMmhGc3JaY05nZUJCcnN5OFVrZGRqZ3pGRGxZSVNhcE52MTgyT0ZjVWk2cmVPLVVN?oc=5",
+          "title": "Air India to cut international flights on widebody aircraft by 15%",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjd2ZVpibXJaazFOYXRzMjJpaVJSV095TTYzdGsxX1c3QnRUdFhjbDExMEtoX0dteGtNTkxyWDU1YlRoZWw2YlNLTkpVV0ptNDhhN3NmOTk3RnZZd2hWVmZCZEJlZGhFblFUZkxneE9zeFZTamFVU2hiVXdQUUhBTExhSDlQXy1qQWdROUZNRlFiRXFnQmpkbGFyRURseWVnRlg4d01sY2R1SDY1YmUwallnWk1KZl9LOUJLeEhR?oc=5",
           "source": "Reuters",
-          "publishedAt": "2025-07-23T07:00:00.000Z",
-          "summary": "Fact Check: No mention of faulty pilot seat in Air India crash preliminary report &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
+          "publishedAt": "2025-06-18T07:00:00.000Z",
+          "summary": "Air India to cut international flights on widebody aircraft by 15% &nbsp;&nbsp; Reuters",
+          "relevanceScore": 8
         },
         {
-          "title": "India regulator asks Air India for training data of pilots, dispatcher of crashed plane",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS2JibnRRcWJRYVpEWFpPSC1JRHFxdHowblFYem4xY09Yck5WREdSWGNZa1Y4U0JPVDJUX3hrNnljMERIekJlWlpRc3dIUEM0dTlGYjFaMDhUOXVoR2xOWXE0TEEtZU9ZcDRXQy1KTC1YRnQ0TWQ5bnY5ZFNyRzZRQXVkaWdlTldLZUxrMEMxSVJQcklfN2EtSmlZYnlGTGlYYjhaQ0g2VTI4U1h2Rk4tdUVPamJ6SDFIbjB1d1hvellSM3dycFd2WUFJb3JzRzhEZEczb3pvWGdOc3Fkc1lSOS1Eb1RWV0E?oc=5",
+          "title": "Air India Dreamliner crashes into Ahmedabad college hostel, kills over 240",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHNneV9TUjFPbW5ta0ROQUFYMVJaZDF5Y3NVX2JKS3g0cnRTWnBOWkVSMEdId0NnUEsxVHl2T3UtR2NMZ0Etdm9mM3luX3Zrb1RfUDRUdEZCR1RBX3FQUm5TQXBac3ozMFVGQWRHMjJNMjIxWm1TSGFuNGVVbFQtR0tPa2VsOWdCUzNEQUw1aHppRVZhcnRLMzI5d2dhVDkxWDc0ZHNmQTA?oc=5",
           "source": "Reuters",
-          "publishedAt": "2025-06-17T07:00:00.000Z",
-          "summary": "India regulator asks Air India for training data of pilots, dispatcher of crashed plane &nbsp;&nbsp; Reuters",
-          "relevanceScore": 8
+          "publishedAt": "2025-06-12T07:00:00.000Z",
+          "summary": "Air India Dreamliner crashes into Ahmedabad college hostel, kills over 240 &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
         }
       ]
     },
     "WIKIDATA-Q134880537": {
-      "query": "site:flightglobal.com Air India Flight 171 Air India 2025 || site:aviationweek.com Air India Flight 171 Air India 2025 || site:avherald.com Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India 2025 India Flight 171 || site:reuters.com Air India Flight 171 Air India 2025",
+      "query": "site:flightglobal.com Air India Flight 171 Air India 2025 || site:aviationweek.com Air India Flight 171 Air India 2025 || site:avherald.com Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India 2025 India Flight 171 || site:reuters.com Air India Flight 171 Air India 2025 || site:reuters.com Air India 2025 India Flight 171",
       "articles": [
         {
           "title": "Air India 787-8 crashes after taking off from Ahmedabad",
@@ -812,6 +805,14 @@
           "publishedAt": "2025-06-12T07:00:00.000Z",
           "summary": "Air India 787-8 crashes after taking off from Ahmedabad &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 9
+        },
+        {
+          "title": "Air India Boeing 787 Accident Probe Reveals Few Clues",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTE5UTFGdDl0WHFJUVZsaE5ZYnJTSGl1eTc0aHZVX3ByTzRSbGZ2UTZMQUdlN05rZEFJM2pTdGlKb2czUDFLZWh6ZzhyMkVlS28wVVJLTGstSTVMQk1VOGxqbXVEY3JnTTY0RlBWUDFLZWdsbHBZdml6QjAxdTJaNzVyV1dXRmVOZFpQNnNSZEwzRGd3d1hvUXhTMlpGLXVqaUpOS0pjMVRwVm4xQjg0ZlllQmw?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2025-06-12T07:00:00.000Z",
+          "summary": "Air India Boeing 787 Accident Probe Reveals Few Clues &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 8
         },
         {
           "title": "Air India 787 Inspections Provide No Clues For AI 171 Accident Investigation",
@@ -828,14 +829,6 @@
           "publishedAt": "2025-06-12T07:00:00.000Z",
           "summary": "Air India Boeing 787-8 Crashes After Takeoff &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 8
-        },
-        {
-          "title": "Air India Flight 171 Accident Probe Stokes More Confusion",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FhOUtpSDBNMno5Zk1zSkZMQ2xCM3BtbERqLUJRUnFQelZsbzMxMFpiOVBNZzQ5b2FkSWt0OENuOW5ReDFzdDF4RG54SnVkOUktNEFWOTBxRkhySkQ1ZTIwYzItV0NQR0lwMlQ4NHFReFVBTlFFZzdHbS1GQW5ucXF1RzlzQzFUbnF1eTVodWpjbFg5bVpweVIzTDVqaWN6QnVCNFlILUFwdnRDWUlDcGFsT1lhQk9OM2c?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-07-18T07:00:00.000Z",
-          "summary": "Air India Flight 171 Accident Probe Stokes More Confusion &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 7
         },
         {
           "title": "Air India Flight 171",
@@ -870,20 +863,20 @@
           "relevanceScore": 6
         },
         {
+          "title": "Fact Check: Video does not show crew boarding Air India flight before crash",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczdMTkczTnNwaUZad2Y5a1dHOFZEZ1EtMzZ2bW96aW1yb3plVFVJY1ZmQ0ZpelZSSkNNUXYyRGtGX0VVVXc4U3hwWDljRHMxRXlWbFg5TmxRY3ViQVRZT0ptODlsMDRadkc2Nk1FQnd2dFgzRHVzMlJFWVRYbEVtWWlTS1J6Z0Zjdy1mQVFyaTFQclVLWmFHdjk0eFpqVnYzWC01Z29rZTUzSWZ1V2xV?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-06-24T07:00:00.000Z",
+          "summary": "Fact Check: Video does not show crew boarding Air India flight before crash &nbsp;&nbsp; Reuters",
+          "relevanceScore": 8
+        },
+        {
           "title": "Air India crash rekindles debate over cockpit video recorders",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkVXMG9nNnE2ZG8tVk1UVENiV28tUEJsdTQxMTUxeF9WcGdnR0ZWNWxmR29VTU1RYmhQYWlYSjlMTEZNMFpRSm04NEZLLUVPRmVvNEhlX0VmbDd0YV9oN3M0elRKZTdQbHZXaWlPOWJwbGdiWmg5YV85QXIwcFZZeE5LLWEwWkU5QmJCUDRiQ0UwSnhLTjFnYzR4Tnp3UmhNSXkzbFhzMFQ5QXlyWkF6V1o4aEZhNkJOQXViRG1BQXdRQQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2025-07-15T07:00:00.000Z",
           "summary": "Air India crash rekindles debate over cockpit video recorders &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
-        },
-        {
-          "title": "India File Special Edition: India's deadly air crash",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbS1oUnBfRWlwdDdhRlRqOGUzRHZ1UGdKVHhWSmFrWmlWa3JwWVJoVmNvUi03S2ViNHlFREVJSDdBYzRpMlpaSDdnbTFhTGxpLUZfcWNhaEkwSTBMS1RIWDNIZmg0VEEzTFdySzRGWHJpV0RrSjhWUnZRTEE5VVNiWmFPR3RpTVFKWENlSGZQQnd0ekJFaFlETVg4X0g3RUE?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-06-13T07:00:00.000Z",
-          "summary": "India File Special Edition: India's deadly air crash &nbsp;&nbsp; Reuters",
-          "relevanceScore": 8
         }
       ]
     },
@@ -930,7 +923,7 @@
       ]
     },
     "WIKIDATA-Q133309963": {
-      "query": "site:flightglobal.com Aerolínea Lanhsa Flight 018 2025 || site:flightglobal.com 2025 Lanhsa Flight 018 || site:aviationweek.com Aerolínea Lanhsa Flight 018 2025 || site:aviationweek.com 2025 Lanhsa Flight 018 || site:avherald.com Aerolínea Lanhsa Flight 018 2025 || site:avherald.com 2025 Lanhsa Flight 018 || site:aviation-safety.net Aerolínea Lanhsa Flight 018 2025 || site:aviation-safety.net 2025 Lanhsa Flight 018 || site:reuters.com Aerolínea Lanhsa Flight 018 2025",
+      "query": "site:flightglobal.com Aerolínea Lanhsa Flight 018 2025 || site:flightglobal.com 2025 Lanhsa Flight 018 || site:aviationweek.com Aerolínea Lanhsa Flight 018 2025 || site:aviationweek.com 2025 Lanhsa Flight 018 || site:avherald.com Aerolínea Lanhsa Flight 018 2025 || site:avherald.com 2025 Lanhsa Flight 018 || site:aviation-safety.net Aerolínea Lanhsa Flight 018 2025 || site:aviation-safety.net 2025 Lanhsa Flight 018 || site:reuters.com Aerolínea Lanhsa Flight 018 2025 || site:reuters.com 2025 Lanhsa Flight 018",
       "articles": [
         {
           "title": "At least 12 dead after Honduras plane crashes into the water after takeoff",
@@ -983,14 +976,6 @@
           "relevanceScore": 5
         },
         {
-          "title": "EXCLUSIVE: Pakistan's Chinese-made jet brought down two Indian fighter aircraft, US officials say",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2dQdVZIcXNhYzE2bU5xdTN5c25vcDlhU2tTZmlSRkFJOU15T09JSl9DTG95NWpvOWx6ZEFtOS1nejRHdzNCel9XS2taQVdVZkhndmMxdzVPYlFtRFdoWnVsYWttcDg1TEpVUWZZMnJkZlJNZXM4V2YxOGV2RWpKelVNcUo0NWpUdGF3ajgzbkszclFjY0hmYThxTGpwZEpiYXZyVzFMMENTZWdaajBSY29UOF91emJTcGhXVTF4OA?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-05-09T07:00:00.000Z",
-          "summary": "EXCLUSIVE: Pakistan's Chinese-made jet brought down two Indian fighter aircraft, US officials say &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
-        },
-        {
           "title": "Ukraine's military loses first French Mirage fighter jet in crash",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWVjVFNtY3d1U3g1NWhzNnRwV0FqTU9nX19YdzJ3blF1WGluaVZJcGNHUllNaXh6ZldqNThyRkx4RVczM1BJNDVFbmhJSDNTSkZFZGlIQVBaWFhNQVRidTk3ay1tbXZIQ1lyYV9Ndko5Qk1vN3poOFlTeDJ1V3hXUlhJZno3Sk01UWRJTy12NzVKUXlHaU1vVmxzYWhwUXF3aGJhSVlNelpSZVlmYllQaGZMamFiYm54RGVRcnFYS0xIZw?oc=5",
           "source": "Reuters",
@@ -999,11 +984,19 @@
           "relevanceScore": 4
         },
         {
-          "title": "Russia offers India its most advanced Su-57 stealth fighter jet",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONXM0TUNNRWFkZ3otRTJieGFpeW1XTFR0R0o2YWdEc0M2NjFjNFhQc3B4SjZFVHVObmhPRXlGbmFxbVBnMFRNREhubnRZZjBEUGU4MW51RkxHUW5fSUM4dHNHeFUwQ0YtVmhWYlk2ZzdnSnpuQ1NUdjF4dVBTUDRqTjFFaGJSaUxhVDRPRTlxY00wbU5rTXJXeXlTODREdk4xcTFiUkw2dkVZU1ZEOERPaG5SdjNWd0xfbHl3RWp5UUoyTTNi?oc=5",
+          "title": "What fighter jet programs does the US Air Force have?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMk5aczhDaVktNzFrYVZUdHB1U0ZOMS1mVE43bTNYelVmZ0VyX2NRQXUweEp6WG9kV3REOVAyZWVDY1R2YnB5aGlnczJ3eEZaTm5TdEI0NjRDV2FpSDU0WXVkTG5Sd09Va3h4dmpzbTMySGhKOW5GcG1KUklkWERuVkRmVU1IV1pOU012cUhBLXBEME9CSlp0WE9VYTFGMGpUdjVfMVA0bC0xcGR0bEpqYg?oc=5",
           "source": "Reuters",
-          "publishedAt": "2025-02-11T08:00:00.000Z",
-          "summary": "Russia offers India its most advanced Su-57 stealth fighter jet &nbsp;&nbsp; Reuters",
+          "publishedAt": "2025-03-21T07:00:00.000Z",
+          "summary": "What fighter jet programs does the US Air Force have? &nbsp;&nbsp; Reuters",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Trump picks Boeing over Lockheed for fighter jet contract",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeU42azFvSFFtamwzRFBvOWhQSlFiWGc2Z1gyNGFDRFp5X2czLWdtZURPU2RZRExKdEx2SmNLd25YeFNLUDE3aTB4djRCQ0QzWTlwd2ZVZDV5X243VFlJSEJQeGs0NGRPWDg0MDJLeU5SWUNRTEtKd21mLTV5MkttTHhVQ2UwS3B0ZExmYVl0TjNuOFBVVUlzVnhrYUJ0ZDExOFd2S1ZEY05OVmo3dHFGLWNFR0ltWEtXUTZCX19ZUjJidnJqYlZBZGtqSkk3SVJTY3c?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-03-21T07:00:00.000Z",
+          "summary": "Trump picks Boeing over Lockheed for fighter jet contract &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
         }
       ]
@@ -1344,6 +1337,14 @@
           "publishedAt": "2025-01-30T08:00:00.000Z",
           "summary": "Dubai International Airport handles record 92 million passengers in 2024 &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
+        },
+        {
+          "title": "Self-check-in kiosk shows maintenance notice at Kuala Lumpur International Airport amid global IT outage, in Sepang",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS03dXdkNE9pbVpRcTR0SGY5cG1CLW1haXpmLWhFZHlqajREV2lwbmhXSlp3ZlVfYXd6NldFM1p4RHFGekJLeXpsbUo4ekxyYzVnb09zRDJ6REpaRDd2aDFmRWNvS0FNTUNxbzhpd3pJS19qVGlheVRZMS1MWmsteDliSkxxWkZOS1AtY3JfRDBuRUpqdDRfa2R3WHdPNGRJOFNUY1I1VnlYVmJZR3BRLXpiQzdkUVFiZkxEU1F1ZUhqZkk2RWFFLVRYRGtmbTZ2endacWp2NDRQUQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-07-19T07:00:00.000Z",
+          "summary": "Self-check-in kiosk shows maintenance notice at Kuala Lumpur International Airport amid global IT outage, in Sepang &nbsp;&nbsp; Reuters",
+          "relevanceScore": 4
         }
       ]
     },
@@ -1393,24 +1394,8 @@
       ]
     },
     "CENIPA-PSVPB-2024": {
-      "query": "site:flightglobal.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:aviationweek.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:aviationweek.com Voepass Linhas Aereas ATR 72-500 2024 Voepass Flight 2283 || site:aviationweek.com \"ATR 72-500\" \"year-old\" Vinhedo || site:avherald.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:aviation-safety.net Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:reuters.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:reuters.com Voepass Linhas Aereas ATR 72-500 2024 Voepass Flight 2283 || site:reuters.com \"ATR 72-500\" \"year-old\" Vinhedo",
+      "query": "site:flightglobal.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:flightglobal.com Voepass Linhas Aereas ATR 72-500 2024 Voepass Flight 2283 || site:flightglobal.com \"ATR 72-500\" \"year-old\" Vinhedo || site:aviationweek.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:aviationweek.com Voepass Linhas Aereas ATR 72-500 2024 Voepass Flight 2283 || site:aviationweek.com \"ATR 72-500\" \"year-old\" Vinhedo || site:avherald.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:aviation-safety.net Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:reuters.com Voepass Flight 2283 Voepass Linhas Aereas 2024 || site:reuters.com Voepass Linhas Aereas ATR 72-500 2024 Voepass Flight 2283 || site:reuters.com \"ATR 72-500\" \"year-old\" Vinhedo",
       "articles": [
-        {
-          "title": "Flight recorders retrieved from crashed Voepass ATR 72-500",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFdwbmk1OGZrcGhoeVpVNGFSQ0htZGpRSEh3bG1Pam96bEpjSVhpV0JhY2h6TnNtQmdQTUtBdVljdW5YTVVVVEhELXdNNmFmNmhwS2dhS3QzSGNkWlZ4TjBlWGEzVTA0dVJndHVqaVgzSlhvclVMQXFNTVg0dUg4OGE4OG1xQnJETXV2U2tfNFMwMFV1R05zLVdNOFlrQ0tuazEwSG9ONExiaXc?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2024-08-10T07:00:00.000Z",
-          "summary": "Flight recorders retrieved from crashed Voepass ATR 72-500 &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 9
-        },
-        {
-          "title": "Voepass ATR 72 crashes near Sao Paulo",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenJIWFBNcU1rc204QkN6a09VTDVkRTVVbnNKdEU5MXdZWTM4NmNZdUgzenhiTmxtRm80eTl5d1BiaVdwQ3JpNS1COXhDYVBFOTg3WG55amRiNzhmV011VW1EbHhRcURMMFRuYmtFeXg0Q2lheUIzaWxWMVJoTmxyTWtVWkw5THVMS0lPc1lLMA?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2024-08-09T07:00:00.000Z",
-          "summary": "Voepass ATR 72 crashes near Sao Paulo &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 8
-        },
         {
           "title": "Crash: Voepass AT72 at Sao Paulo on Aug 9th 2024, spun out of control and lost height",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4azE0LUZMM0V4a3VybU90czdydjhNd1JrcFBYUkZZamhmRk5CcXcxbVVUckMtY1NQX1djMmtkTzU1elctTzJ2d1FYdXppdkYx?oc=5",
@@ -1579,6 +1564,14 @@
           "relevanceScore": 5
         },
         {
+          "title": "Alaska Air says loose hardware found on some of its 737 MAX 9 fleet",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG56cEM1S2dYV1R4UlRIM0JDMXU0eEFUN3U4Mmp3a3p4S3JXTXVJMkxyZ2FPN041R0JwdkxwSUJqTDVnLTFxYkdMcFZUdUJXNDhFRjMyTEtTajJETTVsTkxUWUgyU09rdDlhQWpQSXNObjFKdXZpcU1PeGhENEpUbVpjOE0xMElXcXRDdXAwQl83ZkVPZ2VXUWpCUmI2WDNITGp1Z3NiWTQ3dzNsU05jQ2Zpcmc2dC00Q0ctVTFwR3FCQQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-08T08:00:00.000Z",
+          "summary": "Alaska Air says loose hardware found on some of its 737 MAX 9 fleet &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
+        },
+        {
           "title": "Boeing 737 MAX 9 door plug bolts appeared to be missing on Alaska jet, NTSB says",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWU5qbGdoVWFhMkxSZDd4aXFGdHNPN3ktRnctSTdMWnhBZmpGTkgtaGFvS241T18taU9MUjdQMkFEWjNkWFdUTGQwMFNKRVEtVGJ4ZXlWc3Q4WEl5WGFjVGlCTXZPWkVTZWR0Q1ZVdDhhdnd4X0xXYUxkaXRxMGRSWlB2Q1UyUElkVVA0NzFGT2p6b3hFMUFBdUV1U0hMZXBNbDh6WnUxVndBX1RMSTFuRm5ZTWN4a1lLTUJtM09jZGE4bHFtMmNxcXpoRG1zWHMxdXc0ZE05T04?oc=5",
           "source": "Reuters",
@@ -1593,14 +1586,6 @@
           "publishedAt": "2024-01-06T08:00:00.000Z",
           "summary": "Indian regulator orders aircraft inspections following Alaska Airlines incident, ANI reports &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
-        },
-        {
-          "title": "Alaska Airlines 737 MAX 9 passengers may be crime victims: FBI",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2tuTTZ4cEo3cV8zR3FRSEJCa01pSk8wbnF1N0liWDBzRi1WMHhqU1dtUWY3VExTQUNoNGRpbTZMaWhLdGZNYlAwQnZpem1QLWdHdnVMLWdteWgtTHJocmoxZ3ZGb2ZGdDh4SHlfc2pKel95Q2F4Nzk0T182aTZMeFN4ay1RSDNMZnJBTkhPeE9nd1IwQ2xuRm9PZzhDNzdDSFI5M0VUdXpVX0JLWUxETEtxaEduXzRDMV9SSFpWTmdCNjYyVUpneTd3YU1WQ0k3?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-03-22T07:00:00.000Z",
-          "summary": "Alaska Airlines 737 MAX 9 passengers may be crime victims: FBI &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
         }
       ]
     },
@@ -1608,20 +1593,20 @@
       "query": "site:flightglobal.com Haneda Runway Collision Japan Airlines Flight 516 / Japan Coast Guard Japan Airlines / Japan Coast Guard 2024 || site:aviationweek.com Haneda Runway Collision Japan Airlines Flight 516 / Japan Coast Guard Japan Airlines / Japan Coast Guard 2024 || site:avherald.com Haneda Runway Collision Japan Airlines Flight 516 / Japan Coast Guard Japan Airlines / Japan Coast Guard 2024 || site:aviation-safety.net Haneda Runway Collision Japan Airlines Flight 516 / Japan Coast Guard Japan Airlines / Japan Coast Guard 2024 || site:reuters.com Haneda Runway Collision Japan Airlines Flight 516 / Japan Coast Guard Japan Airlines / Japan Coast Guard 2024",
       "articles": [
         {
-          "title": "JAL A350 hit Japan Coast Guard Dash 8 in fatal Haneda landing accident",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVdKd0JXTUp1Rlkza0VaQjd5UF8yRWdnbzZaMEtCWE51YmpQVHpLRkpyLU90d3FhMjZpZjN1OEl6U0JfNU9sMHRMdzNZSm9RMkxadVQ3V0FGNHFmN3UzX3ZxQXh0aVFfOUllczlKVzVXWkZkODF5SWFWTTlybU9qcFFvZUhwaVNid2tvek84VmFrbk9kQTRyS2xreGVETjBlODZjSVBDMGwzRk1Bck1fNG1oNjl1Zw?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2024-01-02T08:00:00.000Z",
-          "summary": "JAL A350 hit Japan Coast Guard Dash 8 in fatal Haneda landing accident &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 11
-        },
-        {
           "title": "Tokyo Haneda operating in mixed mode at time of JAL A350 landing collision",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0VKYUtYdUtNLXN1SnR6aHVWN3J0OVpOcnNaSUFGUXZJdXZBRTVGYUxQdHE4X012ekF5MDlrWnpLNWtsYVdyU1l3LU5palUxY25ERFB6dnVLblZUemI0bURqbkJXZHM1S0VmOU5TN2Y0LVJaTHBxLWdmNlBHQ3J2eWpwM0dDRkdFY3h0Y0p4X2lleVhhUXhIS0ZNTWJGZ3lCb1BNS09raGxDajVvT3F5eWVWR0lkR3VrOHRUUlk1TE0?oc=5",
           "source": "FlightGlobal",
           "publishedAt": "2024-01-02T08:00:00.000Z",
           "summary": "Tokyo Haneda operating in mixed mode at time of JAL A350 landing collision &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 10
+        },
+        {
+          "title": "JAL A350 hit Japan Coast Guard Dash 8 in fatal Haneda landing accident",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVdKd0JXTUp1Rlkza0VaQjd5UF8yRWdnbzZaMEtCWE51YmpQVHpLRkpyLU90d3FhMjZpZjN1OEl6U0JfNU9sMHRMdzNZSm9RMkxadVQ3V0FGNHFmN3UzX3ZxQXh0aVFfOUllczlKVzVXWkZkODF5SWFWTTlybU9qcFFvZUhwaVNid2tvek84VmFrbk9kQTRyS2xreGVETjBlODZjSVBDMGwzRk1Bck1fNG1oNjl1Zw?oc=5",
+          "source": "FlightGlobal",
+          "publishedAt": "2024-01-02T08:00:00.000Z",
+          "summary": "JAL A350 hit Japan Coast Guard Dash 8 in fatal Haneda landing accident &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 11
         },
         {
           "title": "JAL A350 was cleared to land before runway collision",
@@ -1664,19 +1649,19 @@
           "relevanceScore": 9
         },
         {
-          "title": "Crews begin clearing plane wreckage from Japan runway collision",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzM2SThNVHZoSGZpY2RzaUItVG0xQm5SVVR0amVRcE5LZllhSlZ4Q2VYMGpjN0c3dnhuYWN4NWtMZjkzM09hVDBQNERkNjNpSW9TSDVtOGdWSnY0Tnl5eUtKNG9KbFV2SG1nNWZVaXE1RmlXeFdVSzVaby03bUIzUnl6QWlPYzlwRENISFhJeFE5RmtUR0hNa1l3OXM0S01rZDVONkFFSnZWSDhuZnBmSVJyY3J3VUE?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-01-05T08:00:00.000Z",
-          "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
           "title": "Key moments of Tokyo runway collision",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-01-05T08:00:00.000Z",
           "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
+        },
+        {
+          "title": "Crews begin clearing plane wreckage from Japan runway collision",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzM2SThNVHZoSGZpY2RzaUItVG0xQm5SVVR0amVRcE5LZllhSlZ4Q2VYMGpjN0c3dnhuYWN4NWtMZjkzM09hVDBQNERkNjNpSW9TSDVtOGdWSnY0Tnl5eUtKNG9KbFV2SG1nNWZVaXE1RmlXeFdVSzVaby03bUIzUnl6QWlPYzlwRENISFhJeFE5RmtUR0hNa1l3OXM0S01rZDVONkFFSnZWSDhuZnBmSVJyY3J3VUE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-05T08:00:00.000Z",
+          "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
         }
       ]
@@ -1759,12 +1744,12 @@
           "relevanceScore": 6
         },
         {
-          "title": "China Eastern grounds 737-800 fleet following crash",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSzU5RS0zTlA4S0lvRDREazFCNE1WUFpXTEFoSk9sUmNkblBvcWVLZFFLRmF3Z0tna3B6QmlWdkd6R0xGSnJHaVNTRTBOdGQwd0VtREVxSTlRYXZIVU50dXBFQTE1cUtwOURyODh4QXJmVGJiTWR3YVFXZ2RJTnpjRm9tVFBJaVFBaHFxQmREVjgzQVV1dEhxdFQyWG5mdmYtTnc?oc=5",
+          "title": "China Eastern 737 crash clues point to few plausible causes",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDZpOWctbHpmTFk2N2hhMnZEQlZET1JyekFvajM2THVCVUFncGJTTl9yZUpEU0JuMEc5VWlyX0FOWlBhYklMMHZKUmNxdExOQjF0ZkYySzJPUHR0VjdBQ3JqZVhZV1RiYWF0eEwtYmpUTkRfRWlnbWdyMkhQQ3NtTjVUVnpNaWFZQlFKTTdubFVOc3N2R1M2Nlg5enAyTS1Saml0aEIxNFhRWElv?oc=5",
           "source": "FlightGlobal",
-          "publishedAt": "2022-03-22T07:00:00.000Z",
-          "summary": "China Eastern grounds 737-800 fleet following crash &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 10
+          "publishedAt": "2022-04-25T07:00:00.000Z",
+          "summary": "China Eastern 737 crash clues point to few plausible causes &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 7
         },
         {
           "title": "China Eastern crash is country’s worst air disaster this century",
@@ -1971,7 +1956,7 @@
       ]
     },
     "PK-AAIB-PIA8303-2020": {
-      "query": "site:flightglobal.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:aviationweek.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:aviationweek.com Pakistan International Airlines Airbus A320-214 2020 Airlines Flight 8303 || site:aviationweek.com \"Airbus A320-214\" \"year-old\" Karachi || site:avherald.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:aviation-safety.net Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:reuters.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020",
+      "query": "site:flightglobal.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:aviationweek.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:avherald.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:aviation-safety.net Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020 || site:reuters.com Pakistan International Airlines Flight 8303 Pakistan International Airlines 2020",
       "articles": [
         {
           "title": "Pakistan International Airlines",
@@ -1979,6 +1964,22 @@
           "source": "FlightGlobal",
           "publishedAt": "2026-03-28T10:34:16.000Z",
           "summary": "Pakistan International Airlines &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Pakistan International Airlines Airbus A320 Crashes In Karachi",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTBITUY1SlB6VE5FMVlMWXJ3VW1WYy10cmVBV3pPOHJZOFN3MmQyaHdCQUo4c0dXbHpjM2pWSjFLZXdwRm1uRVVwdmJ2UHBfd1dOMWpQQVpwcGVwZnFXV1FEN3drT0JQNW01Zmxwdkx2TVNjdE9KajRVQ3NmVFZOTllNTDB6a0wzRGFqVS02eHhtR1NCM2xnSENDMExrbkdmVFpfbjlZUTRmdEF6NHNoUm9YZEcxaVdLa0E?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2020-05-22T07:00:00.000Z",
+          "summary": "Pakistan International Airlines Airbus A320 Crashes In Karachi &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 12
+        },
+        {
+          "title": "EASA Lifts Pakistan International Airlines Flight Ban",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnBYWl9qM1ZLLTRIMTAxOV9BSDVGVnZrd3JlS01NY3pETENyX09tMEJiZzBRY3loNldKaTNkT2lYclNoejNmOWxfTGFoWXRPOFlXbWsxRU9uMG94SFlhZmxWdGctMjRfWTN0czdrak8zTjRvc25aYjIzR3ZNOWI2MW9PV05uZldDWmcxaWNlNmdDbTZaU3ZHMmo0amVvdUMwLTl2eTl1bC1YalpHUS1tZ3lvcHQ?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2024-11-29T08:00:00.000Z",
+          "summary": "EASA Lifts Pakistan International Airlines Flight Ban &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 4
         },
         {
@@ -2020,19 +2021,11 @@
           "publishedAt": "2020-05-23T07:00:00.000Z",
           "summary": "Death toll from Pakistan airliner crash 97, black box found: authorities &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
-        },
-        {
-          "title": "Crashed Pakistan plane hit runway three times on first approach - minister",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGw0dHVuaXNfUHFwa3dwaUZSei1FbktaMHZGN3Q0cVVQYklwQ1duZUNVTjl3Y1Z3Zk54Z2lpMi1SdmRSUzlKNm1RVWZvVGV6Y3BfU3NmcGJ3RUgxSnNJbG9RTWpUVUwtTWRZcVZKODd1dDhkbk5VQjRNdjhXVWl5NzRIZFQ3WXhoUnNucUJ0WTQ1NjZRYXdaWnpLeFktZG9HbTI2RkM4QndLb004alNKNW9WTVI2X0VZVld3UENvdm5uMjA?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2020-05-28T07:00:00.000Z",
-          "summary": "minister &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
         }
       ]
     },
     "IR-AAIB-PS752-2020": {
-      "query": "site:flightglobal.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:flightglobal.com Ukraine International Airlines Boeing 737-800 2020 Airlines Flight 752 || site:flightglobal.com \"Boeing 737-800\" \"year-old\" Near Tehran || site:aviationweek.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:avherald.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:aviation-safety.net Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:reuters.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:reuters.com Ukraine International Airlines Boeing 737-800 2020 Airlines Flight 752 || site:reuters.com \"Boeing 737-800\" \"year-old\" Near Tehran",
+      "query": "site:flightglobal.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:flightglobal.com Ukraine International Airlines Boeing 737-800 2020 Airlines Flight 752 || site:flightglobal.com \"Boeing 737-800\" \"year-old\" Near Tehran || site:aviationweek.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:avherald.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:aviation-safety.net Ukraine International Airlines Flight 752 Ukraine International Airlines 2020 || site:reuters.com Ukraine International Airlines Flight 752 Ukraine International Airlines 2020",
       "articles": [
         {
           "title": "Ukraine International Airlines Boeing 737-800 Crashes Near Tehran",
@@ -2059,6 +2052,14 @@
           "relevanceScore": 4
         },
         {
+          "title": "Bodies of Ukrainian victims of Iran plane crash returned home",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSi0xbGFDOVdmaVlXRG0xV2RTaHJVMXVIM3BQUGtyMDFDYWttdFRkWnVqVGYzbENHYVJGVjhmNm4wUjBTN2YzVVZ4NURmR005cmdRRnRVUjZxVFZFOC1nYi15azNScHoxUmYzNkdvNmVZeFctcl81TEF4UE1nZUlJUFctU01pMGlqbXIxU2laVjlBUkNMczRRd1NyWFFNUG1KRnVaeWhBb3lLb0VJaGVJZDliY08?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2020-01-19T08:00:00.000Z",
+          "summary": "Bodies of Ukrainian victims of Iran plane crash returned home &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
+        },
+        {
           "title": "Ukrainian airliner crash in Iran",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sNS1fcElyYnBHU3NKUVJodXoxTDRZek5SZzAtX3JXa0ZKWWtNV21KTE5tU2JBV0hkanNJaWNTdkhOUHJrQlNtWE04UFVoVlF3SmlMNGcybWtUb1VOVEpOOFRINlJyUkFUS0xldjkzNWhVclZv?oc=5",
           "source": "Reuters",
@@ -2067,12 +2068,12 @@
           "relevanceScore": 5
         },
         {
-          "title": "Boeing jet crashes in Iran with no survivors, security sources see technical cause",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaWZueHBTLVFnbzJWYmtNRzNLMGVqY01US0xMN0M4bjZ1dGp2ZklUSUVkTEJfRktic0FFNzFmN3I0a3hRR3NZNzB2NzJNbHBIWUw3OGVWVklHR1FhSWVzLWtLakUtcjdad0ZqNXR4MEdLUzEzVGdLVGJfN1g1R04waGVJRXk1aDRQVzcyRG5ITUJaSlFnOUtabjd2eTRpaTlnZ2NWNWtWNXhFZ1ZMOC05YjdXRmh2WXh6Vy0xVEc4X1laUDY2YkhjU2ZGYkc?oc=5",
+          "title": "'Disastrous mistake': Iran acknowledges shooting down Ukrainian airliner",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTBJazF5bGV5bldYNVlHb1VxU0FqVGxrSnZ2UFRrLWp5X0hsVklyclFDYnJQdjliclpiSEF0ZFdvd3JNeFN2QmZYVFIta2o1bElEaUc1bkFYSmVVLTRrQWJPU2FHemwtcDd3MnpnTUQ0S1o0X043bm15YXNLWW94Qi16RUQ3WU8zV3FVVS1jTVZzTVdlZ0Q2QkN1WnhTaXdFdzhiOGNaOUdwYnItNko2MGdYOWVsY1hMaEk0bnJQTQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2020-01-08T08:00:00.000Z",
-          "summary": "Boeing jet crashes in Iran with no survivors, security sources see technical cause &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
+          "publishedAt": "2020-01-11T08:00:00.000Z",
+          "summary": "'Disastrous mistake': Iran acknowledges shooting down Ukrainian airliner &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
         }
       ]
     },
@@ -2120,12 +2121,12 @@
           "relevanceScore": 4
         },
         {
-          "title": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUhjTXFhUW5HWUc1RmVsSFZDS1M0SWVjYjlkTmNRVXoyaUtQYkthUGxhREF5bzBmam9ERXZiWHIzMUp0SmV3aGx1V2hEM3VIVDdGT3RScHhtYmp0TVJCZWdyMWRDTjBLdXBwT2VYWXZWMjFfOUFzMGhDSFBhdGZyTE9pYmFPem05U3NsLW5jVUplN1dGS2hZMzBRU1BtRFAxbE1nU2tQMnNFS1RhZlhjVTRn?oc=5",
+          "title": "Boeing 737 MAX Fleet’s Return To Service Gains Momentum",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9sOG1BRFduWWVzazZMblV0UnlZc000QUpaX09QQ0tnRVp5ZjQ1YlIwYVpmcDF1OXdyLTdKUmxyZTVQMEV2UDcxLU1YREpISkRpWHhYdndJeXIxbGNGN21maFdiXzVkQXNVWXlWNkdVeWRwWk9tZ3psejZRcXZLTDNQZHVVZl9ISV92QUF3YVQ0aE85MWMzTDVRMWdIX3ZPZHc?oc=5",
           "source": "Aviation Week",
-          "publishedAt": "2019-03-14T07:00:00.000Z",
-          "summary": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 7
+          "publishedAt": "2021-03-12T08:00:00.000Z",
+          "summary": "Boeing 737 MAX Fleet’s Return To Service Gains Momentum &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
         },
         {
           "title": "Crash: Ethiopian B38M near Bishoftu on Mar 10th 2019, impacted terrain after departure",
@@ -2160,14 +2161,6 @@
           "relevanceScore": 7
         },
         {
-          "title": "Ethiopian Airlines flight crashes",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMmUxZ21tb3VUOWdHZHVXSHRETnBGc3YzSEFmZnpndkNQSXZrLXpIc0FqWldCZ2pIeHpEb0VtOHZ5ZU9xR1BqTUltT0lod2M3Y1YxUHdkLUJXdkNNY0h3?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2019-03-11T07:00:00.000Z",
-          "summary": "Ethiopian Airlines flight crashes &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
           "title": "Pilot of crashed Ethiopian Airlines jet reported flight control problems: WSJ",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEtpOTVtQ1ZuOGZjLVF2NnNkdzZDTllzb0FIblloVkp5VXBoSkg1SFV1OExSY3ROU2VTT0VxNklOVVc0NDB3bHR1MHVKVEVIZm9KWEE3SlBUTUpHYlhCVUFjOGV5UmMxRHl4SW1yVDNNVjdlUG1XX3RqUS1ZZzhnMUJIX2ppU3ZJVFc4UmVYdzMzX040RmQydGR0NUl4WjZfTklVRnNwNWlkVEE2WEx0Z2hEMV9fYTVvSy1ZbWdKZ1hGdDZSd0piVDdRMXM?oc=5",
           "source": "Reuters",
@@ -2182,6 +2175,14 @@
           "publishedAt": "2021-12-27T08:00:00.000Z",
           "summary": "Ethiopian Airlines to resume using Boeing 737 MAX planes in Feb &nbsp;&nbsp; Reuters",
           "relevanceScore": 8
+        },
+        {
+          "title": "How flawed software, high speed, other factors doomed an Ethiopian Airlines 737 MAX",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV0RheUI4OXhQVWZWb1VuNndmWUdrWnNaOEswZnFvN0liM1BpWXJRcXFIZDljd0JHZHU0dldkSEllRkhrVjNmblJCc0E1SUhEODgwVWRhWDVUamFRdFBFSjVnZFFVTEVkUlhnNFUtUjBTV2pTc2wtR2d5My1oZDM4VzdQMjhrWlAxX3FxQzhfVndBOHhqRkx2TE1iX3FJZkhEbUpDZm5hd2Y0UW5PS2Y4dkFxVDVvOVJkRWFhQTlBcDJOUVIzNl9UOXRR?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2019-04-09T07:00:00.000Z",
+          "summary": "How flawed software, high speed, other factors doomed an Ethiopian Airlines 737 MAX &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
@@ -2202,14 +2203,6 @@
       "query": "site:flightglobal.com Lion Air Flight 610 Lion Air 2018 || site:aviationweek.com Lion Air Flight 610 Lion Air 2018 || site:avherald.com Lion Air Flight 610 Lion Air 2018 || site:aviation-safety.net Lion Air Flight 610 Lion Air 2018 || site:reuters.com Lion Air Flight 610 Lion Air 2018",
       "articles": [
         {
-          "title": "How Boeing 737 Max flight computers now handle angle-of-attack failures",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2RERXNNeUttTXVwa3JZQXdURG5IMVlzMVQ4WXB3VTRUbUtCSnVKeExTMGNjclFHSXFUZVFIUnY1YW5GekpqVWh3bDd0NGpnN0UzSHdXdzlCdmp4ZVpZWUI5aFpzY2R6WTJMcGp0U1U5aFo0eWVyTGF2QlM0TVJBZm5KQklxbnIzeU03dTVPZmdkZHlrYnJFUkpKZDNCNVoxZEJjWFpwMmM3Vkw4cFVwdjBkU1RHSEhneTFmRw?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2020-11-18T08:00:00.000Z",
-          "summary": "How Boeing 737 Max flight computers now handle angle-of-attack failures &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 4
-        },
-        {
           "title": "Helicopters, ships scour sea for lost Lion 737 Max 8",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlpZNWVUY0laWE1jV3RUUGNkMzN0Z19ZazJpaVA0TVBnUkFLWUNQTVRrSFJMTUZmTlBqam9NRklKclFwQm1fTnVaVzdCbjJtb0pVZVdDMmo1eUFyQXMtbFhBY3JlZkdnTzM4VUZ2MVhVUlRxd29YZ0szenFJbGN0djhiM1VWMl90cVQ5clcwN3ZLSF9RUGdUZVJjV0RfYk1ENHc?oc=5",
           "source": "FlightGlobal",
@@ -2218,19 +2211,19 @@
           "relevanceScore": 8
         },
         {
-          "title": "Gallery: The Boeing 737 MAX Timeline",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaU1BHdkFhcnhTMEtDNG95VFlrMWl5UWhsUk96Wmg2enlLdTNqT3pKX0lBMG8ydEZybXpmWXJUWG1XaHRVNHRyY0JzWVJpQ1ZEalVrVTdNLTdjR0ZmLXhnRXdxUHFzYTJBT2tXOA?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2021-05-27T07:00:00.000Z",
-          "summary": "Gallery: The Boeing 737 MAX Timeline &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 4
-        },
-        {
           "title": "The Boeing 737 MAX Timeline: From Conceptualization To Service Return",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MUlFTRTlEeGUwQUcya2VqVDBRWngzcDhvYW1kS3JVcnZqbGpKSENLN196aDFUc0JERWxzZ2JiTjAyWTZSY0FRVjAySG9aSzkzaWVPUlNUV0tZM2dKM192cHpxRnVfVW9SSVl0cTlsSnM0VWx1UkdhMnk3U2s?oc=5",
           "source": "Aviation Week",
           "publishedAt": "2021-03-18T10:24:11.000Z",
           "summary": "The Boeing 737 MAX Timeline: From Conceptualization To Service Return &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Gallery: The Boeing 737 MAX Timeline",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaU1BHdkFhcnhTMEtDNG95VFlrMWl5UWhsUk96Wmg2enlLdTNqT3pKX0lBMG8ydEZybXpmWXJUWG1XaHRVNHRyY0JzWVJpQ1ZEalVrVTdNLTdjR0ZmLXhnRXdxUHFzYTJBT2tXOA?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2021-05-27T07:00:00.000Z",
+          "summary": "Gallery: The Boeing 737 MAX Timeline &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 4
         },
         {
@@ -2266,14 +2259,6 @@
           "relevanceScore": 9
         },
         {
-          "title": "Indonesian plane crashes into sea, all 189 on board feared dead",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1BMS1VwSE1NejZzaUxTajRnd1k2Vi1VQ1NjM0I5aXFISnliMnBwSjNmb0ZMVWF0cmJKTmtCTEozVzZXMURzam5hZmpnOVhzMXJXZHVqMVhzTkpLemNvemQyREtUNUVaYTF4dkU5a01pZUktS0U1Ujk0VlgtSmJ3OVZ0bV84cU5FYVpTOXdaUUFPWVY2aU1TclpvZzJKMXo1bWczaTRESTFqbEIxcEFjTDh6YS1MZw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2018-10-28T07:00:00.000Z",
-          "summary": "Indonesian plane crashes into sea, all 189 on board feared dead &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
-        },
-        {
           "title": "Unraveling the Boeing 737 MAX Lion Air crash",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDY3NFV5SEZSc3gxaUVvUWNiNHY2aGhOczNZaUx6MkZFVDJQSHFJcjNpc2k0VlFPRG1ocVBJRGMtcVd5a0VoQ2ZoUVpXeG9hd2FiQ2tXUklsM21yUnpOQ05WaWY5V1BVN1BGcVpNSGFUaTlPRWxzbVBiT1JFUHRSQ0pOM1ZkT2tfWTdLQ0UxZ3J3eEFFVDNKVHZkbWZ2Zw?oc=5",
           "source": "Reuters",
@@ -2288,6 +2273,14 @@
           "publishedAt": "2020-07-07T07:00:00.000Z",
           "summary": "filing &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
+        },
+        {
+          "title": "Indonesia report on 737 MAX crash faults Boeing design, says Lion Air made mistakes",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdGhZcTNjU1dmaDROdkt1NFY2QXlQLVlSMUMzOTVKZW9HVEF0MkEwQThjZmhMZVpSWTFqR0tKbE9GSGNWYndVSjEwel9ldFlKNl8xWktoaHZCX0NJamNOb254Y1dCa0lvR19mYkw5aWctN2lOc1phOG5nNjRsTzRaN04wbEUxRVlzME11ak5HS0I0bkhRdnpmTFRKWncySW1sWnVvc2FtYmtXY0VTZGR6Tlc2dUlDT0Q3MkJRVW1sbVhYVkwxQ0o2ekFrRlU?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2019-10-25T07:00:00.000Z",
+          "summary": "Indonesia report on 737 MAX crash faults Boeing design, says Lion Air made mistakes &nbsp;&nbsp; Reuters",
+          "relevanceScore": 7
         }
       ]
     },
@@ -2311,20 +2304,20 @@
           "relevanceScore": 4
         },
         {
-          "title": "Passenger sues Southwest Airlines over fatal engine explosion",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTBiekE5cEFLUHc0Qng1Z2gtd1lqb3VodmpuWmRXeWRtMzlFUGttbzBVZGQzbFIybzRUZm9xU0hmc3hLOF9xQ2R4dDJQS0V2YnByT2oyS01hZHVTTmM1eWxFeWVUVEVLdlFSZ2RpVFgycmFyQTJia1pNMHY5eGpQTjBtbzlKVWlod2J1VlhGakhfSjhjblc4Vzh1VWZUUFBCWlpYMDU3c1p0c2VvUG9sWjRZX1dfQVZB?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2018-04-27T07:00:00.000Z",
-          "summary": "Passenger sues Southwest Airlines over fatal engine explosion &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
           "title": "Southwest Airlines Confirms Accident Involving Flight 1380",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3d1SURHamRqczBNS1dYVGhKT0hsdWl2VlU3cG9ydUVOT0dsQUh5dTVFM1hUR0hZWVpNQmF4OTlFT0QwNFdIOERRckpMLVhmM1g4RmVQLUppMXNadWxON2ZnNTFyckFQSDBNZ3dBZWtMdGlTUjh6SHVZRTF1dzE1M1NxbkMwaTB3cFpJcjJUUkpkTUNPeTUwSjJsS1lMb2JUWFVtRE1iZEY?oc=5",
           "source": "Reuters",
           "publishedAt": "2018-04-17T07:00:00.000Z",
           "summary": "Southwest Airlines Confirms Accident Involving Flight 1380 &nbsp;&nbsp; Reuters",
           "relevanceScore": 7
+        },
+        {
+          "title": "Passenger sues Southwest Airlines over fatal engine explosion",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTBiekE5cEFLUHc0Qng1Z2gtd1lqb3VodmpuWmRXeWRtMzlFUGttbzBVZGQzbFIybzRUZm9xU0hmc3hLOF9xQ2R4dDJQS0V2YnByT2oyS01hZHVTTmM1eWxFeWVUVEVLdlFSZ2RpVFgycmFyQTJia1pNMHY5eGpQTjBtbzlKVWlod2J1VlhGakhfSjhjblc4Vzh1VWZUUFBCWlpYMDU3c1p0c2VvUG9sWjRZX1dfQVZB?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2018-04-27T07:00:00.000Z",
+          "summary": "Passenger sues Southwest Airlines over fatal engine explosion &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
@@ -2435,6 +2428,14 @@
         {
           "title": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vY1h1WHFiMHZBdkIzdmJNWGdQVnF1N3RTM0NaYWRsVVU4YktnbWZfUDhpVEtfcmwybHRfUFlIeGpMWkpYRV84VzFLR19ON2N2clJYdkVGaw?oc=5",
+          "source": "The Aviation Herald",
+          "publishedAt": "2015-03-24T07:00:00.000Z",
+          "summary": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain &nbsp;&nbsp; The Aviation Herald",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1SS1fUFRpTEVWUF90U01Xc0R2WllKSE4yMHpWTVprb0FibnZqSzdyeTRLUWRiYTdWXzg0c0h4clJ1UWFzWlg3V0Q4VkFweWlnelRqdkhncFRnTXNRV0E?oc=5",
           "source": "The Aviation Herald",
           "publishedAt": "2015-03-24T07:00:00.000Z",
           "summary": "Crash: Germanwings A320 near Barcelonnette on Mar 24th 2015, first officer alone in cockpit, initiated rapid descent, aircraft impacted terrain &nbsp;&nbsp; The Aviation Herald",
@@ -2676,7 +2677,7 @@
       ]
     },
     "DSB-TK1951-2009": {
-      "query": "site:flightglobal.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviationweek.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviationweek.com Turkish Airlines Boeing 737-800 2009 Airlines Flight 1951 || site:aviationweek.com \"Boeing 737-800\" \"year-old\" Amsterdam Schiphol || site:avherald.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviation-safety.net Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:reuters.com Turkish Airlines Flight 1951 Turkish Airlines 2009",
+      "query": "site:flightglobal.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviationweek.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviationweek.com Turkish Airlines Boeing 737-800 2009 Airlines Flight 1951 || site:aviationweek.com \"Boeing 737-800\" \"year-old\" Amsterdam Schiphol || site:avherald.com Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviation-safety.net Turkish Airlines Flight 1951 Turkish Airlines 2009 || site:aviation-safety.net Turkish Airlines Boeing 737-800 2009 Airlines Flight 1951 || site:reuters.com Turkish Airlines Flight 1951 Turkish Airlines 2009",
       "articles": [
         {
           "title": "Schiphol crash pilot’s death draws cockpit door scrutiny",
@@ -2721,32 +2722,8 @@
       ]
     },
     "NTSB-DCA09MA026": {
-      "query": "site:flightglobal.com US Airways Flight 1549 US Airways 2009 || site:flightglobal.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:flightglobal.com \"Airbus A320-214\" \"year-old\" Hudson River || site:aviationweek.com US Airways Flight 1549 US Airways 2009 || site:aviationweek.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:aviationweek.com \"Airbus A320-214\" \"year-old\" Hudson River || site:avherald.com US Airways Flight 1549 US Airways 2009 || site:aviation-safety.net US Airways Flight 1549 US Airways 2009 || site:reuters.com US Airways Flight 1549 US Airways 2009 || site:reuters.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:reuters.com \"Airbus A320-214\" \"year-old\" Hudson River",
+      "query": "site:flightglobal.com US Airways Flight 1549 US Airways 2009 || site:flightglobal.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:flightglobal.com \"Airbus A320-214\" \"year-old\" Hudson River || site:aviationweek.com US Airways Flight 1549 US Airways 2009 || site:aviationweek.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:aviationweek.com \"Airbus A320-214\" \"year-old\" Hudson River || site:avherald.com US Airways Flight 1549 US Airways 2009 || site:avherald.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:avherald.com \"Airbus A320-214\" \"year-old\" Hudson River || site:aviation-safety.net US Airways Flight 1549 US Airways 2009 || site:aviation-safety.net US Airways Airbus A320-214 2009 Airways Flight 1549 || site:reuters.com US Airways Flight 1549 US Airways 2009 || site:reuters.com US Airways Airbus A320-214 2009 Airways Flight 1549 || site:reuters.com \"Airbus A320-214\" \"year-old\" Hudson River",
       "articles": [
-        {
-          "title": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1VzFLUGl0VWg3NjVUeU9VMUVSdDA0QU92MUpoUTJjYVVBU2RxeHhrMGUtQWx4NnJtbFJudVJuc3NoYVVibS1acWQ4anFFT0hpeWRyTVk3anVOT2oyT3dN?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-06-10T07:00:00.000Z",
-          "summary": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 8
-        },
-        {
-          "title": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BRWU3VzRMQk9GTDZmN3RKejhERGpFWGhuLV9NSUkybHNBa2FjcjFPX1dULWdWekVSU1ZNQ3hzdlZlZXBCUE5ycVhONTZ4VUNXSU9OYndrZw?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-01-18T08:00:00.000Z",
-          "summary": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 10
-        },
-        {
-          "title": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PLTJEenJBNncwMnpaNjVMQ051cy0tXzE0WlNMRFg0NXlHQk81NkNnay0tMWFkZ3JvWXE4R0lVb0FkN0R2RGJhU1pnNXdxTWFFM2VPM1MzeFU?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-01-15T08:00:00.000Z",
-          "summary": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 10
-        },
         {
           "title": "Accident Airbus A320-214 N106US, Thursday 15 January 2009",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RckI1NFhqYUFYTl9QVXJfbmNKWU83endiZzhZZnduOE1LN0xobEpNY0YtWV9PMHhJd2g4Zkl3dnR1d1preTZJd0lqRkl3QUZfa3c?oc=5",
