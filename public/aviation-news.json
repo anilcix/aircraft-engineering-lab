@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-15T12:00:05.673Z",
+  "updatedAt": "2026-12-16T05:56:59.933Z",
   "items": [
+    {
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "source": "NASA Aeronautics",
+      "category": "Structures",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-15T14:49:30.000Z"
+    },
     {
       "title": "Business & General Aviation",
       "source": "FlightGlobal",
@@ -180,6 +189,15 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-12-03T23:22:57.000Z"
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "source": "NASA Aeronautics",
+      "category": "Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
     },
     {
       "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
@@ -522,24 +540,6 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-10-16T16:57:56.000Z"
-    },
-    {
-      "title": "NASA Awards Enable Research, Technology to Build Future Workforce",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://www.nasa.gov/learning-resources/nasa-awards-enable-research-technology-to-build-future-workforce/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-10-15T15:57:47.000Z"
-    },
-    {
-      "title": "An Impact Structure With Legs",
-      "source": "NASA Aeronautics",
-      "category": "Structures",
-      "url": "https://science.nasa.gov/earth/earth-observatory/an-impact-structure-with-legs/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-10-13T04:01:00.000Z"
     }
   ]
 }
