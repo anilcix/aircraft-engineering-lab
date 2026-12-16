@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:45:50.128831Z",
+  "updatedAt": "2026-12-16T14:49:08.533476Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1652,7 +1652,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "3rd Regional Coast Guard Headquarters",
+      "operator": "Japan Airlines",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -35464,7 +35464,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Addis Ababa Bole International Airport",
+      "location": "Addis Ababa",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -42472,7 +42472,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "World Airways",
-      "location": "Naval Air Station Agana",
+      "location": "Mariana Islands",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830",
       "probableCause": ""
@@ -49132,7 +49132,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Lufthansa",
-      "location": "flag of Nazi Germany, Germany",
+      "location": "Egglkofen, Germany",
       "fatalities": 21,
       "probableCause": ""
     },
