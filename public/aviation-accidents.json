@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:49:08.533476Z",
+  "updatedAt": "2026-12-17T10:28:54.805403Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1652,7 +1652,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -4058,7 +4058,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35464,7 +35464,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Addis Ababa",
+      "location": "Ethiopian Empire",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -42472,7 +42472,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "World Airways",
-      "location": "Mariana Islands",
+      "location": "Naval Air Station Agana",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830",
       "probableCause": ""
@@ -49132,7 +49132,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Lufthansa",
-      "location": "Egglkofen, Germany",
+      "location": "flag of Nazi Germany, Germany",
       "fatalities": 21,
       "probableCause": ""
     },
