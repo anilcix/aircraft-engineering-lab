@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T17:14:31.541Z",
+  "updatedAt": "2026-12-17T00:04:51.247Z",
   "items": [
+    {
+      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-16T19:15:55.000Z"
+    },
     {
       "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
       "source": "NASA Aeronautics",
@@ -531,15 +540,6 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-10-28T18:00:28.000Z"
-    },
-    {
-      "title": "Diving into Maintenance with NASA’s X-59 October 16, 2026 Blog",
-      "source": "NASA Aeronautics",
-      "category": "MRO",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/10/16/diving-into-maintenance-with-nasas-x-59/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-10-16T16:57:56.000Z"
     }
   ]
 }
