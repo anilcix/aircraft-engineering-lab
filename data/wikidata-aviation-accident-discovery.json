@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:28:54.257138Z",
+  "updatedAt": "2026-12-18T10:01:56.026642Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -1029,7 +1029,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q128134966",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 2
     },
     {
@@ -3356,7 +3356,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Khmeimim",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -3731,7 +3731,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "CHC Helicopter",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "latitude": 54.0669,
       "longitude": -10.3202,
       "coordinateSource": "Wikidata event coordinate",
@@ -7750,7 +7750,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Flightline",
-      "location": "Cork Airport, Ireland",
+      "location": "Cork Airport, Republic of Ireland",
       "latitude": 51.84138889,
       "longitude": -8.49111111,
       "coordinateSource": "Wikidata event coordinate",
@@ -35368,7 +35368,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aer Lingus",
-      "location": "St George's Channel, Ireland",
+      "location": "St George's Channel, Republic of Ireland",
       "fatalities": 61,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aer_Lingus_Flight_712"
     },
@@ -38900,7 +38900,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q15407469",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "River Shannon, Ireland",
+      "location": "River Shannon, Republic of Ireland",
       "fatalities": 83,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1961_President_Airlines_Douglas_DC-6_crash"
     },
@@ -44479,7 +44479,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pan Am",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 30,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_1-10"
     },
@@ -45005,7 +45005,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Trans World Airlines",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 9,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/TWA_Flight_6963"
     },
