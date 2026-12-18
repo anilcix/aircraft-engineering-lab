@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T09:36:48.827Z",
+  "updatedAt": "2026-12-18T17:43:04.216Z",
   "items": [
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "source": "NASA Aeronautics",
+      "category": "New Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-18T15:42:24.000Z"
+    },
     {
       "title": "US military aircraft mission capable rates slid over last decade",
       "source": "FlightGlobal",
@@ -531,15 +540,6 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-12T09:44:35.000Z"
-    },
-    {
-      "title": "Rolls-Royce extends Trent engine backlog with latest order flurry",
-      "source": "FlightGlobal",
-      "category": "Propulsion",
-      "url": "https://www.flightglobal.com/aerospace/2026/11/rolls-royce-extends-trent-engine-backlog-with-latest-order-flurry/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-12T09:11:11.000Z"
     }
   ]
 }
