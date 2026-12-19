@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:01:56.026642Z",
+  "updatedAt": "2026-12-19T09:36:42.828708Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -746,7 +746,7 @@
       "verificationStatus": "secondary structured discovery",
       "aircraft": "Korea Aerospace Industries FA-50 Fighting Eagle",
       "family": "Korea Aerospace Industries FA-50 Fighting Eagle",
-      "location": "Kalatungan Mountain Range, Philippines",
+      "location": "Talakag, Philippines",
       "latitude": 8.0,
       "longitude": 124.6,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -3356,7 +3356,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Russian Air Force",
-      "location": "Khmeimim",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -28102,7 +28102,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
+      "location": "Korpijärvi, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -36395,7 +36395,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Bolshaya Vyatkina"
+      "location": "Pechora Airport"
     },
     {
       "id": "WIKIDATA-Q4729189",
@@ -44737,7 +44737,7 @@
       "operator": "Q4971082",
       "aircraft": "Avro Lancastrian",
       "family": "Avro Lancastrian",
-      "location": "Tupungato Volcano, Argentina",
+      "location": "Tupungato, Argentina",
       "fatalities": 11,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident"
     },
