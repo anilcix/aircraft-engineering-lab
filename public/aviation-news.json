@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T12:16:33.346Z",
+  "updatedAt": "2026-12-20T17:24:17.699Z",
   "items": [
     {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-18T15:42:24.000Z"
+      "title": "Business & General Aviation",
+      "source": "FlightGlobal",
+      "category": "Industry",
+      "url": "https://www.flightglobal.com/category/business-general-aviation/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-18T15:58:44.000Z"
     },
     {
       "title": "US military aircraft mission capable rates slid over last decade",
@@ -29,15 +29,6 @@
       "publishedAt": "2026-12-16T23:30:17.000Z"
     },
     {
-      "title": "Business & General Aviation",
-      "source": "FlightGlobal",
-      "category": "Industry",
-      "url": "https://www.flightglobal.com/category/business-general-aviation/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-16T21:48:55.000Z"
-    },
-    {
       "title": "DEVELOPMENT Horizon holds to 2027 first flight target for Cavorite X7 Initial parts for hybrid-electric prototype are being built ahead of final assembly next year. 16 December 2026",
       "source": "FlightGlobal",
       "category": "Propulsion",
@@ -45,6 +36,15 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-12-16T21:48:55.000Z"
+    },
+    {
+      "title": "Florida Learjet crash: Cockpit recorder undergoes repair as inquiry details recovered parts",
+      "source": "FlightGlobal",
+      "category": "MRO",
+      "url": "https://www.flightglobal.com/ops-safety/2026/12/florida-learjet-crash-cockpit-recorder-undergoes-repair-as-inquiry-details-recovered-parts/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-16T21:17:39.000Z"
     },
     {
       "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
@@ -245,24 +245,6 @@
       "publishedAt": "2026-12-04T11:01:01.000Z"
     },
     {
-      "title": "Blog 3 Min Read NASA X-59 Explainer: Science Behind X-59’s Quiet Supersonic Shape",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-03T23:22:57.000Z"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "source": "NASA Aeronautics",
-      "category": "Propulsion",
-      "url": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
       "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
       "source": "NASA Aeronautics",
       "category": "Propulsion",
@@ -407,15 +389,6 @@
       "publishedAt": "2026-11-24T07:49:14.000Z"
     },
     {
-      "title": "NASA Officially Takes Ownership of X-59 Supersonic Aircraft November 23, 2026 Blog",
-      "source": "NASA Aeronautics",
-      "category": "New Concepts",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-23T21:05:34.000Z"
-    },
-    {
       "title": "Amendment 83: New Opportunity: B.9 Heliophysics Flight Opportunities in Research and Technology",
       "source": "NASA Aeronautics",
       "category": "Industry",
@@ -540,6 +513,30 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-12T09:44:35.000Z"
+    },
+    {
+      "title": "Technology Transfer & Spinoffs",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/space-technology-mission-directorate/technology-transfer-spinoffs/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
+    },
+    {
+      "title": "Lunar Surface Technology",
+      "source": "NASA Aeronautics",
+      "category": "Industry",
+      "url": "https://www.nasa.gov/lunar-surface-technology/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
+    },
+    {
+      "title": "Manufacturing and Materials",
+      "source": "NASA Aeronautics",
+      "category": "Materials",
+      "url": "https://www.nasa.gov/manufacturing-and-materials/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık malzemeleri ve malzeme teknolojileri alanındaki yeni bir güncellemeyi ele alıyor."
     }
   ]
 }
