@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:24:17.699Z",
+  "updatedAt": "2026-12-20T21:37:17.519Z",
   "items": [
     {
       "title": "Business & General Aviation",
@@ -11,6 +11,15 @@
       "publishedAt": "2026-12-18T15:58:44.000Z"
     },
     {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "source": "NASA Aeronautics",
+      "category": "New Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-18T15:42:24.000Z"
+    },
+    {
       "title": "US military aircraft mission capable rates slid over last decade",
       "source": "FlightGlobal",
       "category": "Industry",
@@ -18,6 +27,15 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-12-18T07:26:49.000Z"
+    },
+    {
+      "title": "US Congress passes sweeping aviation safety bill requiring ADS-B In on most aircraft",
+      "source": "FlightGlobal",
+      "category": "Sustainability",
+      "url": "https://www.flightglobal.com/ops-safety/2026/12/us-congress-passes-sweeping-aviation-safety-bill-requiring-ads-b-in-on-most-aircraft/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, sürdürülebilir havacılık ve emisyon azaltımı alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-17T20:32:07.000Z"
     },
     {
       "title": "SAFETY TSB warns certification gaps missed A220 dual-engine shutdown flaw Both PW1500Gs on an Air Baltic A220 shut down unexpectedly on landing in Copenhagen in 2021. 16 December 2026",
@@ -245,6 +263,24 @@
       "publishedAt": "2026-12-04T11:01:01.000Z"
     },
     {
+      "title": "Blog 3 Min Read NASA X-59 Explainer: Science Behind X-59’s Quiet Supersonic Shape",
+      "source": "NASA Aeronautics",
+      "category": "New Concepts",
+      "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-03T23:22:57.000Z"
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "source": "NASA Aeronautics",
+      "category": "Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
+    },
+    {
       "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
       "source": "NASA Aeronautics",
       "category": "Propulsion",
@@ -389,6 +425,15 @@
       "publishedAt": "2026-11-24T07:49:14.000Z"
     },
     {
+      "title": "NASA Officially Takes Ownership of X-59 Supersonic Aircraft November 23, 2026 Blog",
+      "source": "NASA Aeronautics",
+      "category": "New Concepts",
+      "url": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
+      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
+      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, yeni nesil havacılık konseptleri ve teknoloji geliştirme alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-11-23T21:05:34.000Z"
+    },
+    {
       "title": "Amendment 83: New Opportunity: B.9 Heliophysics Flight Opportunities in Research and Technology",
       "source": "NASA Aeronautics",
       "category": "Industry",
@@ -495,48 +540,6 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-13T15:23:31.000Z"
-    },
-    {
-      "title": "Space ANA parent invests in Japanese space construction firm Technology will help create structures in space uninhibited by the constraints of rocket fairings. 13 November 2026",
-      "source": "FlightGlobal",
-      "category": "Structures",
-      "url": "https://www.flightglobal.com/archive/2026/11/ana-parent-invests-in-japanese-space-construction-firm/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, uçak yapıları, yük taşıyan bileşenler ve yapısal teknoloji alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-13T04:33:16.000Z"
-    },
-    {
-      "title": "Aerospace Oman Air establishes Muscat maintenance venture with Garuda MRO division New operation in the sultanate will offer services from early 2027. 12 November 2026",
-      "source": "FlightGlobal",
-      "category": "MRO",
-      "url": "https://www.flightglobal.com/aerospace/2026/11/oman-air-establishes-muscat-maintenance-venture-with-garuda-mro-division/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-12T09:44:35.000Z"
-    },
-    {
-      "title": "Technology Transfer & Spinoffs",
-      "source": "NASA Aeronautics",
-      "category": "Industry",
-      "url": "https://www.nasa.gov/space-technology-mission-directorate/technology-transfer-spinoffs/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
-    },
-    {
-      "title": "Lunar Surface Technology",
-      "source": "NASA Aeronautics",
-      "category": "Industry",
-      "url": "https://www.nasa.gov/lunar-surface-technology/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor."
-    },
-    {
-      "title": "Manufacturing and Materials",
-      "source": "NASA Aeronautics",
-      "category": "Materials",
-      "url": "https://www.nasa.gov/manufacturing-and-materials/",
-      "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
-      "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık malzemeleri ve malzeme teknolojileri alanındaki yeni bir güncellemeyi ele alıyor."
     }
   ]
 }
