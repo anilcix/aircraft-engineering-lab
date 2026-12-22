@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:26:14.960Z",
+  "updatedAt": "2026-12-22T12:10:48.179Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -62,7 +62,7 @@
       ]
     },
     "WIKIDATA-Q141649162": {
-      "query": "site:flightglobal.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com Nigerian Air Force 2026 ATR 42 crash || site:aviationweek.com \"ATR 42\" \"year-old\" Ondo State || site:avherald.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:avherald.com Nigerian Air Force 2026 ATR 42 crash || site:avherald.com \"ATR 42\" \"year-old\" Ondo State || site:aviation-safety.net 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviation-safety.net Nigerian Air Force 2026 ATR 42 crash || site:reuters.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026",
+      "query": "site:flightglobal.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:aviationweek.com Nigerian Air Force 2026 ATR 42 crash || site:aviationweek.com \"ATR 42\" \"year-old\" Ondo State || site:avherald.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:avherald.com Nigerian Air Force 2026 ATR 42 crash || site:avherald.com \"ATR 42\" \"year-old\" Ondo State || site:aviation-safety.net 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026 || site:reuters.com 2026 Nigerian Air Force ATR 42 crash Nigerian Air Force 2026",
       "articles": [
         {
           "title": "Nigerian air force investigates fatal loss of ATR 42MP Surveyor",
@@ -115,7 +115,7 @@
       "articles": []
     },
     "WIKIDATA-Q141334374": {
-      "query": "site:flightglobal.com 21 Air Flight 7598 21 Air 2026 || site:aviationweek.com 21 Air Flight 7598 21 Air 2026 || site:avherald.com 21 Air Flight 7598 21 Air 2026 || site:aviation-safety.net 21 Air Flight 7598 21 Air 2026 || site:aviation-safety.net 21 Air 2026 Air Flight 7598 || site:reuters.com 21 Air Flight 7598 21 Air 2026 || site:reuters.com 21 Air 2026 Air Flight 7598",
+      "query": "site:flightglobal.com 21 Air Flight 7598 21 Air 2026 || site:aviationweek.com 21 Air Flight 7598 21 Air 2026 || site:avherald.com 21 Air Flight 7598 21 Air 2026 || site:aviation-safety.net 21 Air Flight 7598 21 Air 2026 || site:aviation-safety.net 21 Air 2026 Air Flight 7598 || site:reuters.com 21 Air Flight 7598 21 Air 2026",
       "articles": [
         {
           "title": "Amazon Prime Air 767 freighter overruns at Miami",
@@ -158,19 +158,19 @@
           "relevanceScore": 6
         },
         {
-          "title": "Amazon pauses operations with 21 Air after Miami cargo plane crash",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnJsa05Bbzd5N2N0ZGpYZjRYWkVWSDV2SGRMUjQtXzdmYUh2cWV5cDk1c3VsM1N0QlpJcHRuX0pNVHozUGNGSzRmNzFCWUV4Z3BVS0JNeWs2NzhzZkd2Z1RMUUgtTEZlcFY2QlY0TGt0bWd6R2lHaURGMU9ScHRBQVZHcTNySWRWQnZFV0VtVWRJZlVndzdkMjcyLWpGTFpkVWxXV0d4WDF2cXNTYVY5a080alB5ZUNxUjl0TEN6WQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-09-13T07:00:00.000Z",
-          "summary": "Amazon pauses operations with 21 Air after Miami cargo plane crash &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
           "title": "At least five killed in Amazon Prime Air cargo plane crash in Miami",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUxSZmhjRHBaRS1KVTJfWmUyVXFzOGs3NENFMU4wZFprQWVkX19CMGxSWlh0cW1GZzhYMWpIaWFjVWpSTUl3alNMY0lHVmlQOXlHRGZmNVJ0NElhN2UyOUN1MnozaFp0amh0YzV3VnhDX1VENFdjMk1aNU1IXzM4dWJjaXBRSzIxd3ZhOEtPRlppR3VMR01YRm1ZMlE3aWpIN0xURFhLSVpqLUFfWi1SaWdiTzZ1YnRqZGtGOQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2026-09-07T07:00:00.000Z",
           "summary": "At least five killed in Amazon Prime Air cargo plane crash in Miami &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        },
+        {
+          "title": "Amazon pauses operations with 21 Air after Miami cargo plane crash",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnJsa05Bbzd5N2N0ZGpYZjRYWkVWSDV2SGRMUjQtXzdmYUh2cWV5cDk1c3VsM1N0QlpJcHRuX0pNVHozUGNGSzRmNzFCWUV4Z3BVS0JNeWs2NzhzZkd2Z1RMUUgtTEZlcFY2QlY0TGt0bWd6R2lHaURGMU9ScHRBQVZHcTNySWRWQnZFV0VtVWRJZlVndzdkMjcyLWpGTFpkVWxXV0d4WDF2cXNTYVY5a080alB5ZUNxUjl0TEN6WQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-09-13T07:00:00.000Z",
+          "summary": "Amazon pauses operations with 21 Air after Miami cargo plane crash &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
         }
       ]
@@ -201,7 +201,7 @@
       ]
     },
     "WIKIDATA-Q140812043": {
-      "query": "site:flightglobal.com 2026 Aerodiana Cessna 208 crash 2026 || site:flightglobal.com 2026 Cessna 208 crash || site:aviationweek.com 2026 Aerodiana Cessna 208 crash 2026 || site:aviationweek.com 2026 Cessna 208 crash || site:avherald.com 2026 Aerodiana Cessna 208 crash 2026 || site:avherald.com 2026 Cessna 208 crash || site:aviation-safety.net 2026 Aerodiana Cessna 208 crash 2026 || site:aviation-safety.net 2026 Cessna 208 crash || site:reuters.com 2026 Aerodiana Cessna 208 crash 2026 || site:reuters.com 2026 Cessna 208 crash",
+      "query": "site:flightglobal.com 2026 Aerodiana Cessna 208 crash 2026 || site:flightglobal.com 2026 Cessna 208 crash || site:aviationweek.com 2026 Aerodiana Cessna 208 crash 2026 || site:aviationweek.com 2026 Cessna 208 crash || site:avherald.com 2026 Aerodiana Cessna 208 crash 2026 || site:avherald.com 2026 Cessna 208 crash || site:aviation-safety.net 2026 Aerodiana Cessna 208 crash 2026 || site:aviation-safety.net 2026 Cessna 208 crash || site:reuters.com 2026 Aerodiana Cessna 208 crash 2026",
       "articles": [
         {
           "title": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026",
@@ -420,6 +420,14 @@
           "publishedAt": "2025-11-11T08:00:00.000Z",
           "summary": "Turkish air force C-130 breaks apart mid-flight over Caucasus &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 5
+        },
+        {
+          "title": "United States Air Force",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fVXlibU5nR09ZMnhHRXAzSlpObzdzZXpkYzA5bWRqMjZXaF95SVlKaXJzdS1mMXpOU3lZWEVxT2FVakthSWtHajVmejlBYVlWTnowNjdxTy1NQnlTUlZUZ2V5c2FCOGZybm4yMGdxUQ?oc=5",
+          "source": "FlightGlobal",
+          "publishedAt": "2026-03-26T23:49:58.000Z",
+          "summary": "United States Air Force &nbsp;&nbsp; FlightGlobal",
+          "relevanceScore": 4
         },
         {
           "title": "US Air Force E-3G AWACS destroyed on ground during Iranian strike in Saudi Arabia",
@@ -668,20 +676,20 @@
           "relevanceScore": 8
         },
         {
-          "title": "Students protest in Bangladesh after air force jet crash kills 31, mostly children",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0t2NDQ1VWJvMF9VTHVSbUhZLXRaUzZuV28tS1ZRVm4wYW5QTVFhNEpVTHROUnl3SWQxMGZYWEtfNEo4djJWYjN3YXVtb0ljUlJVb1hWZzNTR0pMaV95dFNoWUE5OXFMRXRWSHpJV01oa29jVS1VSDA0d3FLNENfX1BtZUNvblVzdFVzQmk3U0VxbnVtS2JOLS1vb0xNX2pKNzZaN25xWVlQaVNLRHNHemc5RjBYMHFZZk9STlozM3J3aG9fVHdrN29LZ2pKRmt6Sk1XSGZGS1A?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-07-22T07:00:00.000Z",
-          "summary": "Students protest in Bangladesh after air force jet crash kills 31, mostly children &nbsp;&nbsp; Reuters",
-          "relevanceScore": 8
-        },
-        {
           "title": "What is the Chinese-made F-7 jet that crashed into Bangladesh school?",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc2ZSY0lLUDlPTlN2V1dFanpwVlF6WXdSdUFucW5MMlhyNHl3RVlvbkFvbGZ3SWVQcmhxMnE2THA3U3pFYUE3ZE9rS0RtaTVnaGxfUGxWS2J5TExyUlFLRmlDRmhiNV93aDdJOUlDOWhxdU5RLW1hbVNIVWplbF9LV3o0RWoyWmprOG9YU09ycUVPdUE2WWNxMDhlcF9VTEFMM2JqVk1vOG1PczZEN19TamRB?oc=5",
           "source": "Reuters",
           "publishedAt": "2025-07-22T07:00:00.000Z",
           "summary": "What is the Chinese-made F-7 jet that crashed into Bangladesh school? &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
+        },
+        {
+          "title": "How did a Bangladesh air force fighter jet crash into a school campus?",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVjZVcmhFYXNEalpuM1JYckFTWmVoQjJrZEdvTUpOZXNYclE5Zm11RE1sZ3FnTzVqUnVpR0Q2bXZCME9HUTBYRUdodFZDVkRLRUw4OVBPS1NIWUFNVk5RNGstby15bS12RzdXYWRseGlvRE9YQ2NhVlJkWHJ5VTQ1aDNxcWNtZ3JRcDRhMGVwWnVVbTcyQURMd1hUakF2QzR0RnFhbmJHNDdzTTV6dHM3TzB0U2lmNGJrNWJXNHBPbFhscFhyckU0?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-07-22T07:00:00.000Z",
+          "summary": "How did a Bangladesh air force fighter jet crash into a school campus? &nbsp;&nbsp; Reuters",
+          "relevanceScore": 11
         }
       ]
     },
@@ -814,6 +822,14 @@
           "relevanceScore": 6
         },
         {
+          "title": "'No manipulation' in Air India crash probe, minister says, after complaint from pilot's father",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGhUdzVjVEloNFUxNXRLcjBNT2hxVnJVT2ZUNWxHdkd1SjVYY3ZuNHpUZTJQOHB4UHV4WGFGaGg4bEdSQmRCWGpFTmRxRWNIM09mYmJUUHJTT1FMX3FsbnZBNE41M0NmR2pjS2FDc2dEbjVUWEt2SVVsZ3FOZzNqYmtfNFpvdVV6VEw2WHFkTWJsQVF6MFZYUC1ZSmtKQXBfcXV5aGNfcDAwaUhOaWxLUE9wUGdaTkEwNG9lOU1tcw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-10-07T07:00:00.000Z",
+          "summary": "'No manipulation' in Air India crash probe, minister says, after complaint from pilot's father &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        },
+        {
           "title": "Air India crash: Grieving father of captain says investigators insinuated son cut fuel",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzFPdVlCWjFlRjhZaDNnbVZaUGUtVkdZTS0zNmZMWDg1UzZRWm1sTXBRYVRtMHdPMFpLWGdTalFhQTNkV2pFTkZ3REU3RjVfTEV5S0FFQ0t3Ukp1R0pVR3d6emlXMHN4WWQ2d3pqVWMwNklrUHU4VENuTW5IaS1EUW1YdDgyX3FldEVZQ29UWmJPSmY0b295UkpJM2I5VkxIeEJDV2g5aDF1ZFJ0WTgwX3lhcDhPTHZUMWxzbmZTalhHNUU?oc=5",
           "source": "Reuters",
@@ -827,14 +843,6 @@
           "source": "Reuters",
           "publishedAt": "2025-09-17T07:00:00.000Z",
           "summary": "Boeing, Honeywell sued by Air India crash victim families &nbsp;&nbsp; Reuters",
-          "relevanceScore": 6
-        },
-        {
-          "title": "Air India crash rekindles debate over cockpit video recorders",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkVXMG9nNnE2ZG8tVk1UVENiV28tUEJsdTQxMTUxeF9WcGdnR0ZWNWxmR29VTU1RYmhQYWlYSjlMTEZNMFpRSm04NEZLLUVPRmVvNEhlX0VmbDd0YV9oN3M0elRKZTdQbHZXaWlPOWJwbGdiWmg5YV85QXIwcFZZeE5LLWEwWkU5QmJCUDRiQ0UwSnhLTjFnYzR4Tnp3UmhNSXkzbFhzMFQ5QXlyWkF6V1o4aEZhNkJOQXViRG1BQXdRQQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-07-15T07:00:00.000Z",
-          "summary": "Air India crash rekindles debate over cockpit video recorders &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
         }
       ]
@@ -941,22 +949,6 @@
           "publishedAt": "2025-07-22T07:00:00.000Z",
           "summary": "How did a Bangladesh air force fighter jet crash into a school campus? &nbsp;&nbsp; Reuters",
           "relevanceScore": 4
-        },
-        {
-          "title": "Russia offers India its most advanced Su-57 stealth fighter jet",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONXM0TUNNRWFkZ3otRTJieGFpeW1XTFR0R0o2YWdEc0M2NjFjNFhQc3B4SjZFVHVObmhPRXlGbmFxbVBnMFRNREhubnRZZjBEUGU4MW51RkxHUW5fSUM4dHNHeFUwQ0YtVmhWYlk2ZzdnSnpuQ1NUdjF4dVBTUDRqTjFFaGJSaUxhVDRPRTlxY00wbU5rTXJXeXlTODREdk4xcTFiUkw2dkVZU1ZEOERPaG5SdjNWd0xfbHl3RWp5UUoyTTNi?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-02-11T08:00:00.000Z",
-          "summary": "Russia offers India its most advanced Su-57 stealth fighter jet &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
-        },
-        {
-          "title": "Trump picks Boeing over Lockheed for fighter jet contract",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeU42azFvSFFtamwzRFBvOWhQSlFiWGc2Z1gyNGFDRFp5X2czLWdtZURPU2RZRExKdEx2SmNLd25YeFNLUDE3aTB4djRCQ0QzWTlwd2ZVZDV5X243VFlJSEJQeGs0NGRPWDg0MDJLeU5SWUNRTEtKd21mLTV5MkttTHhVQ2UwS3B0ZExmYVl0TjNuOFBVVUlzVnhrYUJ0ZDExOFd2S1ZEY05OVmo3dHFGLWNFR0ltWEtXUTZCX19ZUjJidnJqYlZBZGtqSkk3SVJTY3c?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-03-21T07:00:00.000Z",
-          "summary": "Trump picks Boeing over Lockheed for fighter jet contract &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
         }
       ]
     },
@@ -967,14 +959,6 @@
     "WIKIDATA-Q132197398": {
       "query": "site:flightglobal.com 2025 Scottsdale Airport plane crash 2025 || site:flightglobal.com 2025 Airport plane crash || site:aviationweek.com 2025 Scottsdale Airport plane crash 2025 || site:aviationweek.com 2025 Airport plane crash || site:avherald.com 2025 Scottsdale Airport plane crash 2025 || site:avherald.com 2025 Airport plane crash || site:aviation-safety.net 2025 Scottsdale Airport plane crash 2025 || site:aviation-safety.net 2025 Airport plane crash || site:reuters.com 2025 Scottsdale Airport plane crash 2025",
       "articles": [
-        {
-          "title": "United A319 suffers ‘engine issue’ during take-off at Houston",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcy0tTkdIYWZEWm1UcXd2bmRrZ2hpdFpqLXB1aWRMWTJyNU9LZVl0OUsxclRsVVhkeEFWV1RrNTBLLXFSeE9NOFpLOVVtcEZJZjk2ZFB2aEVaeFZsYlN0Q3U4ZWkwRk5SdF9ia3doUHBhNHpwWV9WUEZPN0xES21na2p0ZEMyM1Z3UUpQME90d2xaYmhZcVBZdWtoRHhVeXQ1am1rZnJVRFhSREhV?oc=5",
-          "source": "FlightGlobal",
-          "publishedAt": "2025-02-03T08:00:00.000Z",
-          "summary": "United A319 suffers ‘engine issue’ during take-off at Houston &nbsp;&nbsp; FlightGlobal",
-          "relevanceScore": 5
-        },
         {
           "title": "American Airlines Flight, U.S. Army Helo Collide Near Washington, D.C., Airport",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0NrZUFlYmJxVlVlZ3liOVBzZVBUUHJEalhkVVdhQi1wQXJ2RnE5Unh1bXJCM2hHY1p3WUtueFlBQ0NPUjFKTFVfdHVGYnFFQ1h5eHNFR0tXY0R1eXZHeDNfVkMyVHl6aVQxVExudThteTFhS0Q3ZFgzbVJYeGRyZFk2MlVHQS1IRlRSdnpIMTJRa2xNaDJENHFpSk03V015S1hUcWhPX09PZ29HTndiUV82eVh6MTBCSWZjUlpDMA?oc=5",
@@ -1147,28 +1131,28 @@
           "relevanceScore": 4
         },
         {
+          "title": "South Korea air crash: Inside the final minutes of Jeju Air flight",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSmcyV2E5T1FuZDFYRS14U0dzOWE5c2VJY0YwUGVhY3RwVnBKX1gtWkRqVlpIUEFDNWRRQTZndDR1MUhVTHlqUkh1OGFBc3hQbHJ5cjExYWhxdUotcnhwN2hsNzd0WWlTcDA3b1dOSHBWdGdMc0tvSGRXbWplcFhzM09zeVlhV0tuQUdfeHZuZWJ2Ui10UTRUY254Z1A5V3A5NEVKVEVxQUZRV2FMcEk2NWVxQmhWTTMyeXpoeXEzeU13elJ2YjVlZ0taaXNrbHYt?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2025-07-27T07:00:00.000Z",
+          "summary": "South Korea air crash: Inside the final minutes of Jeju Air flight &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
+        },
+        {
+          "title": "Fiery plane crash kills 179 in worst airline disaster in South Korea",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT196QzZXbWpXZnRMcEZhYllVT3hZM0NQQ3pxQXBvaEJxQnBLQnliQnIyY3RrS2xJMnZGSUd5OGV2TmRheVA0MFUybnpBZWtKajlBQnFvb3NudjBVZ0RaNG1CZms3aFQyWUxaZ21YR0tIRlpwNHh1SHRTU3h3NUEzeGRRQkhQTmlEd1lXa2dKN3NHbld3MXJEYkxGSmp4MHhtd0pCTVJEWGVGZjNKbjRxUFdEcFFuYWh5VTJ6RDFn?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-12-29T08:00:00.000Z",
+          "summary": "Fiery plane crash kills 179 in worst airline disaster in South Korea &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
+        },
+        {
           "title": "Video shows deadly Jeju Air flight crash in South Korea",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtM1JDb2F5ZFZkcVlfUlpYbm5kcHdLeHIzRkxHaE9yUDJ6cGVZMFZoWGFTZUFlS0tYc05DQ2hwX3hjc1JkSlNMUUpIcnFIcHVJNzdrMV9taTYxUFN6cms1N1dadlZyT3M?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-12-29T08:00:00.000Z",
           "summary": "Video shows deadly Jeju Air flight crash in South Korea &nbsp;&nbsp; Reuters",
           "relevanceScore": 10
-        },
-        {
-          "title": "Jeju Air crash deadliest on South Korean soil",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVc5eVR4dUxJZnlvUEJlRVg5cTNhb0NBQ2dFQTVMc1VfNTBaRWhuSzNSY2NOLW1YMlcwUGZGQ0NCTkpzWXN0ai0wOFVxdm4teGZGRlFPY1M3SHVIY0o1WGN0Q29PZlh5WFBnQmpSUHlEUEFvLUdSZGxmMkNhUUYxXzhjbEJRdUpsMFFhVFBkR25rVFpZTEw5T1JGRGtPZw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-12-29T08:00:00.000Z",
-          "summary": "Jeju Air crash deadliest on South Korean soil &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
-          "title": "Families demand answers a year after South Korea's Jeju Air crash",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGk0d1NpNDhWeDFaMUFDbDQ5bnlIREExdXhWT0tVdmNRUFh5Q2p0RXZxd2JvaTRwUHRCUGZDcEYtSEljVUZQLWY4eTRaZUowUWhPMlFzTkJ6MlJPOUd4WnRJeGNMXzN5SWNOX0daSjdrNHc3NU84bjNZYTFaR2h4ekVnc2tMMkdLSXpLQWI4T19GSmRGR29uRkJjd0hjXzIxTDJVQ19uZ1JrNXB0OV9LQURETllmc0hK?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2025-12-29T08:00:00.000Z",
-          "summary": "Families demand answers a year after South Korea's Jeju Air crash &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
         }
       ]
     },
@@ -1214,19 +1198,6 @@
           "publishedAt": "2024-12-26T08:00:00.000Z",
           "summary": "NATO calls for full investigation of Azerbaijan Airlines crash &nbsp;&nbsp; Reuters",
           "relevanceScore": 6
-        }
-      ]
-    },
-    "WIKIDATA-Q131539636": {
-      "query": "site:flightglobal.com 2024 Gramado Piper PA-42 crash 2024 || site:flightglobal.com 2024 Piper PA-42 crash || site:aviationweek.com 2024 Gramado Piper PA-42 crash 2024 || site:aviationweek.com 2024 Piper PA-42 crash || site:avherald.com 2024 Gramado Piper PA-42 crash 2024 || site:avherald.com 2024 Piper PA-42 crash || site:aviation-safety.net 2024 Gramado Piper PA-42 crash 2024 || site:aviation-safety.net 2024 Piper PA-42 crash || site:reuters.com 2024 Gramado Piper PA-42 crash 2024",
-      "articles": [
-        {
-          "title": "Small plane crashes into Brazil tourist city, killing at least 10",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnc4UVF0alpVWlpOVTlhWld3aEZoUDNoTWpfZzhmTUoyWEZrUjVtRDdqX3AteU9mdEpxRl9jaDlHNGktd0JvUGJjWDdWc3lhbDBnVk5WYl9XRG1IemNQMjZwVTk0MjNZdkIxcnpmcDVoVTdhckVuMFdWVzRiUUVhQ1NDUGRxZXRfRlNfWWliMkZ6OHAyNkJiM0Z5aDhSV2dDSlpBNUV4eGNMS0N1b1RxRW4tUDFHdw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-12-22T08:00:00.000Z",
-          "summary": "Small plane crashes into Brazil tourist city, killing at least 10 &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
         }
       ]
     },
@@ -1478,6 +1449,14 @@
           "relevanceScore": 10
         },
         {
+          "title": "Key moments of Tokyo runway collision",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-05T08:00:00.000Z",
+          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
+        },
+        {
           "title": "Japan Airlines counts losses from wrecked Tokyo plane",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjB1T0ktRzhiV0xtbEcwclE3WWx3aDBYemd5d2NVZHQ1cGROQ2lxd09BTHBDRmdpMVFwTmpfaXBUUzZab0RVVkxwV3QwUzI2SXBJcXc3Y0NOLUhHazZHU3hhNU13cXNxUmZuU2lNeXlqNV9kNTMyUmRJRnR1ODlBbDNPQlF3TVQyWGxQSllGWVZtRXp3Z2RSZ3ppemxXVmtuc0xWeVpVbnJINWxROEFTR3h3WHRzdG1D?oc=5",
           "source": "Reuters",
@@ -1491,14 +1470,6 @@
           "source": "Reuters",
           "publishedAt": "2024-01-05T08:00:00.000Z",
           "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
-          "title": "Key moments of Tokyo runway collision",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-01-05T08:00:00.000Z",
-          "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
         }
       ]
@@ -1589,20 +1560,28 @@
           "relevanceScore": 10
         },
         {
+          "title": "CAAC Yet To Provide Clarity On 2022 China Eastern 737 Crash",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWG45dUlHdFA2LWZCS1Mtdkh1RkRONE4zU2dNRGJzc3FqQUZNbmN0OEE0UXN4OUJaZHY2SlpIRlF4WENXMVdOaUN2cnJ3dFJod041UkZvc0ZOTjhCTk9Odkl6SmJuc2htLWRrOE9XNjg1YWlNb1dnMjFfM3h0TWZ0R0tHQzFnS1RlSmxFUWJrcDRkSS0zUl91SWROcUxXU0xuRzUxVkpYWmpyeHo4bHN2VWRSWDA?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2024-03-21T07:00:00.000Z",
+          "summary": "CAAC Yet To Provide Clarity On 2022 China Eastern 737 Crash &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
+        },
+        {
+          "title": "CAAC Confirms Recovery Of China Eastern MU5735 Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpRYVN4b01yUldhaVozMkNjOXVldUNsUFJ3X1NaNExRakNiSzlSNHFBTlFrcEFac0JTVnREVlRDQ0ZrUkNndEdmUkZfaDRVbHFlYVVodWpQZXJ1RzlSUGJqQUJSQkI1cWlzVlZxX0RQeXFVbDY2eXdhb1RKRjV5MEZ6Rk1jdjFYa1o5ZUlYNHRKRFNuc2kwQl9SRWVENmFvdVJMX2k5TW55MThYa3BlZWxYWQ?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2022-03-23T07:00:00.000Z",
+          "summary": "CAAC Confirms Recovery Of China Eastern MU5735 Recorder &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 9
+        },
+        {
           "title": "China Eastern 737-800 Crashes With 132 Onboard",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFY0UFFvMHhDcGNzMjFkWWdVeVRmYUJTR1cyb0tSY3pYZGFjWUZscUhxT2x6ZXljaWpVcUR4U2NfZmF0SjZjSFpiNGQ5SDF4MV9mYUF5THhBRmUyUjBkVHh1TUNJcVZYbmdWYng0dTJldTJmclJLQkdfelozVHQ1b1pELXplazR5djJuX1Rxclh6NVRUUzg0dFo2TDBOcGduNXJ6eg?oc=5",
           "source": "Aviation Week",
           "publishedAt": "2022-03-21T07:00:00.000Z",
           "summary": "China Eastern 737-800 Crashes With 132 Onboard &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 10
-        },
-        {
-          "title": "China Eastern & Boeing 737-800 In Numbers",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUVYanhBZnQ5VWRKN19kWG42bzI4aWVZNHBpV1pHeWNSY1o1QkhwMGx3MUFia3I2UWxRalRhQmYzS2VTR3RsR2J4cTltenJ3QTh6ZWZuSC10b3NnTWpYaURPRlR5Z2REd3E1a1lJS3FqUHkzZnVtQUpaeEVlc2gyVQ?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2022-03-21T07:00:00.000Z",
-          "summary": "China Eastern & Boeing 737-800 In Numbers &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 15
         },
         {
           "title": "Crash: China Eastern B738 near Guangzhou on Mar 21st 2022, lost altitude and impacted terrain",
@@ -2370,7 +2349,7 @@
         },
         {
           "title": "San Francisco plane crash",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXVXbmhTRnlIY2ZJbWNjZl9uU0xiZFNORWg1R3Z4Q1dkb1o2dXlES3FvOU9vdHJxbmgtUUROU3ZOWEk1eFVRbHNRbkJHQmJXbXdDRjc1VWdDWVliS0JPNDV5Yy1zTVR3d25VRFNsaFV2VlFPSGJhTE5GWlNYOE1qdDRR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSm1BcnJmdlktZkdfaEt5UUh1c2N1Y1pmdXBOZHI3aGp4SEF0V2dkdk03Qk1rY05URWlUc21jdHQ5UnQ2ODBQM3JkdTc1V1ZSX1lVeVhzX3NubVFVVWJXSDNKNXZOb3VnR29nYzMtbEJkSXBYZVh1T2N4RV9RZFJfaTB3?oc=5",
           "source": "Reuters",
           "publishedAt": "2013-07-08T07:00:00.000Z",
           "summary": "San Francisco plane crash &nbsp;&nbsp; Reuters",
@@ -2416,7 +2395,7 @@
       ]
     },
     "GCAA-UPS6-2010": {
-      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:reuters.com \"Boeing 747-400F\" \"year-old\" Near Dubai",
+      "query": "site:flightglobal.com UPS Airlines Flight 6 UPS Airlines 2010 || site:flightglobal.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:flightglobal.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:aviationweek.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviationweek.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:aviationweek.com \"Boeing 747-400F\" \"year-old\" Near Dubai || site:avherald.com UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Flight 6 UPS Airlines 2010 || site:aviation-safety.net UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:reuters.com UPS Airlines Flight 6 UPS Airlines 2010 || site:reuters.com UPS Airlines Boeing 747-400F 2010 Airlines Flight 6 || site:reuters.com \"Boeing 747-400F\" \"year-old\" Near Dubai",
       "articles": [
         {
           "title": "Crash: UPS B744 at Dubai on Sep 3rd 2010, cargo fire",
@@ -2437,7 +2416,7 @@
       ]
     },
     "BEA-AF447-2009": {
-      "query": "site:flightglobal.com Air France Flight 447 Air France 2009 || site:aviationweek.com Air France Flight 447 Air France 2009 || site:aviationweek.com Air France Airbus A330-203 2009 France Flight 447 || site:aviationweek.com \"Airbus A330-203\" \"year-old\" North Atlantic Ocean || site:avherald.com Air France Flight 447 Air France 2009 || site:aviation-safety.net Air France Flight 447 Air France 2009 || site:reuters.com Air France Flight 447 Air France 2009",
+      "query": "site:flightglobal.com Air France Flight 447 Air France 2009 || site:aviationweek.com Air France Flight 447 Air France 2009 || site:aviationweek.com Air France Airbus A330-203 2009 France Flight 447 || site:aviationweek.com \"Airbus A330-203\" \"year-old\" North Atlantic Ocean || site:avherald.com Air France Flight 447 Air France 2009 || site:avherald.com Air France Airbus A330-203 2009 France Flight 447 || site:avherald.com \"Airbus A330-203\" \"year-old\" North Atlantic Ocean || site:aviation-safety.net Air France Flight 447 Air France 2009 || site:reuters.com Air France Flight 447 Air France 2009",
       "articles": [
         {
           "title": "PARIS AIR SHOW: ‘Convergence of causes’ of Air France A330 unknown: EADS",
@@ -2456,44 +2435,12 @@
           "relevanceScore": 7
         },
         {
-          "title": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pVl9RYkhCSkRKY0l6WVRMZUQ5MjhYaUZNWVM2UW5YdEtCSW10ZW5EaUtFVzZaREV4UGFhT3lSUDNDYVd3eXhzZWxOZDgzQUw0aW9JN3piUlE?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-06-01T07:00:00.000Z",
-          "summary": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft entered high altitude stall and impacted ocean &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 10
-        },
-        {
-          "title": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft impacted ocean",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GU1ZEZGRDZWl2dlNSOFFMYUVHNlBvN1FhS0xMaEkweWgyNFRVM3l1Q2c4YkR2Mzl0WlVPdUU1amtIbXRHT0MycUdxR2t0N1ZCYVVIYVNnMA?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-06-01T07:00:00.000Z",
-          "summary": "Crash: Air France A332 over Atlantic on Jun 1st 2009, aircraft impacted ocean &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 10
-        },
-        {
-          "title": "Incident: Air France A332 over Atlantic on Nov 30th 2009, Mayday call due to severe turbulence",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80ZXNMWWJ6aDR5SkpnOXhDRnI0YVFZUWNaNUJLS1hIaS1xS21hdU1ueFJRNnB1NjF6QmpkOFZKVkVNUGg3bndvSDlfdDVtOTFG?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-11-30T08:00:00.000Z",
-          "summary": "Incident: Air France A332 over Atlantic on Nov 30th 2009, Mayday call due to severe turbulence &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 4
-        },
-        {
           "title": "Loss of control Accident Airbus A330-203 F-GZCP, Monday 1 June 2009",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUW1uRFB6Y0RCbm5PREpSMVpnVWZLUEowMGNZSkpJN0xpNUYzMVVuaU10WE9pbERUdGYyekh5QmM3NHlCcTFZRmdCcmhwS084Tl9TUzFB?oc=5",
           "source": "Aviation Safety Network",
           "publishedAt": "2009-06-01T07:00:00.000Z",
           "summary": "Loss of control Accident Airbus A330-203 F-GZCP, Monday 1 June 2009 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 9
-        },
-        {
-          "title": "Search for Air France flight remnants",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmY5T1BGaFdaUUpLY1RZRXhTaUxWSXhYZWJFUFFDQ0owOHA2VzhwelFDVjdUX0RYeVI3UjB3WFp3bGpvWVpLYVMxenB6ZHFkNmwxMWpGbzIwXzFjTnVYanhLU0Q5S0ZNTWVDOUo1a0JxOFNURzZDMVJGeHJpams4ZTF1cmF4TU5XVmlYMzNGdWtiZw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2009-06-15T07:00:00.000Z",
-          "summary": "Search for Air France flight remnants &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
         },
         {
           "title": "Air France and Airbus on trial 13 years after Atlantic jet disaster",
@@ -2550,7 +2497,7 @@
         },
         {
           "title": "Plane crashes in Amsterdam",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUs4d0VoUGo5X0t2WTkwbFJ2LV9XYlRDUFAwWURYbi1vNHQzd3NWdDIwZzBnUl9TdDhhZmRjcm12bkg3LVc0MF9kdllCWTE4a185Skd1bHZvY2hrS1d5eWZaRS1MX1dpSmxWYXlZZmdBTVg5SUtFRFliUzVNeDZTcnl3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEdWTlI2S0hFMWxHdzlQSmttOUFMS212aHBUdmlmSUVhSHMyVDNISnQ0THAtcUI2ZXJWazljTjZReVFhOGoyS05uWXI4dVFGY3JXdjFzNFlvaFg3eTBuOWYtcmdaQjUydnRzTzZpbHl3em1rcnhQVU41OS1aUGZEUDFR?oc=5",
           "source": "Reuters",
           "publishedAt": "2009-02-25T08:00:00.000Z",
           "summary": "Plane crashes in Amsterdam &nbsp;&nbsp; Reuters",
@@ -2568,14 +2515,6 @@
           "publishedAt": "2009-01-18T08:00:00.000Z",
           "summary": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River &nbsp;&nbsp; The Aviation Herald",
           "relevanceScore": 10
-        },
-        {
-          "title": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1VzFLUGl0VWg3NjVUeU9VMUVSdDA0QU92MUpoUTJjYVVBU2RxeHhrMGUtQWx4NnJtbFJudVJuc3NoYVVibS1acWQ4anFFT0hpeWRyTVk3anVOT2oyT3dN?oc=5",
-          "source": "The Aviation Herald",
-          "publishedAt": "2009-06-10T07:00:00.000Z",
-          "summary": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River &nbsp;&nbsp; The Aviation Herald",
-          "relevanceScore": 8
         },
         {
           "title": "Accident: US Airways A320 at New York on Jan 15th 2009, ditched in Hudson River",
