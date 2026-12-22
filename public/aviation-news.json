@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21T15:21:43.107Z",
+  "updatedAt": "2026-12-22T00:36:07.334Z",
   "items": [
+    {
+      "title": "Spaceflight One down: SpaceX captures Starship booster and awaits return of upper stage Aerospace firm attempting to recover both stages of super-heavy launch vehicle. 21 December 2026",
+      "source": "FlightGlobal",
+      "category": "Industry",
+      "url": "https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-21T21:55:10.000Z"
+    },
+    {
+      "title": "MTU weighs up bid for GKN Aerospace parent Melrose",
+      "source": "FlightGlobal",
+      "category": "Industry",
+      "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-18T18:00:57.000Z"
+    },
     {
       "title": "Business & General Aviation",
       "source": "FlightGlobal",
@@ -522,24 +540,6 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-16T03:26:05.000Z"
-    },
-    {
-      "title": "AIR TRAFFIC CONTROL FAA lifts nationwide ground stop, cites technology failure Details about the cause of the outage remain unclear. 14 November 2026",
-      "source": "FlightGlobal",
-      "category": "Industry",
-      "url": "https://www.flightglobal.com/aerospace/2026/11/faa-lifts-nationwide-ground-stop-cites-technology-failure/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-14T03:50:32.000Z"
-    },
-    {
-      "title": "Business Aviation The Helicopter Company confirms diversification plan with Bombardier buy Agreement for up to 60 business jets comprises 12 firm orders and 48 options. 13 November 2026",
-      "source": "FlightGlobal",
-      "category": "Industry",
-      "url": "https://www.flightglobal.com/business-jets/2026/11/the-helicopter-company-confirms-diversification-plan-with-bombardier-buy/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-13T15:23:31.000Z"
     }
   ]
 }
