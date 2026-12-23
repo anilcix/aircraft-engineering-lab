@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:43:23.140838Z",
+  "updatedAt": "2026-12-23T10:49:42.133299Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -679,6 +679,7 @@
       "latitude": 23.591055555,
       "longitude": 121.503794444,
       "coordinateSource": "Wikidata event-location coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2026_Republic_of_China_Air_Force_F-16V_crash",
       "probableCause": ""
     },
     {
@@ -1373,7 +1374,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q128134966",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Republic of Ireland",
+      "location": "Ireland",
       "fatalities": 2,
       "probableCause": ""
     },
@@ -1652,7 +1653,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "3rd Regional Coast Guard Headquarters",
+      "operator": "Japan Airlines",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -4058,7 +4059,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Khmeimim",
+      "location": "Latakia",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -4456,7 +4457,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "CHC Helicopter",
-      "location": "Republic of Ireland",
+      "location": "Ireland",
       "latitude": 54.0669,
       "longitude": -10.3202,
       "coordinateSource": "Wikidata event coordinate",
@@ -7459,6 +7460,7 @@
       "longitude": 121.0911111,
       "coordinateSource": "Wikidata event coordinate",
       "fatalities": 3,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2012_Dapeng_Airlines_BN-2_crash",
       "probableCause": ""
     },
     {
@@ -8762,7 +8764,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Flightline",
-      "location": "Cork Airport, Republic of Ireland",
+      "location": "Cork Airport, Ireland",
       "latitude": 51.84138889,
       "longitude": -8.49111111,
       "coordinateSource": "Wikidata event coordinate",
@@ -35464,7 +35466,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Ethiopian Empire",
+      "location": "Addis Ababa",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -38136,7 +38138,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Aer Lingus",
-      "location": "St George's Channel, Republic of Ireland",
+      "location": "St George's Channel, Ireland",
       "fatalities": 61,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aer_Lingus_Flight_712",
       "probableCause": ""
@@ -41922,7 +41924,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q15407469",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "River Shannon, Republic of Ireland",
+      "location": "River Shannon, Ireland",
       "fatalities": 83,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1961_President_Airlines_Douglas_DC-6_crash",
       "probableCause": ""
@@ -42472,7 +42474,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "World Airways",
-      "location": "Mariana Islands",
+      "location": "Naval Air Station Agana",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830",
       "probableCause": ""
@@ -47908,7 +47910,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Pan Am",
-      "location": "Republic of Ireland",
+      "location": "Ireland",
       "fatalities": 30,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_1-10",
       "probableCause": ""
@@ -48473,7 +48475,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Trans World Airlines",
-      "location": "Republic of Ireland",
+      "location": "Ireland",
       "fatalities": 9,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/TWA_Flight_6963",
       "probableCause": ""
@@ -49132,7 +49134,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Lufthansa",
-      "location": "Egglkofen, Germany",
+      "location": "flag of Nazi Germany, Germany",
       "fatalities": 21,
       "probableCause": ""
     },
