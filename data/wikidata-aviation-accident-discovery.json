@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:49:41.681399Z",
+  "updatedAt": "2026-12-24T10:53:26.069508Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -1030,7 +1030,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q128134966",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 2
     },
     {
@@ -3357,7 +3357,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Russian Air Force",
-      "location": "Latakia",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -3732,7 +3732,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "CHC Helicopter",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "latitude": 54.0669,
       "longitude": -10.3202,
       "coordinateSource": "Wikidata event coordinate",
@@ -7752,7 +7752,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Flightline",
-      "location": "Cork Airport, Ireland",
+      "location": "Cork Airport, Republic of Ireland",
       "latitude": 51.84138889,
       "longitude": -8.49111111,
       "coordinateSource": "Wikidata event coordinate",
@@ -28104,7 +28104,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
+      "location": "Korpijärvi, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -32863,7 +32863,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "East African Airways",
-      "location": "Addis Ababa",
+      "location": "Ethiopian Empire",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35370,7 +35370,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aer Lingus",
-      "location": "St George's Channel, Ireland",
+      "location": "St George's Channel, Republic of Ireland",
       "fatalities": 61,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aer_Lingus_Flight_712"
     },
@@ -36397,7 +36397,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Bolshaya Vyatkina"
+      "location": "Komi Autonomous Soviet Socialist Republic"
     },
     {
       "id": "WIKIDATA-Q4729189",
@@ -38902,7 +38902,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q15407469",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "River Shannon, Ireland",
+      "location": "River Shannon, Republic of Ireland",
       "fatalities": 83,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1961_President_Airlines_Douglas_DC-6_crash"
     },
@@ -41578,7 +41578,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Sokhumi"
+      "location": "Sukhumi"
     },
     {
       "id": "WIKIDATA-Q7060140",
@@ -44481,7 +44481,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pan Am",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 30,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_1-10"
     },
@@ -44589,7 +44589,7 @@
       "verificationStatus": "secondary structured discovery",
       "location": "United States",
       "fatalities": 32,
-      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1948_Los_Gatos_DC-3_crash"
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1948_Los_Gatos_Douglas_DC-3_crash"
     },
     {
       "id": "WIKIDATA-Q2423283",
@@ -45007,7 +45007,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Trans World Airlines",
-      "location": "Ireland",
+      "location": "Republic of Ireland",
       "fatalities": 9,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/TWA_Flight_6963"
     },
