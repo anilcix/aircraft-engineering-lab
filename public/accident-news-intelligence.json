@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:54:34.259Z",
+  "updatedAt": "2026-12-24T12:01:51.503Z",
   "sourceSet": [
     {
       "name": "FlightGlobal",
@@ -180,7 +180,7 @@
       "articles": []
     },
     "WIKIDATA-Q141131120": {
-      "query": "site:flightglobal.com 2026 Mount Ololokwe helicopter crash 2026 || site:flightglobal.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:flightglobal.com \"Eurocopter EC130\" \"year-old\" Kenya || site:aviationweek.com 2026 Mount Ololokwe helicopter crash 2026 || site:aviationweek.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:aviationweek.com \"Eurocopter EC130\" \"year-old\" Kenya || site:avherald.com 2026 Mount Ololokwe helicopter crash 2026 || site:avherald.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:avherald.com \"Eurocopter EC130\" \"year-old\" Kenya || site:aviation-safety.net 2026 Mount Ololokwe helicopter crash 2026 || site:reuters.com 2026 Mount Ololokwe helicopter crash 2026 || site:reuters.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:reuters.com \"Eurocopter EC130\" \"year-old\" Kenya",
+      "query": "site:flightglobal.com 2026 Mount Ololokwe helicopter crash 2026 || site:flightglobal.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:flightglobal.com \"Eurocopter EC130\" \"year-old\" Kenya || site:aviationweek.com 2026 Mount Ololokwe helicopter crash 2026 || site:aviationweek.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:aviationweek.com \"Eurocopter EC130\" \"year-old\" Kenya || site:avherald.com 2026 Mount Ololokwe helicopter crash 2026 || site:avherald.com Eurocopter EC130 2026 Ololokwe helicopter crash || site:avherald.com \"Eurocopter EC130\" \"year-old\" Kenya || site:aviation-safety.net 2026 Mount Ololokwe helicopter crash 2026 || site:reuters.com 2026 Mount Ololokwe helicopter crash 2026",
       "articles": [
         {
           "title": "Accident Eurocopter EC130B4 5Y-GYM, Wednesday 19 August 2026",
@@ -189,12 +189,44 @@
           "publishedAt": "2026-08-19T07:00:00.000Z",
           "summary": "Accident Eurocopter EC130B4 5Y-GYM, Wednesday 19 August 2026 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 7
+        },
+        {
+          "title": "Luxury tour agency &Beyond confirms helicopter carrying its guests crashed in Kenya",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaXlrTGRvaHBCYmNFblYzMjFOUUlfS1l5clR5c25OTTdjV0l5N1RBdDJsMnRQUFVzWl9tSTl1SXlvRjFYUG9Scktiajl5ZWdBczlRSVcybUYxUFNWcUJ2a2lGS2NqelZtNWtiek5hWVdXWmx5Wk9RR1BzTUxhUEI0TkNvbThoQkFNMjZDbE1FQ0hKRTdYMGliVVBNdnFhTGZGV1JfeEh2U3pENGNkTmlMRjNnY1dNUmxrZ0ZwbERHVFo1ZEhyZUY0?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-08-19T07:00:00.000Z",
+          "summary": "Luxury tour agency &Beyond confirms helicopter carrying its guests crashed in Kenya &nbsp;&nbsp; Reuters",
+          "relevanceScore": 6
         }
       ]
     },
     "WIKIDATA-Q140812043": {
       "query": "site:flightglobal.com 2026 Aerodiana Cessna 208 crash 2026 || site:flightglobal.com 2026 Cessna 208 crash || site:aviationweek.com 2026 Aerodiana Cessna 208 crash 2026 || site:aviationweek.com 2026 Cessna 208 crash || site:avherald.com 2026 Aerodiana Cessna 208 crash 2026 || site:avherald.com 2026 Cessna 208 crash || site:aviation-safety.net 2026 Aerodiana Cessna 208 crash 2026 || site:aviation-safety.net 2026 Cessna 208 crash || site:reuters.com 2026 Aerodiana Cessna 208 crash 2026",
       "articles": [
+        {
+          "title": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sa01VdkFEWm1lb0xCaUp0aGxOZGw1LVhwTDZCdEUxcWtQWjB0MkE3TmNNNUtxemVaWnJ6a0ZETWt5MzJoV09NOW1CaC1XY2hDZWlYRHJB?oc=5",
+          "source": "Aviation Safety Network",
+          "publishedAt": "2026-06-21T07:00:00.000Z",
+          "summary": "Runway excursion Incident Cessna 208 Caravan I D-FDJS, Sunday 21 June 2026 &nbsp;&nbsp; Aviation Safety Network",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOGY0YW9zZEtIb3JMdXROdzdZdGJCQXpCN0JLSWVWWlh0cjFYVUN0cUUxekJIUGhNOGQ1cXp4OXpBcGJmX3N0TGt6VkdNRjI4M0dZd3Bn?oc=5",
+          "source": "Aviation Safety Network",
+          "publishedAt": "2026-05-24T07:00:00.000Z",
+          "summary": "Accident Cessna 208 Caravan Blackhawk XP42 F-HFDZ, Sunday 24 May 2026 &nbsp;&nbsp; Aviation Safety Network",
+          "relevanceScore": 4
+        },
+        {
+          "title": "Hard landing Accident Cessna 208 Caravan 675 C-FJOE, Friday 1 May 2026",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NbEN1M01xeGYycm84UWF2OGIwckNuclFrSU5UcjE0SUQ2clNfSWhXWGtINUVBQW5xZW9MZXpBSEltc3BvMWhsa0F3UzNwMUozNG1yaTJR?oc=5",
+          "source": "Aviation Safety Network",
+          "publishedAt": "2026-05-01T07:00:00.000Z",
+          "summary": "Hard landing Accident Cessna 208 Caravan 675 C-FJOE, Friday 1 May 2026 &nbsp;&nbsp; Aviation Safety Network",
+          "relevanceScore": 4
+        },
         {
           "title": "Thirteen die in tourist plane crash over Peru's Nazca Lines",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnE5c2hGZjM2RjZHLWU5Z3lKclF4ZXUteFlvbk5CTE0wdGN4SlJVdkIyNVFNZXF3SjVyYmY3ZDFkRjMwVTBvUFE3THItbkN1RjF5NFV1UkF6MFhWSDBydFRiQXVxX2djcTBrcm1VTjRCcjJkUGs0VjB6RU12bG91Q2k2ZHZNY1dFUzJqZW9KT09QRVFQZXphSjdDNnJMTWQtRDBsSVR3RnlOSXFvbGg4UTBjU2Rua3Q5VkE?oc=5",
@@ -742,6 +774,14 @@
       "query": "site:flightglobal.com Air India Flight 171 Air India 2025 || site:flightglobal.com Air India 2025 India Flight 171 || site:aviationweek.com Air India Flight 171 Air India 2025 || site:avherald.com Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India Flight 171 Air India 2025 || site:aviation-safety.net Air India 2025 India Flight 171 || site:reuters.com Air India Flight 171 Air India 2025",
       "articles": [
         {
+          "title": "Air India Crash Investigators Working To Extract Recorder Data",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUS0zOGVTX1pCRUZTeVhCZm5iUjliMTN3X09FSVd1ZHJoaHl5RXNhdGJhQ2hpMmNRSEpQU2phcllsVFY3VVVrTHpNOG1HNDJjdjhla1VaX1VQaFBfSkthaUJYeUprV0FxT2tHQWRiWGhFRkxXM081NHhUNXZia1hodUo4U3VuVjd3WXFhT0p2YUxpWUc0Tm1vVWRlYzdESkIybjhkeGpuUzlNa1Vsa1lDTVc3OWlDS2I1SDZKUQ?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2025-06-20T07:00:00.000Z",
+          "summary": "Air India Crash Investigators Working To Extract Recorder Data &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 8
+        },
+        {
           "title": "Air India Boeing 787-8 Crashes After Takeoff",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFp3eWxUOFI3TzB6MnlvQkwzUVZwTTBWRTF1SXM5YlhpZ19tMTNEYUNkREdOaDBHS0ZBU3IzNEJxbnRyVUpEOWpMU0UzZ185MU5mS1hkdlBJYmxwUGpERS01LURnVHVNTmZXUldjS29YcVdJZUMybjBQamhHZXFvRExSamMxaTk2aFFWOUpRM1kzdUk2ck9XNC05UUdmemFQMnJzaW5paWE?oc=5",
           "source": "Aviation Week",
@@ -756,14 +796,6 @@
           "publishedAt": "2025-07-18T07:00:00.000Z",
           "summary": "Air India Flight 171 Accident Probe Stokes More Confusion &nbsp;&nbsp; Aviation Week",
           "relevanceScore": 7
-        },
-        {
-          "title": "Air India Crash Investigators Working To Extract Recorder Data",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUS0zOGVTX1pCRUZTeVhCZm5iUjliMTN3X09FSVd1ZHJoaHl5RXNhdGJhQ2hpMmNRSEpQU2phcllsVFY3VVVrTHpNOG1HNDJjdjhla1VaX1VQaFBfSkthaUJYeUprV0FxT2tHQWRiWGhFRkxXM081NHhUNXZia1hodUo4U3VuVjd3WXFhT0p2YUxpWUc0Tm1vVWRlYzdESkIybjhkeGpuUzlNa1Vsa1lDTVc3OWlDS2I1SDZKUQ?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-06-20T07:00:00.000Z",
-          "summary": "Air India Crash Investigators Working To Extract Recorder Data &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 8
         },
         {
           "title": "Air India Flight 171",
@@ -954,7 +986,7 @@
       "articles": []
     },
     "ARAIB-BX391-2025": {
-      "query": "site:flightglobal.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:aviationweek.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:avherald.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:aviation-safety.net Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:reuters.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:reuters.com Air Busan Airbus A321-200 2025 BX391 Ground Fire || site:reuters.com \"Airbus A321-200\" \"year-old\" Gimhae International Airport",
+      "query": "site:flightglobal.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:aviationweek.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:aviationweek.com Air Busan Airbus A321-200 2025 BX391 Ground Fire || site:aviationweek.com \"Airbus A321-200\" \"year-old\" Gimhae International Airport || site:avherald.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:aviation-safety.net Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:reuters.com Air Busan Flight BX391 Ground Fire Air Busan 2025 || site:reuters.com Air Busan Airbus A321-200 2025 BX391 Ground Fire || site:reuters.com \"Airbus A321-200\" \"year-old\" Gimhae International Airport",
       "articles": [
         {
           "title": "Air Busan A321 fire broke out while jet waited for delayed pushback: investigators",
@@ -971,14 +1003,6 @@
           "publishedAt": "2025-01-28T08:00:00.000Z",
           "summary": "All occupants escape Air Busan A321 after fire breaks out at Gimhae &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 11
-        },
-        {
-          "title": "Air Busan A321 Catches Fire At Gimhae International Airport",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUFERXFBTl81eHM5aEdDbEZoOTlyNUNLLUdBRjgtTWpNcEhoeEhSRGZycE85a1dxcGJhLWN4ODNCTDJ6cC16UGNDUlV5YmQxSEhHVW1LdUdkdDViZW10VjFqS2UxaXRMVkdSMzRGVENwTU1yYWtLSkNWVG9YOUdsWndINDZHV21BZlJ6UklseG9HVk90bmZiTUdGOEFTMktCMTBsaDhFNG1XXzNVQW8tbHZrTzJZTVNO?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-01-28T08:00:00.000Z",
-          "summary": "Air Busan A321 Catches Fire At Gimhae International Airport &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 13
         },
         {
           "title": "Accident: Busan A321 at Busan on Jan 28th 2025, fire during departure preparations",
@@ -999,7 +1023,7 @@
       ]
     },
     "WIKIDATA-Q131930345": {
-      "query": "site:flightglobal.com Air Busan Flight 391 Air Busan 2025 || site:aviationweek.com Air Busan Flight 391 Air Busan 2025 || site:avherald.com Air Busan Flight 391 Air Busan 2025 || site:aviation-safety.net Air Busan Flight 391 Air Busan 2025 || site:reuters.com Air Busan Flight 391 Air Busan 2025",
+      "query": "site:flightglobal.com Air Busan Flight 391 Air Busan 2025 || site:aviationweek.com Air Busan Flight 391 Air Busan 2025 || site:aviationweek.com Air Busan Airbus A321-200 2025 Busan Flight 391 || site:aviationweek.com \"Airbus A321-200\" \"year-old\" Gimhae International Airport || site:avherald.com Air Busan Flight 391 Air Busan 2025 || site:aviation-safety.net Air Busan Flight 391 Air Busan 2025 || site:reuters.com Air Busan Flight 391 Air Busan 2025",
       "articles": [
         {
           "title": "Air Busan A321 fire broke out while jet waited for delayed pushback: investigators",
@@ -1016,14 +1040,6 @@
           "publishedAt": "2025-01-28T08:00:00.000Z",
           "summary": "All occupants escape Air Busan A321 after fire breaks out at Gimhae &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 10
-        },
-        {
-          "title": "Air Busan A321 Catches Fire At Gimhae International Airport",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUFERXFBTl81eHM5aEdDbEZoOTlyNUNLLUdBRjgtTWpNcEhoeEhSRGZycE85a1dxcGJhLWN4ODNCTDJ6cC16UGNDUlV5YmQxSEhHVW1LdUdkdDViZW10VjFqS2UxaXRMVkdSMzRGVENwTU1yYWtLSkNWVG9YOUdsWndINDZHV21BZlJ6UklseG9HVk90bmZiTUdGOEFTMktCMTBsaDhFNG1XXzNVQW8tbHZrTzJZTVNO?oc=5",
-          "source": "Aviation Week",
-          "publishedAt": "2025-01-28T08:00:00.000Z",
-          "summary": "Air Busan A321 Catches Fire At Gimhae International Airport &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 12
         },
         {
           "title": "Accident: Busan A321 at Busan on Jan 28th 2025, fire during departure preparations",
@@ -1207,7 +1223,7 @@
       ]
     },
     "NP-SAURYA-2024": {
-      "query": "site:flightglobal.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines Bombardier CRJ-200LR 2024 Airlines CRJ-200 Accident || site:aviationweek.com \"CRJ-200LR\" \"year-old\" Kathmandu || site:avherald.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviation-safety.net Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:reuters.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024",
+      "query": "site:flightglobal.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviationweek.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:avherald.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:aviation-safety.net Saurya Airlines CRJ-200 Accident Saurya Airlines 2024 || site:reuters.com Saurya Airlines CRJ-200 Accident Saurya Airlines 2024",
       "articles": [
         {
           "title": "Saurya Airlines CRJ200 fatally crashes during take-off from Kathmandu",
@@ -1216,6 +1232,14 @@
           "publishedAt": "2024-07-24T07:00:00.000Z",
           "summary": "Saurya Airlines CRJ200 fatally crashes during take-off from Kathmandu &nbsp;&nbsp; FlightGlobal",
           "relevanceScore": 9
+        },
+        {
+          "title": "Fatal Saurya Airlines CRJ200 Crash Leaves Pilot As Sole Survivor",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXBFSzNBa0h5T09qbXo1ejBoMkQ0NHF5QzlQb3MzQjhUWVRjY2Q3V2dqYm9ObVhkSGxtVF9HekN3WlhuSDNtcTFkSm5xVmU2Q2ZyZmVyRHlhajFfQ3N6U1Q4eEh2ZUllNTdUTGVYTzhXQkpweVUzVzRKVTAwTHM3M2JrNjRmSGdoeTI2M3FadThwQnlVRWpPeHlfOTJ5MmJQUmtaa1B2UzZ1dEdTRVNXc2V6X0RpMFg4dDhMNHpZQQ?oc=5",
+          "source": "Aviation Week",
+          "publishedAt": "2024-07-24T07:00:00.000Z",
+          "summary": "Fatal Saurya Airlines CRJ200 Crash Leaves Pilot As Sole Survivor &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 6
         },
         {
           "title": "Crash: Saurya CRJ2 near Kathmandu on Jul 24 2024, rolled right and lost height after take off",
@@ -1242,19 +1266,19 @@
           "relevanceScore": 6
         },
         {
-          "title": "Mountainous Nepal's sad history of air crashes",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlJWVVoteWhFQnJtd1lWTnhyVFFBQW5KUTZqUkh6RW93OU5pS2FaYUhoMVUzOUhUWXBTYnc1NEUwYmlDeGYxNTZ1b0x3N1Y4YjVOWWF0SG41SEdFYXFUWG5NQ19VMURHeW0xRGVXZDJJb1NmS2pyOE1QVnQxOXVhVElnTkp6S0VmTzRVUHdOVnpHTzBqYkIwajRfRDlFQQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-07-24T07:00:00.000Z",
-          "summary": "Mountainous Nepal's sad history of air crashes &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
-        },
-        {
           "title": "Relatives of 18 dead in Nepal plane crash demand answers",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNDZjU3BJWjhlWHRneGZseGJGSVRyRmhQZlROejdCakRzTk9nMDlIdTdSaURmUUlFNWxlcFVFNU54eGhxRjBsTm1qZWZwcWlZR2o2aUt4RkRSUXpaaUlReW10alU3Z0ZQamVFckVpSXQ2aE10MFlmblVMNDY0dDZheTNpWmlxcm54MWMwYnFKODJSR2NwdTA5aTNqR2hrMjRQV3VCS0theWI?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-07-25T07:00:00.000Z",
           "summary": "Relatives of 18 dead in Nepal plane crash demand answers &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
+        },
+        {
+          "title": "Mountainous Nepal's sad history of air crashes",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlJWVVoteWhFQnJtd1lWTnhyVFFBQW5KUTZqUkh6RW93OU5pS2FaYUhoMVUzOUhUWXBTYnc1NEUwYmlDeGYxNTZ1b0x3N1Y4YjVOWWF0SG41SEdFYXFUWG5NQ19VMURHeW0xRGVXZDJJb1NmS2pyOE1QVnQxOXVhVElnTkp6S0VmTzRVUHdOVnpHTzBqYkIwajRfRDlFQQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-07-24T07:00:00.000Z",
+          "summary": "Mountainous Nepal's sad history of air crashes &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
         }
       ]
@@ -1425,19 +1449,19 @@
           "relevanceScore": 9
         },
         {
-          "title": "Crews begin clearing plane wreckage from Japan runway collision",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzM2SThNVHZoSGZpY2RzaUItVG0xQm5SVVR0amVRcE5LZllhSlZ4Q2VYMGpjN0c3dnhuYWN4NWtMZjkzM09hVDBQNERkNjNpSW9TSDVtOGdWSnY0Tnl5eUtKNG9KbFV2SG1nNWZVaXE1RmlXeFdVSzVaby03bUIzUnl6QWlPYzlwRENISFhJeFE5RmtUR0hNa1l3OXM0S01rZDVONkFFSnZWSDhuZnBmSVJyY3J3VUE?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2024-01-05T08:00:00.000Z",
-          "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
-          "relevanceScore": 9
-        },
-        {
           "title": "Key moments of Tokyo runway collision",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0M1dnU2aTZUY1NBZG9QSzgzXzBYdV9lYWxhQTZocEZheGFRelpzZVlPeDMtZjZPdHZKMFJiMlBfbHliTkpfa2pSNWpaSW5CU2FZVjQ1Z0lrbTJSR3V3Y0N4YnZYaHpuU3RnOXltdllnYzhhMkVoaTVWZUt1bDNHWTRyZ1hJdTI0OE9DbmJ3WmthVDQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2024-01-05T08:00:00.000Z",
           "summary": "Key moments of Tokyo runway collision &nbsp;&nbsp; Reuters",
+          "relevanceScore": 9
+        },
+        {
+          "title": "Crews begin clearing plane wreckage from Japan runway collision",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzM2SThNVHZoSGZpY2RzaUItVG0xQm5SVVR0amVRcE5LZllhSlZ4Q2VYMGpjN0c3dnhuYWN4NWtMZjkzM09hVDBQNERkNjNpSW9TSDVtOGdWSnY0Tnl5eUtKNG9KbFV2SG1nNWZVaXE1RmlXeFdVSzVaby03bUIzUnl6QWlPYzlwRENISFhJeFE5RmtUR0hNa1l3OXM0S01rZDVONkFFSnZWSDhuZnBmSVJyY3J3VUE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2024-01-05T08:00:00.000Z",
+          "summary": "Crews begin clearing plane wreckage from Japan runway collision &nbsp;&nbsp; Reuters",
           "relevanceScore": 9
         }
       ]
@@ -1836,25 +1860,25 @@
           "relevanceScore": 5
         },
         {
-          "title": "Bodies of Ukrainian victims of Iran plane crash returned home",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSi0xbGFDOVdmaVlXRG0xV2RTaHJVMXVIM3BQUGtyMDFDYWttdFRkWnVqVGYzbENHYVJGVjhmNm4wUjBTN2YzVVZ4NURmR005cmdRRnRVUjZxVFZFOC1nYi15azNScHoxUmYzNkdvNmVZeFctcl81TEF4UE1nZUlJUFctU01pMGlqbXIxU2laVjlBUkNMczRRd1NyWFFNUG1KRnVaeWhBb3lLb0VJaGVJZDliY08?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2020-01-19T08:00:00.000Z",
-          "summary": "Bodies of Ukrainian victims of Iran plane crash returned home &nbsp;&nbsp; Reuters",
-          "relevanceScore": 5
-        },
-        {
           "title": "'Disastrous mistake': Iran acknowledges shooting down Ukrainian airliner",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTBJazF5bGV5bldYNVlHb1VxU0FqVGxrSnZ2UFRrLWp5X0hsVklyclFDYnJQdjliclpiSEF0ZFdvd3JNeFN2QmZYVFIta2o1bElEaUc1bkFYSmVVLTRrQWJPU2FHemwtcDd3MnpnTUQ0S1o0X043bm15YXNLWW94Qi16RUQ3WU8zV3FVVS1jTVZzTVdlZ0Q2QkN1WnhTaXdFdzhiOGNaOUdwYnItNko2MGdYOWVsY1hMaEk0bnJQTQ?oc=5",
           "source": "Reuters",
           "publishedAt": "2020-01-11T08:00:00.000Z",
           "summary": "'Disastrous mistake': Iran acknowledges shooting down Ukrainian airliner &nbsp;&nbsp; Reuters",
           "relevanceScore": 5
+        },
+        {
+          "title": "Bodies of Ukrainian victims of Iran plane crash returned home",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSi0xbGFDOVdmaVlXRG0xV2RTaHJVMXVIM3BQUGtyMDFDYWttdFRkWnVqVGYzbENHYVJGVjhmNm4wUjBTN2YzVVZ4NURmR005cmdRRnRVUjZxVFZFOC1nYi15azNScHoxUmYzNkdvNmVZeFctcl81TEF4UE1nZUlJUFctU01pMGlqbXIxU2laVjlBUkNMczRRd1NyWFFNUG1KRnVaeWhBb3lLb0VJaGVJZDliY08?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2020-01-19T08:00:00.000Z",
+          "summary": "Bodies of Ukrainian victims of Iran plane crash returned home &nbsp;&nbsp; Reuters",
+          "relevanceScore": 5
         }
       ]
     },
     "ET302-2019": {
-      "query": "site:flightglobal.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:aviationweek.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:avherald.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:aviation-safety.net Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:reuters.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019",
+      "query": "site:flightglobal.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:aviationweek.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:aviationweek.com Ethiopian Airlines Boeing 737 MAX 8 2019 Airlines Flight 302 || site:avherald.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:aviation-safety.net Ethiopian Airlines Flight 302 Ethiopian Airlines 2019 || site:reuters.com Ethiopian Airlines Flight 302 Ethiopian Airlines 2019",
       "articles": [
         {
           "title": "Ethiopian Airlines plans to resume Boeing 737 Max operations in February",
@@ -1897,12 +1921,12 @@
           "relevanceScore": 9
         },
         {
-          "title": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUhjTXFhUW5HWUc1RmVsSFZDS1M0SWVjYjlkTmNRVXoyaUtQYkthUGxhREF5bzBmam9ERXZiWHIzMUp0SmV3aGx1V2hEM3VIVDdGT3RScHhtYmp0TVJCZWdyMWRDTjBLdXBwT2VYWXZWMjFfOUFzMGhDSFBhdGZyTE9pYmFPem05U3NsLW5jVUplN1dGS2hZMzBRU1BtRFAxbE1nU2tQMnNFS1RhZlhjVTRn?oc=5",
+          "title": "FAA Authorizes Boeing 737 MAX Certification Test Flights",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUZDU2wyRm9nQ0JYT3U5M2h5OWJpel9tWDh4b1RTcTdkcFNtQkM4TVZadzktVk9FMEZFa3NyNWcxZU5mU1JSZDZFM2dJTUxjNGlrWlEwVEx3WC1aVzNnYzM1QTJJRS13SkVxUTV1ekZpam9TS0xKMUN0Tk9SdU84c0JxYS0tbGpPdjVEUmQtTU4tUTRGTncyNWFTWURnSmNXRWJYU3p1U3lnaGI4d1dyNU85U3RwaEdk?oc=5",
           "source": "Aviation Week",
-          "publishedAt": "2019-03-14T07:00:00.000Z",
-          "summary": "Ethiopian Airlines flight ET 302 flight recorder sent to Paris for investigation &nbsp;&nbsp; Aviation Week",
-          "relevanceScore": 7
+          "publishedAt": "2020-06-29T07:00:00.000Z",
+          "summary": "FAA Authorizes Boeing 737 MAX Certification Test Flights &nbsp;&nbsp; Aviation Week",
+          "relevanceScore": 4
         },
         {
           "title": "Crash: Ethiopian B38M near Bishoftu on Mar 10th 2019, impacted terrain after departure",
@@ -2243,7 +2267,7 @@
         },
         {
           "title": "Germanwings crash in France",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMV9fbE0xSkc0ZFlqOVJtdW9Tek0zd3Y1Y2c4OU5MWDZqOTdSUnNBM3JJN1hFcVcwMVdLVDA3MS0wbV9pVWZkeDhBVi1NcFdRUHJWdEF1enZpTEc1ZEp3ZmJWbThVU0lpRkJJdm9FUVA4OE1iYlROb0h6RWlUUktmQkhaSDc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVhSczZPb0ViQ3BndjB3NGhIcUhsb3ZFS05UTlkwQzJZSXZSY0ZGZTJMTFEtSU9QYjBTNXFZNHZlbzUwOWpxTTdjNGthQTNsclY2WmlvSGJpWVpsRDBUSjhZZXlraFYtOWtkUjIzVlFpaUZxX2xTQ0xydWo5eVdicmE3ek4?oc=5",
           "source": "Reuters",
           "publishedAt": "2015-03-26T07:00:00.000Z",
           "summary": "Germanwings crash in France &nbsp;&nbsp; Reuters",
@@ -2425,14 +2449,6 @@
           "publishedAt": "2009-06-01T07:00:00.000Z",
           "summary": "Loss of control Accident Airbus A330-203 F-GZCP, Monday 1 June 2009 &nbsp;&nbsp; Aviation Safety Network",
           "relevanceScore": 9
-        },
-        {
-          "title": "Search for Air France flight remnants",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORE5fTU9XOG1zMWp0bDdlSld3VlhoZV9DVTMtYzZBWkxkZW4wcGZMTE5uRl9yUXVYQ0pFczJRU19aanhSbndDZzA0ZkFlaEg4eVY3b0JfY29XOEFyNkIwRFhJaHc4WVpKZHRDR0ZxRHIyWmJEaFlaNnV1bVJBZEkxMmk4dDhfMnpIc3p0TTJRX0R1QQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2009-06-15T07:00:00.000Z",
-          "summary": "Search for Air France flight remnants &nbsp;&nbsp; Reuters",
-          "relevanceScore": 4
         },
         {
           "title": "Air France and Airbus on trial 13 years after Atlantic jet disaster",
@@ -2622,7 +2638,7 @@
       ]
     },
     "NTSB-DCA02MA001": {
-      "query": "site:flightglobal.com American Airlines Flight 587 American Airlines 2001 || site:flightglobal.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:flightglobal.com \"Airbus A300\" \"year-old\" Belle Harbor || site:aviationweek.com American Airlines Flight 587 American Airlines 2001 || site:aviationweek.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:aviationweek.com \"Airbus A300\" \"year-old\" Belle Harbor || site:avherald.com American Airlines Flight 587 American Airlines 2001 || site:avherald.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:avherald.com \"Airbus A300\" \"year-old\" Belle Harbor || site:aviation-safety.net American Airlines Flight 587 American Airlines 2001 || site:reuters.com American Airlines Flight 587 American Airlines 2001 || site:reuters.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:reuters.com \"Airbus A300\" \"year-old\" Belle Harbor",
+      "query": "site:flightglobal.com American Airlines Flight 587 American Airlines 2001 || site:flightglobal.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:flightglobal.com \"Airbus A300\" \"year-old\" Belle Harbor || site:aviationweek.com American Airlines Flight 587 American Airlines 2001 || site:aviationweek.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:aviationweek.com \"Airbus A300\" \"year-old\" Belle Harbor || site:avherald.com American Airlines Flight 587 American Airlines 2001 || site:avherald.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:avherald.com \"Airbus A300\" \"year-old\" Belle Harbor || site:aviation-safety.net American Airlines Flight 587 American Airlines 2001 || site:aviation-safety.net American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:reuters.com American Airlines Flight 587 American Airlines 2001 || site:reuters.com American Airlines Airbus A300B4-605R 2001 Airlines Flight 587 || site:reuters.com \"Airbus A300\" \"year-old\" Belle Harbor",
       "articles": [
         {
           "title": "Accident Airbus A300B4-605R N14053, Monday 12 November 2001",
