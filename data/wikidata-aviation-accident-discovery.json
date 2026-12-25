@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:53:26.069508Z",
+  "updatedAt": "2026-12-25T11:01:38.702761Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -1217,7 +1217,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -1439,7 +1439,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q116693976",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "location": "Karatayka",
+      "location": "Nenets Autonomous Okrug",
       "latitude": 68.833333333,
       "longitude": 54.833333333,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -23693,7 +23693,8 @@
       "location": "Penza Airport",
       "latitude": 53.11638889,
       "longitude": 44.99972222,
-      "coordinateSource": "Wikidata event coordinate"
+      "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aeroflot_Flight_5569"
     },
     {
       "id": "WIKIDATA-Q2753195",
@@ -36397,7 +36398,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Aeroflot",
-      "location": "Komi Autonomous Soviet Socialist Republic"
+      "location": "Bolshaya Vyatkina"
     },
     {
       "id": "WIKIDATA-Q4729189",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:53:26.602682Z",
+  "updatedAt": "2026-12-25T11:01:39.338464Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1653,7 +1653,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -1909,7 +1909,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q116693976",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Karatayka",
+      "location": "Nenets Autonomous Okrug",
       "latitude": 68.833333333,
       "longitude": 54.833333333,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -25725,6 +25725,7 @@
       "latitude": 53.11638889,
       "longitude": 44.99972222,
       "coordinateSource": "Wikidata event coordinate",
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Aeroflot_Flight_5569",
       "probableCause": ""
     },
     {
@@ -39238,7 +39239,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Aeroflot",
-      "location": "Komi Autonomous Soviet Socialist Republic",
+      "location": "Bolshaya Vyatkina",
       "probableCause": ""
     },
     {
