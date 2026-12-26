@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:01:39.338464Z",
+  "updatedAt": "2026-12-26T10:33:53.562589Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1909,7 +1909,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q116693976",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Nenets Autonomous Okrug",
+      "location": "Karatayka",
       "latitude": 68.833333333,
       "longitude": 54.833333333,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -34117,7 +34117,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Pan Am",
-      "location": "Papeete",
+      "location": "Faa'a International Airport",
       "latitude": -17.51556,
       "longitude": -149.5861,
       "coordinateSource": "Wikidata event coordinate",
