@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:33:53.087520Z",
+  "updatedAt": "2026-12-27T10:42:01.542335Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
@@ -1217,7 +1217,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "operator": "3rd Regional Coast Guard Headquarters",
+      "operator": "Japan Airlines",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -19506,7 +19506,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pakistan International Airlines",
-      "location": "Kathmandu, Nepal",
+      "location": "Lower Himalayan Range, Nepal",
       "latitude": 27.53277778,
       "longitude": 85.28472222,
       "coordinateSource": "Wikidata event coordinate",
@@ -31591,7 +31591,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pan Am",
-      "location": "Faa'a International Airport",
+      "location": "Papeete",
       "latitude": -17.51556,
       "longitude": -149.5861,
       "coordinateSource": "Wikidata event coordinate",
@@ -38687,7 +38687,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "location": "Mineralnye Vody Airport",
-      "fatalities": 32
+      "fatalities": 32,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1961_Mineralnye_Vody_Ilyushin_Il-18_crash"
     },
     {
       "id": "WIKIDATA-Q111709908",
