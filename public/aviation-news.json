@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-29T17:15:46.279Z",
+  "updatedAt": "2026-12-29T23:38:50.606Z",
   "items": [
+    {
+      "title": "United Aircraft wraps up certification flight programme for SJ-100",
+      "source": "FlightGlobal",
+      "category": "Industry",
+      "url": "https://www.flightglobal.com/aircraft-programmes/2026/12/united-aircraft-wraps-up-certification-flight-programme-for-sj-100/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-29T16:10:37.000Z"
+    },
+    {
+      "title": "Financial Hybrid Air Vehicles collapses after failing to secure additional financing Developer of the Airlander 10 had been seeking £130m as initial tranche of funding. 24 December 2026",
+      "source": "FlightGlobal",
+      "category": "Propulsion",
+      "url": "https://www.flightglobal.com/aerospace/2026/12/hybrid-air-vehicles-collapses-after-failing-to-secure-additional-financing/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-24T12:27:11.000Z"
+    },
     {
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
       "source": "NASA Aeronautics",
@@ -522,24 +540,6 @@
       "summary": "Latest technical aerospace item collected from FlightGlobal.",
       "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-23T15:57:36.000Z"
-    },
-    {
-      "title": "Fatal Kamaka Grand Caravan crash probe reveals maintenance procedure weaknesses",
-      "source": "FlightGlobal",
-      "category": "MRO",
-      "url": "https://www.flightglobal.com/ops-safety/2026/11/fatal-kamaka-grand-caravan-crash-probe-reveals-maintenance-procedure-weaknesses/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, bakım, onarım ve revizyon faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-23T10:28:16.000Z"
-    },
-    {
-      "title": "ASG, Flair Airlines and Phoenix Aviation Capital sign co-operation agreement",
-      "source": "FlightGlobal",
-      "category": "Industry",
-      "url": "https://www.flightglobal.com/flair-airlines/2026/11/asg-flair-airlines-and-phoenix-aviation-capital-sign-co-operation-agreement/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-20T20:10:05.000Z"
     }
   ]
 }
