@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:42:02.229256Z",
+  "updatedAt": "2026-12-29T11:34:12.628187Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -1653,7 +1653,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -4059,7 +4059,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Latakia",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -19550,6 +19550,9 @@
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Nigeria Airways",
       "location": "Nigeria",
+      "latitude": 12.565277777,
+      "longitude": 10.252222222,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 3,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Nigeria_Airways_Flight_9805",
       "probableCause": ""
@@ -21270,7 +21273,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Pakistan International Airlines",
-      "location": "Lower Himalayan Range, Nepal",
+      "location": "Kathmandu, Nepal",
       "latitude": 27.53277778,
       "longitude": 85.28472222,
       "coordinateSource": "Wikidata event coordinate",
@@ -22718,6 +22721,9 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "MarkAir",
+      "latitude": 63.995833333,
+      "longitude": -160.881944444,
+      "coordinateSource": "Wikidata event coordinate",
       "probableCause": ""
     },
     {
@@ -29213,6 +29219,9 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q142213256",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "latitude": 42.529166666,
+      "longitude": -71.252222222,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 7,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Redcoat_Air_Cargo_Flight_103",
       "probableCause": ""
@@ -30415,7 +30424,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Korpijärvi, South Korea",
+      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -33820,6 +33829,9 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Pan Am",
+      "latitude": 42.363055555,
+      "longitude": -71.006388888,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 3,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_160",
       "probableCause": ""
@@ -36577,6 +36589,9 @@
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Flying Tiger Line",
       "location": "United States occupation of the Ryukyu Islands",
+      "latitude": 26.195833333,
+      "longitude": 127.645833333,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 4,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Flying_Tiger_Line_Flight_45",
       "probableCause": ""
@@ -42476,7 +42491,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "World Airways",
-      "location": "Naval Air Station Agana",
+      "location": "Mariana Islands",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830",
       "probableCause": ""
@@ -52128,7 +52143,7 @@
     "officialIndexed": 41,
     "discovery": 3105,
     "totalVisible": 3146,
-    "withCoordinates": 1629
+    "withCoordinates": 1634
   },
-  "mapNote": "1629 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1634 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }

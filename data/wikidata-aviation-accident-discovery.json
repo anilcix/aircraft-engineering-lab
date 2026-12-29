@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T10:42:01.542335Z",
+  "updatedAt": "2026-12-29T11:34:12.131582Z",
   "source": "Wikidata Query Service / aviation accident (Q744913)",
   "license": "Wikidata structured data is CC0",
   "coverageNote": "Broad secondary discovery layer. Records are not treated as official investigation findings until linked to the responsible national investigation authority.",
-  "coordinateNote": "1629 discovery records include an event or event-location coordinate for the 1970-2026 map timeline.",
+  "coordinateNote": "1634 discovery records include an event or event-location coordinate for the 1970-2026 map timeline.",
   "coordinateBatchWarnings": [],
   "items": [
     {
@@ -1217,7 +1217,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "operator": "Japan Airlines",
+      "operator": "3rd Regional Coast Guard Headquarters",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -3357,7 +3357,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Latakia",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -17886,6 +17886,9 @@
       "verificationStatus": "secondary structured discovery",
       "operator": "Nigeria Airways",
       "location": "Nigeria",
+      "latitude": 12.565277777,
+      "longitude": 10.252222222,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 3,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Nigeria_Airways_Flight_9805"
     },
@@ -19506,7 +19509,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pakistan International Airlines",
-      "location": "Lower Himalayan Range, Nepal",
+      "location": "Kathmandu, Nepal",
       "latitude": 27.53277778,
       "longitude": 85.28472222,
       "coordinateSource": "Wikidata event coordinate",
@@ -20869,7 +20872,10 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q67079812",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
-      "operator": "MarkAir"
+      "operator": "MarkAir",
+      "latitude": 63.995833333,
+      "longitude": -160.881944444,
+      "coordinateSource": "Wikidata event coordinate"
     },
     {
       "id": "WIKIDATA-Q104776647",
@@ -26977,6 +26983,9 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q142213256",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
+      "latitude": 42.529166666,
+      "longitude": -71.252222222,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 7,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Redcoat_Air_Cargo_Flight_103"
     },
@@ -28105,7 +28114,7 @@
       "operator": "Korean Air",
       "aircraft": "Boeing 707",
       "family": "Boeing 707",
-      "location": "Korpijärvi, South Korea",
+      "location": "Karelian Autonomous Soviet Socialist Republic, South Korea",
       "latitude": 66.048333333,
       "longitude": 33.070555555,
       "coordinateSource": "Wikidata event coordinate",
@@ -31311,6 +31320,9 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "Pan Am",
+      "latitude": 42.363055555,
+      "longitude": -71.006388888,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 3,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_160"
     },
@@ -33911,6 +33923,9 @@
       "verificationStatus": "secondary structured discovery",
       "operator": "Flying Tiger Line",
       "location": "United States occupation of the Ryukyu Islands",
+      "latitude": 26.195833333,
+      "longitude": 127.645833333,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 4,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/Flying_Tiger_Line_Flight_45"
     },
@@ -39418,7 +39433,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery",
       "operator": "World Airways",
-      "location": "Naval Air Station Agana",
+      "location": "Mariana Islands",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830"
     },
