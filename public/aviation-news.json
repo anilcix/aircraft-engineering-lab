@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T06:27:12.318Z",
+  "updatedAt": "2026-12-30T20:08:58.559Z",
   "items": [
+    {
+      "title": "Shield completes first tethered engine test of X-Bat in vertical position",
+      "source": "FlightGlobal",
+      "category": "Propulsion",
+      "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
+      "summary": "Latest technical aerospace item collected from FlightGlobal.",
+      "summaryTr": "FlightGlobal kaynaklı bu gelişme, motor, türbin ve itki sistemleri alanındaki yeni bir güncellemeyi ele alıyor.",
+      "publishedAt": "2026-12-30T19:20:43.000Z"
+    },
     {
       "title": "United Aircraft wraps up certification flight programme for SJ-100",
       "source": "FlightGlobal",
@@ -531,15 +540,6 @@
       "summary": "Latest technical aerospace item collected from NASA Aeronautics.",
       "summaryTr": "NASA Aeronautics kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
       "publishedAt": "2026-11-23T17:01:30.000Z"
-    },
-    {
-      "title": "Second serial MC-21-310 flies as certification of twinjet progresses",
-      "source": "FlightGlobal",
-      "category": "Industry",
-      "url": "https://www.flightglobal.com/aircraft-programmes/2026/11/second-serial-mc-21-310-flies-as-twinjets-certification-progresses/",
-      "summary": "Latest technical aerospace item collected from FlightGlobal.",
-      "summaryTr": "FlightGlobal kaynaklı bu gelişme, havacılık sektörü, programlar ve araştırma faaliyetleri alanındaki yeni bir güncellemeyi ele alıyor.",
-      "publishedAt": "2026-11-23T15:57:36.000Z"
     }
   ]
 }
