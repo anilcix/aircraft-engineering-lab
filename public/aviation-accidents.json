@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:34:12.628187Z",
+  "updatedAt": "2026-12-30T11:13:24.012523Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -4059,7 +4059,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -22010,6 +22010,9 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q101438795",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "latitude": -38.55,
+      "longitude": 146.983333333,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 5,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/1991_RAAF_Boeing_707_crash",
       "probableCause": ""
@@ -39254,7 +39257,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Aeroflot",
-      "location": "Bolshaya Vyatkina",
+      "location": "Komi Autonomous Soviet Socialist Republic",
       "probableCause": ""
     },
     {
@@ -42491,7 +42494,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "World Airways",
-      "location": "Mariana Islands",
+      "location": "Naval Air Station Agana",
       "fatalities": 80,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/World_Airways_Flight_830",
       "probableCause": ""
@@ -52143,7 +52146,7 @@
     "officialIndexed": 41,
     "discovery": 3105,
     "totalVisible": 3146,
-    "withCoordinates": 1634
+    "withCoordinates": 1635
   },
-  "mapNote": "1634 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1635 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
