@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:13:24.012523Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3105 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2026-12-31T11:30:34.135543Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3106 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -232,10 +232,25 @@
       "sourceUrl": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx",
       "reportUrl": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx",
       "sourceTier": "official",
-      "verificationStatus": "official-source indexed",
+      "verificationStatus": "official-source indexed"
+    },
+    {
+      "id": "WIKIDATA-Q141966885",
+      "date": "2026-11-01",
+      "title": "2026 Florida Learjet 60 crash",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q141966885",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "location": "United States",
       "latitude": 26.632888888,
       "longitude": -80.113111111,
-      "coordinateSource": "Wikidata event coordinate"
+      "coordinateSource": "Wikidata event coordinate",
+      "fatalities": 9,
+      "discoveryArticleUrl": "https://en.wikipedia.org/wiki/2026_Florida_Learjet_60_crash",
+      "probableCause": ""
     },
     {
       "id": "WIKIDATA-Q141947331",
@@ -1653,7 +1668,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q124078312",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "operator": "3rd Regional Coast Guard Headquarters",
+      "operator": "Japan Airlines",
       "location": "Tokyo International Airport, Japan",
       "latitude": 35.541666666,
       "longitude": 139.803611111,
@@ -39257,7 +39272,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Aeroflot",
-      "location": "Komi Autonomous Soviet Socialist Republic",
+      "location": "Bolshaya Vyatkina",
       "probableCause": ""
     },
     {
@@ -52144,8 +52159,8 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3105,
-    "totalVisible": 3146,
+    "discovery": 3106,
+    "totalVisible": 3147,
     "withCoordinates": 1635
   },
   "mapNote": "1635 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
