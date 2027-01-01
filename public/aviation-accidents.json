@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:30:34.135543Z",
+  "updatedAt": "2027-01-01T11:46:34.514234Z",
   "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3106 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
@@ -4074,7 +4074,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Latakia International Airport",
+      "location": "Khmeimim",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -20932,6 +20932,9 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Avianca El Salvador",
+      "latitude": 14.581666666,
+      "longitude": -90.526666666,
+      "coordinateSource": "Wikidata event coordinate",
       "fatalities": 0,
       "discoveryArticleUrl": "https://en.wikipedia.org/wiki/TACA_Flight_510",
       "probableCause": ""
@@ -31172,7 +31175,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q18398614",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Tenkeli",
+      "location": "Yakut Autonomous Soviet Socialist Republic",
       "latitude": 62.03333333,
       "longitude": 129.73333333,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35497,7 +35500,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Ethiopian Empire",
+      "location": "Addis Ababa",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -52161,7 +52164,7 @@
     "officialIndexed": 41,
     "discovery": 3106,
     "totalVisible": 3147,
-    "withCoordinates": 1635
+    "withCoordinates": 1636
   },
-  "mapNote": "1635 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
+  "mapNote": "1636 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
 }
