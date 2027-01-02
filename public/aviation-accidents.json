@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T11:46:34.514234Z",
-  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3106 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
+  "updatedAt": "2027-01-02T10:46:30.004525Z",
+  "coverageNote": "Federated global aviation safety index: 41 official/curated cases plus 3107 Wikidata discovery records for coverage. Discovery records are excluded from authoritative cause analysis until verified against an Annex 13 authority.",
   "ageNote": "Aircraft ages are approximate where shown. Official-layer fatality/cause statistics use verified or curated records; discovery-layer values may be incomplete and are kept separate.",
   "fleetProfiles": [
     {
@@ -180,6 +180,21 @@
     }
   ],
   "items": [
+    {
+      "id": "WIKIDATA-Q143597469",
+      "date": "2027-01-01",
+      "title": "JetBlue Flight 1784",
+      "authority": "Wikidata discovery",
+      "status": "Discovery record — official verification pending",
+      "summary": "Structured discovery record from Wikidata. Use the linked source to identify the responsible Annex 13 investigation authority before treating causal or fatality data as authoritative.",
+      "sourceUrl": "http://www.wikidata.org/entity/Q143597469",
+      "sourceTier": "discovery",
+      "verificationStatus": "secondary structured discovery — cause not authoritative",
+      "operator": "JetBlue Airways",
+      "location": "Fort Lauderdale–Hollywood, United States",
+      "fatalities": 0,
+      "probableCause": ""
+    },
     {
       "id": "WIKIDATA-Q142564698",
       "date": "2026-11-27",
@@ -4074,7 +4089,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Russian Air Force",
-      "location": "Khmeimim",
+      "location": "Latakia International Airport",
       "latitude": 35.4125,
       "longitude": 35.94167,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -15331,8 +15346,8 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "Scandinavian Airlines",
-      "aircraft": "Cessna Citation CJ2",
-      "family": "Cessna Citation CJ2",
+      "aircraft": "McDonnell Douglas MD-87",
+      "family": "McDonnell Douglas MD-87",
       "location": "Linate Airport",
       "latitude": 45.448333333,
       "longitude": 9.276666666,
@@ -31175,7 +31190,7 @@
       "sourceUrl": "http://www.wikidata.org/entity/Q18398614",
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
-      "location": "Yakut Autonomous Soviet Socialist Republic",
+      "location": "Tenkeli",
       "latitude": 62.03333333,
       "longitude": 129.73333333,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -35500,7 +35515,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "secondary structured discovery — cause not authoritative",
       "operator": "East African Airways",
-      "location": "Addis Ababa",
+      "location": "Ethiopian Empire",
       "latitude": 8.977777777,
       "longitude": 38.799444444,
       "coordinateSource": "Wikidata event-location coordinate",
@@ -52162,8 +52177,8 @@
   "discoveryNote": "Wikidata is used only to expand case, timeline and map coverage. Its discovery records are not treated as authoritative probable-cause or investigation findings.",
   "counts": {
     "officialIndexed": 41,
-    "discovery": 3106,
-    "totalVisible": 3147,
+    "discovery": 3107,
+    "totalVisible": 3148,
     "withCoordinates": 1636
   },
   "mapNote": "1636 indexed records currently include structured map coordinates. Discovery coordinates improve coverage but do not imply cause verification."
